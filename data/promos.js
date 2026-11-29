@@ -1,6 +1,20 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-11-28",
+  "aggiornato": "2026-11-29",
   "changelog": [
+    {
+      "data": "2026-11-29",
+      "voci": [
+        "Nuova: Freedom24 Welcome (da 1 a 20 azioni gratis versando da 1.000€, registrazione entro il 31 dicembre 2026, regolamento ufficiale).",
+        "Webank 2%: confermato sul sito ufficiale che il tasso vale fino al 31 marzo 2027 (le date diverse dei comparatori erano di edizioni passate), verifica alzata ad alta.",
+        "Poste Buono Premium 4 anni: scadenza del 29 dicembre 2026 confermata da documento ufficiale Poste; in caso di rimborso anticipato si riceve solo il capitale. Verifica alta.",
+        "MeglioBanca Turbo Cash: dal foglio informativo il 4% è lordo, dopo 6 mesi il tasso scende allo 0,001% e c'è il bollo sopra i 5.000€. Verifica alta.",
+        "Morpho: rendimenti su Ethereum risaliti a circa 3,1-3,2%, su Base circa 4,2%.",
+        "In scadenza nei prossimi 10 giorni: Tinaba VALOREMESE, BPER, Credem Link (buono Amazon e cashback), XTB e canone gratuito Crédit Agricole il 30 novembre (nessuna proroga trovata); Kraken Black Friday il 1° dicembre; Webank 2% e canone gratuito Banco BPM il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; CA Auto Bank 3,75%, Tinaba deposito e concorso Amazon Revolut il 9 dicembre.",
+        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba conto, ROSSOPROFILO e deposito, Banco BPM Conto You, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, BPER, Credem Link 200€ Amazon e cashback, Fideuram Direct, Webank 100€ Amazon, Satispay, XTB, Trade Republic, IBL vincolato, ControCorrente e Porta un amico, bunq, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, CA Auto Bank, AideXa, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Kraken e Kraken Black Friday, Bitpanda, Crypto.com, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave e Maple.",
+        "Nessuna promo rimossa. Non inserite: Robinhood 5% sui depositi crypto (esclude l'Italia), Banca Ifis Rendimax e Credem Deposito Più (nessuna promo ufficiale con scadenza), Scalable Capital PRIME+ e UniCredit 500€ (nessun regolamento ufficiale), Bitget (non autorizzato MiCA).",
+        "Siti non raggiungibili oggi (BBVA, Revolut, Coinbase, Bitvavo, Bybit EU, pagine poste.it, facile.it, sostariffe.it): verifiche fatte con comparatori, regolamenti e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-11-28",
       "voci": [
@@ -1248,7 +1262,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 2,5-4,5% annuo variabile",
+      "valore": "circa 3-4,3% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1257,8 +1271,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-23",
-      "novita": "Rendimenti scesi: ora circa 4,3% su Base e 2,5% su Ethereum (il 20 novembre erano circa 5-7% su Base e 4,7% su Ethereum).",
+      "aggiornata": "2026-11-29",
+      "novita": "Rendimenti su Ethereum risaliti a circa 3,1-3,2% (il 23 novembre erano circa 2,5%); su Base stabili intorno al 4,2%.",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1274,9 +1288,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 23 novembre 2026 sull'API ufficiale Morpho e su DefiLlama: vault Gauntlet Prime su Base circa 4,3%, Steakhouse su Base 3,2-4,1%, vault Steakhouse e Gauntlet Prime su Ethereum circa 2,4-2,5%. Il rialzo del 19 novembre è rientrato. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 29 novembre 2026 sull'API ufficiale Morpho e su DefiLlama: vault Gauntlet Prime e Steakhouse Prime su Base circa 4,2%, Steakhouse USDC su Base circa 3,2%, vault Steakhouse e Gauntlet Prime su Ethereum circa 3,1-3,2%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 25-45€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-43€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1781,8 +1795,8 @@ window.PROMO_DATA = {
     },
     {
       "aggiunta": "2026-11-15",
-      "aggiornata": "2026-11-28",
-      "novita": "Il 2% non compare più sul sito Webank e le fonti non concordano sulla fine del tasso: verifica abbassata.",
+      "aggiornata": "2026-11-29",
+      "novita": "Confermato sul sito ufficiale Webank che il 2% vale fino al 31 marzo 2027: le date diverse dei comparatori erano di edizioni precedenti.",
       "italia": null,
       "rischio": "basso",
       "id": "webank-2",
@@ -1810,9 +1824,9 @@ window.PROMO_DATA = {
       "costi": "Canone 0€",
       "referral": null,
       "link": "https://www.webank.it/",
-      "fonte": "https://www.webank.it/webankpub/wbresp/home.do",
-      "verifica": "bassa",
-      "note": "Il 28 novembre 2026 il 2% non compare più sul sito Webank. I comparatori non sono d'accordo su quando finisce il tasso (31 dicembre 2026 secondo SosTariffe e MilanoFinanza) e nessuna fonte trovata conferma il 31 marzo 2027: controlla le condizioni sul foglio informativo prima di aprire.",
+      "fonte": "https://www.webank.it/contocorrente.html",
+      "verifica": "alta",
+      "note": "Condizioni confermate il 29 novembre 2026 sulla pagina ufficiale webank.it/contocorrente.html: canone zero per richieste entro il 3 dicembre 2026 e 2% lordo fino al 31 marzo 2027. Le date diverse (30 settembre o 31 dicembre 2026) indicate da alcuni comparatori si riferiscono a edizioni precedenti.",
       "profittevole": false,
       "profitto": "È un tasso sulla giacenza e serve spostare lo stipendio: su 10.000€ circa 45€ netti in 4 mesi e mezzo."
     },
@@ -2371,26 +2385,26 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2026-12-29",
       "aggiunta": "2026-11-25",
-      "aggiornata": "2026-11-25",
-      "novita": "",
+      "aggiornata": "2026-11-29",
+      "novita": "Confermata su documento ufficiale Poste la scadenza del 29 dicembre 2026; chi rimborsa prima dei 4 anni riceve solo il capitale, senza interessi.",
       "requisiti": [
         "Avere un libretto di risparmio postale (smart o ordinario) o un conto BancoPosta intestato come il buono",
         "Portare nuova liquidità versata dal 13 novembre 2026, solo con bonifico, assegni bancari o circolari, accredito di stipendio o pensione",
-        "Sottoscrivere il buono dal 17 novembre 2026 (fine indicata al 29 dicembre 2026, salvo chiusura anticipata)"
+        "Sottoscrivere il buono dal 17 novembre al 29 dicembre 2026 (serie TF004A261117, salvo chiusura anticipata)"
       ],
       "termini": [
         "4% lordo annuo, interessi pagati tutti alla scadenza dei 4 anni; circa 3,52% netto (QuiFinanza)",
         "Tassazione agevolata al 12,5%, più imposta di bollo",
         "Nessun costo di emissione o di rimborso; garantito dallo Stato",
-        "Rimborsabile in anticipo in ogni momento, ma gli interessi in caso di rimborso anticipato vanno controllati nel foglio informativo (nell'edizione precedente non ne spettavano)",
-        "Importi minimo e massimo non verificati"
+        "Rimborsabile in anticipo in ogni momento, ma in quel caso ricevi solo il capitale versato, senza interessi (documento ufficiale Poste)",
+        "Importi minimo e massimo della nuova serie non verificati"
       ],
       "costi": "Nessun costo di sottoscrizione o rimborso; imposta di bollo",
       "referral": null,
       "link": "https://www.poste.it/",
-      "fonte": "https://quifinanza.it/economia/investimenti/poste-italiane-buono-premium-4-anni/1024499/",
-      "verifica": "media",
-      "note": "Pagina ufficiale Poste non raggiungibile oggi (404). Tasso e requisiti da QuiFinanza (16 novembre 2026) e Trend Online; la data di fine del 29 dicembre 2026 è riportata da Facile.it ma non confermata su fonte ufficiale. La data del 29 dicembre potrebbe essere ripresa dalla serie 2025, che chiudeva lo stesso giorno.",
+      "fonte": "https://www.media.poste.it/28c654f7-0122-4d5f-ab7f-a34983f1331f/file/storico-buoni-premium-4anni",
+      "verifica": "alta",
+      "note": "Tasso 4% e periodo 17 novembre – 29 dicembre 2026 confermati dal documento ufficiale Poste 'Storico dei tassi Buoni Premium 4 anni' (edizione novembre 2026). Foglio informativo della nuova serie non trovato online; pagine prodotto di poste.it non raggiungibili (404).",
       "profittevole": false,
       "profitto": "Buon tasso netto grazie alla tassazione al 12,5%, ma il capitale resta fermo 4 anni per avere il rendimento pieno e serve nuova liquidità.",
       "italia": null
@@ -2484,24 +2498,24 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2026-12-31",
       "aggiunta": "2026-11-28",
-      "aggiornata": "2026-11-28",
-      "novita": "",
+      "aggiornata": "2026-11-29",
+      "novita": "Dal foglio informativo ufficiale: il 4% è lordo, dopo 6 mesi il tasso scende allo 0,001% e c'è il bollo di 34,20€ l'anno sopra i 5.000€ di giacenza media.",
       "requisiti": [
         "Essere nuovo cliente MeglioBanca",
         "Aprire il conto Turbo Cash 2.0 entro il 31 dicembre 2026"
       ],
       "termini": [
         "4% annuo per i primi 6 mesi, fino a un massimo di 300.000€ per conto",
-        "La pagina non dice se il 4% è lordo o netto: consideralo lordo (26% di tasse)",
-        "La pagina non indica il tasso dopo i 6 mesi né come vengono pagati gli interessi: leggi il foglio informativo",
+        "Il 4% è lordo: sugli interessi si paga il 26% di tasse",
+        "Dopo i 6 mesi il tasso scende allo 0,001%; gli interessi vengono accreditati una volta all'anno",
         "Depositi protetti dal Fondo Interbancario fino a 100.000€"
       ],
-      "costi": "Tenuta conto 0€, bonifici SEPA 0€, internet banking 0€; imposta di bollo da verificare",
+      "costi": "Tenuta conto 0€, bonifici SEPA 0€, internet banking 0€; imposta di bollo 34,20€ l'anno se la giacenza media supera 5.000€",
       "referral": null,
       "link": "https://www.megliobanca.it/conto-corrente",
-      "fonte": "https://www.megliobanca.it/conto-corrente",
-      "verifica": "media",
-      "note": "Tasso, tetto e scadenza letti sul sito ufficiale il 28 novembre 2026 (confermati da Segugio), ma il testo della pagina è incompleto. Promarketer indicava aperture entro il 15 novembre: fa fede il sito ufficiale.",
+      "fonte": "https://www.megliobanca.it/wp-content/uploads/2026/11/20261113-FI_MeglioBanca-FI.pdf",
+      "verifica": "alta",
+      "note": "Tasso, tetto e scadenza confermati sul sito ufficiale e sul foglio informativo del 13 novembre 2026. Con SPID o videoselfie serve un versamento iniziale minimo di 50€.",
       "profittevole": false,
       "profitto": "È un tasso sulla liquidità: 10.000€ per 6 mesi rendono circa 150€ netti, il guadagno dipende dal capitale.",
       "italia": null
@@ -2542,6 +2556,46 @@ window.PROMO_DATA = {
       "note": "Condizioni lette sul sito ufficiale Credem e nel regolamento il 28 novembre 2026. Facile.it riporta date e tetti diversi (fino al 31 maggio 2027, 210€): sono superati.",
       "profittevole": false,
       "profitto": "Per avere i 100€ bisogna spendere 2.500€ con la carta in 5 mesi: è un 4% sulle spese, non un premio alto.",
+      "italia": null
+    },
+    {
+      "id": "freedom24-welcome-azioni",
+      "nome": "Freedom24: da 1 a 20 azioni in regalo",
+      "provider": "Freedom24 (Freedom Finance Europe Ltd)",
+      "categoria": "conto",
+      "valore": "Da 1 a 20 azioni gratis",
+      "valoreStima": 10,
+      "sintesi": "Chi apre un conto Freedom24 entro il 31 dicembre 2026 e versa almeno 1.000€ riceve da 1 a 20 azioni scelte a caso, in base a quanto versa.",
+      "facilita": 3,
+      "tempo": "30 minuti più i giorni del bonifico",
+      "capitale": "Almeno 1.000€ da versare sul conto",
+      "rischio": "medio",
+      "scadenza": "2026-12-31",
+      "aggiunta": "2026-11-29",
+      "aggiornata": "2026-11-29",
+      "novita": "",
+      "requisiti": [
+        "Registrarsi a Freedom24 tra il 1° agosto e il 31 dicembre 2026 ed essere residenti nell'UE (esclusi i Paesi Bassi)",
+        "Versare almeno 1.000€ nel periodo della promo: da 1.000€ a 4.999€ 1 azione (codice WELCOME1); da 5.000€ 4 azioni (WELCOME5 + WELCOME1); da 20.000€ 10 azioni (aggiungi WELCOME20); da 50.000€ 20 azioni (aggiungi WELCOME50)",
+        "Inserire i codici uno alla volta: sul sito in Profilo > 'Enter the promo code', nell'app in Menu > Bonus"
+      ],
+      "termini": [
+        "I codici valgono fino al 31 dicembre 2026 compreso",
+        "L'azione è scelta a caso da una lista: quelle di valore alto escono più di rado",
+        "Prelevare e poi riversare gli stessi soldi non conta come nuovo versamento",
+        "Con bonifico il codice si inserisce dopo l'accredito; con carta subito",
+        "Escluso chi ha già partecipato alla campagna precedente (scaduta il 31 ottobre 2026)",
+        "Tasse e spese sulle azioni ricevute sono a carico del cliente; il premio non si converte in contanti",
+        "Freedom24 può chiudere o prorogare la promo in qualsiasi momento; il regolamento non indica un periodo minimo di detenzione"
+      ],
+      "costi": "Apertura gratuita; commissioni di trading e tasse a carico del cliente (controlla il tariffario)",
+      "referral": null,
+      "link": "https://freedom24.com",
+      "fonte": "https://freedom24.com/download/documents/1338/Marketing_campaign_Welcome_2026_November_01112026_31122026",
+      "verifica": "alta",
+      "note": "Regolamento ufficiale della campagna valida dal 1° novembre al 31 dicembre 2026, confermato da qualebroker.com. Freedom24 è un broker con sede a Cipro autorizzato da CySEC (licenza 275/15) e operante in Italia con passaporto UE. I codici WELCOME sono pubblici, non personali.",
+      "profittevole": false,
+      "profitto": "Serve versare almeno 1.000€ per ricevere di solito una sola azione scelta a caso, spesso di valore basso: il guadagno è piccolo e incerto.",
       "italia": null
     }
   ],
