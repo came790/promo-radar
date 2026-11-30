@@ -1,6 +1,18 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-11-29",
+  "aggiornato": "2026-11-30",
   "changelog": [
+    {
+      "data": "2026-11-30",
+      "voci": [
+        "Nuove: Banca AideXa X Risparmio Libero (3,65% lordo senza vincoli fino al 31 dicembre 2027, foglio informativo ufficiale), Banca Sistema Conto Deposito (4% lordo vincolato 12 mesi e 3% sul deposito flessibile per chi apre entro il 31 dicembre), Bit2Me (15€ in Bitcoin con link invito e acquisto da 100€, exchange autorizzato MiCA, verifica media) e buddy UniCredit Genius Pay (30€ sulla carta di un figlio di 11-17 anni che spende 30€, richieste entro il 20 gennaio 2027).",
+        "Ultimo giorno oggi, 30 novembre, nessuna proroga o nuova edizione trovata: Tinaba VALOREMESE, BPER cashback, Credem Link (buono Amazon 200€ e cashback 4%), XTB azione Enel e canone gratuito Crédit Agricole (i buoni Amazon Crédit Agricole restano fino al 12 gennaio 2027). Da domani compariranno tra le Scadute.",
+        "In scadenza nei prossimi 10 giorni: Kraken Black Friday il 1° dicembre (ore 15 italiane); Webank 2% e canone gratuito Banco BPM il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; CA Auto Bank 3,75% e Tinaba deposito il 9 dicembre; OKX Deposit Bonus il 10 dicembre. BBVA 4%+4% scade l'11 dicembre.",
+        "Freedom24: aggiunta nelle note l'indicazione (da comparatore) di fare il versamento minimo entro 30 giorni dall'apertura.",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple, con rendimenti nei range indicati).",
+        "Nessuna promo rimossa. Non inserite: Rendimax 4% (la pagina ufficiale indica i tassi 'in attesa di approvazione'), Banca Progetto 4% (una sola fonte), Fideuram Direct 3,75% (solo un forum), Scalable 2,60%, Mediolanum Time Deposit e Credem Deposito Più (in scadenza oggi).",
+        "Siti non raggiungibili oggi (Revolut, bancamediolanum.it, findomestic.it, regolamento Freedom24, facile.it, sostariffe.it, pagina partner Bitvavo): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-11-29",
       "voci": [
@@ -275,18 +287,6 @@ window.PROMO_DATA = {
         "Corretta la promo 100€ Amazon: è di Banco BPM (Conto You), non di Credem. La promo Credem è scaduta il 30 settembre.",
         "In scadenza a breve: Banco BPM Conto You il 21 ottobre; SelfyConto il 30 ottobre; Tinaba e IBL Banca il 31 ottobre.",
         "Nessuna promo rimossa. Isybank e Hello bank! non hanno nuove promo di apertura conto confermate."
-      ]
-    },
-    {
-      "data": "2026-10-06",
-      "voci": [
-        "Primo caricamento del catalogo tra conti, liquidità, exchange crypto, airdrop e DeFi.",
-        "Buddybank: il bonus maggiorato da 80€ è terminato il 4 ottobre, si torna a 50€.",
-        "Isybank: la promo #amici (30€ Amazon) è scaduta il 30 settembre, non inserita in attesa della nuova edizione.",
-        "Ogni promo ora è classificata come profittevole o non profittevole in base al rapporto tra impegno richiesto e guadagno.",
-        "Nuova sezione Crypto con verifica della disponibilità in Italia per ogni exchange, airdrop e protocollo DeFi.",
-        "Aggiunte 7 promo crypto: Robinhood, Bybit EU, OKX, Crypto.com, Kraken, Bitpanda e la campagna punti xStocks.",
-        "Rimosse Polymarket (bloccato dall'ADM) ed Ethena (non offerto in UE)."
       ]
     }
   ],
@@ -2593,9 +2593,170 @@ window.PROMO_DATA = {
       "link": "https://freedom24.com",
       "fonte": "https://freedom24.com/download/documents/1338/Marketing_campaign_Welcome_2026_November_01112026_31122026",
       "verifica": "alta",
-      "note": "Regolamento ufficiale della campagna valida dal 1° novembre al 31 dicembre 2026, confermato da qualebroker.com. Freedom24 è un broker con sede a Cipro autorizzato da CySEC (licenza 275/15) e operante in Italia con passaporto UE. I codici WELCOME sono pubblici, non personali.",
+      "note": "Regolamento ufficiale della campagna valida dal 1° novembre al 31 dicembre 2026, confermato da qualebroker.com. Freedom24 è un broker con sede a Cipro autorizzato da CySEC (licenza 275/15) e operante in Italia con passaporto UE. I codici WELCOME sono pubblici, non personali. Secondo qualebroker.com il versamento minimo va fatto entro 30 giorni dall'apertura del conto (il regolamento ufficiale non è stato raggiungibile oggi per confermarlo): meglio versare subito.",
       "profittevole": false,
       "profitto": "Serve versare almeno 1.000€ per ricevere di solito una sola azione scelta a caso, spesso di valore basso: il guadagno è piccolo e incerto.",
+      "italia": null
+    },
+    {
+      "id": "aidexa-libero-3-65",
+      "nome": "Banca AideXa X Risparmio Libero: 3,65% senza vincoli fino a fine 2027",
+      "provider": "Banca AideXa",
+      "categoria": "liquidita",
+      "valore": "3,65% lordo fino al 31/12/2027",
+      "valoreStima": 0,
+      "sintesi": "Conto deposito libero (soldi prelevabili quando vuoi, senza preavviso) al 3,65% lordo fisso fino al 31 dicembre 2027 per i nuovi clienti. Non serve aprire un conto corrente AideXa.",
+      "facilita": 3,
+      "tempo": "20 minuti, apertura solo online",
+      "capitale": "Da 1.000€ a 250.000€",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-11-30",
+      "aggiornata": "2026-11-30",
+      "novita": "",
+      "requisiti": [
+        "Persona fisica consumatrice residente in Italia",
+        "Aprire X Risparmio Libero online e versare almeno 1.000€ con bonifico dal proprio conto di appoggio (anche di un'altra banca) entro 10 giorni lavorativi",
+        "Il tasso promozionale è indicato sul sito per i nuovi clienti del Libero; si può avere un solo conto Libero"
+      ],
+      "termini": [
+        "Tasso 3,65% annuo lordo fino al 31 dicembre 2027, poi 0,50% dal 1° gennaio 2028 (foglio informativo n. 28 in vigore dal 6 novembre 2026)",
+        "Prelievi parziali senza preavviso, purché restino almeno 1.000€; si possono fare altri versamenti",
+        "Massimo 250.000€ in totale su tutti i depositi AideXa intestati alla stessa persona",
+        "Interessi pagati ogni trimestre e tassati al 26%; imposta di bollo 0,20% annuo a carico del cliente",
+        "Il sito non indica una data entro cui aprire il conto: l'offerta può essere ritirata per le nuove aperture",
+        "Deposito tutelato dal Fondo Interbancario fino a 100.000€"
+      ],
+      "costi": "Nessuna spesa di apertura o gestione; bollo 0,20% annuo",
+      "referral": null,
+      "link": "https://www.aidexa.it/conto-deposito-libero",
+      "fonte": "https://www.datocms-assets.com/50842/1772722879-xrl_foglio-informativo.pdf",
+      "verifica": "alta",
+      "note": "Tasso e scadenza letti sulla pagina ufficiale AideXa e nel foglio informativo il 30 novembre 2026. Alcuni comparatori riportano valori vecchi (2,35% o 3,5%): fa fede il foglio informativo.",
+      "profittevole": false,
+      "profitto": "È un tasso sul capitale, anche se libero: su 10.000€ per un anno sono circa 270€ netti, meno il bollo di 20€.",
+      "italia": null
+    },
+    {
+      "id": "banca-sistema-vincolato-4",
+      "nome": "Banca Sistema Conto Deposito: 4% vincolato 12 mesi",
+      "provider": "Banca Sistema",
+      "categoria": "liquidita",
+      "valore": "4% lordo a 12 mesi (2,96% netto)",
+      "valoreStima": 0,
+      "sintesi": "Conto deposito senza costi: vincolo a 12 mesi al 4% lordo per i vincoli attivati dal 9 novembre 2026. In più, chi apre il conto entro il 31 dicembre 2026 ha il 3% sul deposito flessibile (soldi ritirabili con 32 giorni di preavviso).",
+      "facilita": 3,
+      "tempo": "20 minuti online",
+      "capitale": "Da 1.000€ (multipli di 1.000€) da vincolare 12 mesi",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-11-30",
+      "aggiornata": "2026-11-30",
+      "novita": "",
+      "requisiti": [
+        "Persona fisica consumatrice maggiorenne, residente in Italia",
+        "Aprire il Conto Deposito Banca Sistema (online o in filiale) indicando un conto corrente di appoggio a tuo nome",
+        "Attivare un vincolo da almeno 1.000€ (multipli di 1.000€)"
+      ],
+      "termini": [
+        "Vincolo non svincolabile: 3 mesi 3%, 6 mesi 3,25%, 12 mesi 4%, da 18 a 60 mesi 3,75% (tassi per vincoli attivati dal 9 novembre 2026, finché il foglio informativo non cambia)",
+        "Vincolo svincolabile (32 giorni di preavviso, ma sulle somme ritirate non si prendono interessi): fino al 3,80%",
+        "Deposito Flessibile: 3% lordo fino al 31 dicembre 2026 per chi apre il conto entro quella data, poi almeno 2,50% fino al 31 marzo 2027; tasso base 1%, preavviso 32 giorni",
+        "Tasso del vincolo fisso per tutta la durata; i soldi del vincolo non svincolabile restano bloccati fino alla scadenza",
+        "Interessi tassati al 26%; imposta di bollo addebitata sul conto deposito ogni anno al 31 dicembre",
+        "Nessun canone, bonifici gratuiti; deposito tutelato dal Fondo Interbancario fino a 100.000€"
+      ],
+      "costi": "Canone 0€, apertura e chiusura 0€; imposta di bollo 0,20% annuo",
+      "referral": null,
+      "link": "https://www.bancasistema.it/",
+      "fonte": "https://www.bancasistema.it/uploads/FI_Conto_Deposito_Consumatori_2026_10_26_29faa1441c.pdf",
+      "verifica": "alta",
+      "note": "Tassi letti nel foglio informativo ufficiale (condizioni in vigore dal 9 novembre 2026). Non è una promo a scadenza fissa: i tassi dei nuovi vincoli possono cambiare in qualsiasi momento.",
+      "profittevole": false,
+      "profitto": "Capitale bloccato 12 mesi: 10.000€ rendono circa 296€ netti, meno il bollo.",
+      "italia": null
+    },
+    {
+      "id": "bit2me-15-btc",
+      "nome": "Bit2Me: 15€ in Bitcoin con link invito",
+      "provider": "Bit2Me",
+      "categoria": "crypto",
+      "valore": "15€ in BTC",
+      "valoreStima": 15,
+      "sintesi": "Exchange spagnolo autorizzato MiCA. Registrandoti da un link invito e comprando almeno 100€ di crypto ricevi 15€ in Bitcoin.",
+      "facilita": 4,
+      "tempo": "15 minuti + verifica identità",
+      "capitale": "100€ di acquisto crypto",
+      "rischio": "medio",
+      "scadenza": null,
+      "aggiunta": "2026-11-30",
+      "aggiornata": "2026-11-30",
+      "novita": "",
+      "requisiti": [
+        "Registrarsi a Bit2Me da un link invito (senza invito il bonus non c'è)",
+        "Completare la verifica dell'identità",
+        "Fare un primo acquisto di crypto di almeno 100€ pagando con carta o con euro depositati (i depositi in crypto non valgono)"
+      ],
+      "termini": [
+        "Bonus di 15€ in Bitcoin accreditato dopo il primo acquisto",
+        "Secondo il regolamento ufficiale i premi non si possono prelevare, trasferire o convertire in euro per 30 giorni",
+        "L'importo minimo esatto e i tempi vengono mostrati in app quando accedi alla promo: controllali prima di comprare",
+        "Bit2Me può cambiare o chiudere la promo in qualsiasi momento; un sito di codici indica come scadenza il 25 dicembre 2026",
+        "Bit2Me non fa da sostituto d'imposta in Italia: crypto e bonus vanno dichiarati",
+        "Rischio di mercato sui 100€ di crypto acquistate; deposito con carta ha una commissione (circa 2,5%), il bonifico SEPA è gratis"
+      ],
+      "costi": "Nessun canone; commissioni di acquisto e vendita",
+      "referral": {
+        "testo": "Chi invita riceve un premio quando l'amico completa il primo acquisto; tipo e importo sono indicati in app.",
+        "valore": "variabile"
+      },
+      "link": "https://bit2me.com/it",
+      "fonte": "https://www.promarketer.it/investimenti/crypto/bonus/bit2me-bonus/",
+      "verifica": "media",
+      "note": "Importo e acquisto minimo da due comparatori concordi (promarketer.it aggiornato al 26 novembre 2026, vitepromo.com al 23 novembre 2026); il regolamento ufficiale degli inviti (legal.bit2me.com) non indica l'importo.",
+      "profittevole": true,
+      "profitto": "Compri 100€ di crypto che restano tue e ricevi 15€ in Bitcoin, bloccati per 30 giorni.",
+      "italia": {
+        "stato": "autorizzato",
+        "testo": "Autorizzato MiCA in Spagna dalla CNMV (luglio 2025), può operare in tutta l'UE, Italia compresa."
+      }
+    },
+    {
+      "id": "buddy-genius-pay-minori-30",
+      "nome": "buddy UniCredit: 30€ sulla carta Genius Pay per i figli (11-17 anni)",
+      "provider": "Buddybank (UniCredit)",
+      "categoria": "conto",
+      "valore": "30€",
+      "valoreStima": 30,
+      "sintesi": "Il genitore richiede la carta ricaricabile con IBAN Genius Pay per un figlio di 11-17 anni entro il 20 gennaio 2027; se il ragazzo spende almeno 30€ con la carta entro 30 giorni, riceve 30€ sulla carta.",
+      "facilita": 4,
+      "tempo": "15 minuti dall'app o dal sito buddy + 30€ di spese del ragazzo",
+      "capitale": "30€ di spesa con la carta del figlio",
+      "rischio": "basso",
+      "scadenza": "2027-01-20",
+      "aggiunta": "2026-11-30",
+      "aggiornata": "2026-11-30",
+      "novita": "",
+      "requisiti": [
+        "Avere un figlio tra 11 e 17 anni residente in Italia, senza rapporti attuali o passati con UniCredit",
+        "Il genitore richiede e ottiene l'emissione della carta Genius Pay per il figlio tra il 23 novembre 2026 e il 20 gennaio 2027 (dall'app buddy se già cliente, altrimenti dal sito)",
+        "Entro 30 giorni dall'emissione il ragazzo fa pagamenti con la carta per almeno 30€ in totale (POS, online, Apple Pay/Google Pay dai 14 anni)"
+      ],
+      "termini": [
+        "Bonus di 30€ netti, uno solo per ragazzo, accreditato sulla carta del figlio entro 60 giorni lavorativi dalla transazione",
+        "Massimo 3 carte (3 figli diversi) per genitore",
+        "Non contano prelievi, ricariche verso altri conti o carte",
+        "Al momento dell'accredito la carta deve essere ancora attiva e senza blocchi",
+        "Si partecipa in automatico, senza codice"
+      ],
+      "costi": "Costi della carta Genius Pay da verificare nei documenti informativi nella sezione Trasparenza del sito buddy",
+      "referral": null,
+      "link": "https://www.buddybank.com/promo-e-vantaggi/promo-gpay-minori/",
+      "fonte": "https://www.buddybank.com/wp-content/uploads/2026/11/Istruzioni-Genius-Pay-30-per-te.pdf",
+      "verifica": "alta",
+      "note": "Condizioni lette nelle istruzioni ufficiali UniCredit 'Genius Pay 30 per te' il 30 novembre 2026. Vale solo per figli minorenni: chi non ha figli tra 11 e 17 anni non può usarla.",
+      "profittevole": true,
+      "profitto": "Il ragazzo spende 30€ in acquisti normali e ne riceve 30€ (100%).",
       "italia": null
     }
   ],
