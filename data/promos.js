@@ -1,6 +1,20 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-11-30",
+  "aggiornato": "2026-12-01",
   "changelog": [
+    {
+      "data": "2026-12-01",
+      "voci": [
+        "Nuove: Kraken New Customer Bitcoin Reward (da 5$ a 100$ in BTC estratti a sorte con 100$ di deposito e scambi, link partner, fino al 30 aprile 2027), Deutsche Bank db Time Deposit (3,5% lordo vincolato 6 mesi sulla nuova liquidità, entro il 31 dicembre) e Banca Progetto Conto Progetto (4% lordo dal 1° dicembre 2026 al 30 giugno 2027, verifica media).",
+        "Tinaba VALOREMESE: prorogata al 28 dicembre 2026 secondo il regolamento ufficiale, condizioni invariate.",
+        "Crédit Agricole: il canone gratuito è finito con le richieste del 30 novembre, nessuna proroga trovata; i buoni Amazon restano fino al 12 gennaio 2027.",
+        "Maple syrupUSDC: link aggiornato ad app.maple.finance (syrup.fi dismesso), rendimento circa 5,25%.",
+        "Scadute, nessuna proroga o nuova edizione trovata: BPER cashback, Credem Link (buono Amazon 200€ e cashback 4%, chi ha aperto deve registrarsi al cashback entro il 18 dicembre), XTB azione Enel e Kraken Black Friday (finita oggi alle 15). Restano nella sezione Scadute.",
+        "In scadenza nei prossimi 10 giorni: Webank 2% il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; CA Auto Bank 3,75% e Tinaba deposito il 9 dicembre; OKX Deposit Bonus il 10 dicembre; BBVA 4%+4% e Webank 100€ Amazon l'11 dicembre.",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave e Morpho, con rendimenti nei range indicati).",
+        "Nessuna promo rimossa. Non inserite: Widiba Classic 3,5% (data non confermata, sito non raggiungibile), Banca Ifis Rendimax (tassi ancora 'in attesa di approvazione'), codice Tinaba TINABA2026 (solo un comparatore), CEX.IO (autorizzazione MiCA non verificata).",
+        "Siti non raggiungibili oggi (BBVA, Revolut, UniCredit/buddy, Freedom24, Coinbase, Bitvavo, Banca Progetto, Widiba, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-11-30",
       "voci": [
@@ -275,19 +289,6 @@ window.PROMO_DATA = {
         "In scadenza: Fineco Codice Amico il 15 ottobre; Banco BPM Conto You il 21 ottobre; SelfyConto il 30 ottobre; Tinaba e IBL Banca il 31 ottobre; ING e Crédit Agricole il 2 novembre.",
         "Confermate senza variazioni: ING (4% e Codice Amico), Revolut, Crédit Agricole, HYPE, Tinaba, Banco BPM, Buddybank, Trade Republic, Bitpanda, Robinhood, Bybit EU. Nessuna promo rimossa."
       ]
-    },
-    {
-      "data": "2026-10-09",
-      "voci": [
-        "Nuova: Bitvavo, 10€ di benvenuto con un deposito di 10€ (exchange autorizzato MiCA nei Paesi Bassi).",
-        "Buddybank: il bonus da 80€ è stato prorogato fino al 16 novembre 2026 (non era finito il 4 ottobre).",
-        "Bitpanda: trovate le condizioni, 25€ in Bitcoin con codice HELLOBITPANDA e 100€ di acquisto crypto. Ora è profittevole.",
-        "Robinhood: confermata l'autorizzazione MiCA (Banca di Lituania), utilizzabile dall'Italia.",
-        "Young Platform: il bonus è di 5-10€ in crediti per le commissioni, non prelevabili, e richiede 50€ di acquisto. Resta non profittevole.",
-        "Corretta la promo 100€ Amazon: è di Banco BPM (Conto You), non di Credem. La promo Credem è scaduta il 30 settembre.",
-        "In scadenza a breve: Banco BPM Conto You il 21 ottobre; SelfyConto il 30 ottobre; Tinaba e IBL Banca il 31 ottobre.",
-        "Nessuna promo rimossa. Isybank e Hello bank! non hanno nuove promo di apertura conto confermate."
-      ]
     }
   ],
   "promo": [
@@ -468,8 +469,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2027-01-12",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-26",
-      "novita": "Il conto deposito ora rende il 4% lordo per 6 mesi (prima 4 mesi) sulla nuova liquidità, con vincolo di almeno 5.000€; confermati i buoni Amazon fino a 800€.",
+      "aggiornata": "2026-12-01",
+      "novita": "Il canone gratuito è finito con le richieste del 30 novembre (nessuna proroga trovata). I buoni Amazon restano fino al 12 gennaio 2027.",
       "requisiti": [
         "Aprire il conto online da nuovo cliente entro il 12 gennaio 2027",
         "50€: welcome bonus con codice VISA e una transazione con carta entro 60 giorni",
@@ -480,12 +481,12 @@ window.PROMO_DATA = {
       "termini": [
         "Premi in buoni regalo Amazon, non in denaro",
         "Solo nuovi clienti",
-        "Il canone gratuito vale per le richieste di apertura entro il 30 novembre 2026",
+        "Il canone gratuito valeva per le richieste di apertura entro il 30 novembre 2026: per le aperture da dicembre non è stata trovata una proroga, controlla il canone nel foglio informativo",
         "Conto deposito: 4% annuo lordo per vincoli a 6 mesi, solo su nuova liquidità, minimo 5.000€ (massimo 500.000€); offerta valida fino a revoca, plafond 300 milioni",
         "Carta di debito gratuita per 2 anni, poi 2€/mese; carta di credito 49,99€/anno",
         "Oltre a VISA, un comparatore indica anche i codici UNIBOXCA2025 e WIZBII"
       ],
-      "costi": "Canone conto 0€; carta di debito gratis 2 anni, poi 2€/mese",
+      "costi": "Canone conto: gratis solo per le richieste fino al 30 novembre 2026, per le nuove aperture verifica il foglio informativo; carta di debito gratis 2 anni, poi 2€/mese",
       "referral": {
         "testo": "50€ in buoni Amazon per ogni amico che apre il conto, più altri 50€ se l'amico accredita lo stipendio; massimo 5 amici (500€).",
         "valore": "50-100€ ad amico, max 500€"
@@ -546,12 +547,12 @@ window.PROMO_DATA = {
       "tempo": "15 minuti + cambio accredito stipendio e domiciliazioni",
       "capitale": "Stipendio da 800€ + somma in deposito vincolato 12 mesi",
       "rischio": "basso",
-      "scadenza": "2026-11-30",
+      "scadenza": "2026-12-28",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-15",
-      "novita": "Aggiunto il programma Invita un amico: 10€ (20€ con Premium) a chi invita e 10€ all'amico, secondo il comparatore. Condizioni della promo VALOREMESE invariate, adesione entro il 30 novembre.",
+      "aggiornata": "2026-12-01",
+      "novita": "Promo prorogata: adesione con codice VALOREMESE fino al 28 dicembre 2026 (prima era il 30 novembre). Condizioni invariate.",
       "requisiti": [
-        "Registrarsi su Tinaba inserendo il codice VALOREMESE entro il 30 novembre 2026",
+        "Registrarsi su Tinaba inserendo il codice VALOREMESE entro il 28 dicembre 2026",
         "Accreditare uno stipendio o pensione di almeno 800€ al mese (non valgono più accrediti piccoli sommati)",
         "Domiciliare almeno un addebito diretto (SDD) da almeno 20€",
         "Attivare un Conto Deposito vincolato a 12 mesi entro 60 giorni dall'adesione e tenerlo attivo"
@@ -566,13 +567,13 @@ window.PROMO_DATA = {
       ],
       "costi": "Piano Start 0€",
       "referral": {
-        "testo": "Programma 'Invita un amico' secondo il comparatore: 10€ a chi invita con piano Start (20€ con Premium) e 10€ all'amico. Controlla le condizioni in app.",
+        "testo": "Programma 'Invita un amico' (regolamento ufficiale, fino al 28 dicembre 2026): 10€ a chi invita con piano Start (20€ con Premium) e 10€ all'amico, che deve ricaricare almeno 20€ entro 30 giorni.",
         "valore": "10-20€ ad amico"
       },
       "link": "https://www.tinaba.bancaprofilo.it/",
       "fonte": "https://tinaba.bancaprofilo.it/promozioni-e-regolamenti-valore",
       "verifica": "alta",
-      "note": "Regolamento sulla pagina ufficiale Tinaba; il testo cita anche una 'prima proroga' al 31 ottobre, ma il periodo di adesione indicato termina il 30 novembre 2026. Il valore stimato (80€) è un esempio con 100€ di bollette al mese.",
+      "note": "Regolamento sulla pagina ufficiale Tinaba (letto il 1° dicembre 2026): periodo dal 12 ottobre al 28 dicembre 2026, dopo una prima proroga al 31 ottobre e una seconda al 30 novembre. Alcuni comparatori indicano ancora il 30 novembre. Il valore stimato (80€) è un esempio con 100€ di bollette al mese.",
       "profittevole": true,
       "profitto": "Nessuna spesa extra: 20€ subito e il 5% di bollette che paghi comunque (es. 100€/mese = 5€/mese). Devi però spostare stipendio e domiciliazioni e vincolare una somma per 12 mesi.",
       "italia": null
@@ -1960,14 +1961,14 @@ window.PROMO_DATA = {
       "rischio": "alto",
       "scadenza": null,
       "aggiunta": "2026-11-16",
-      "aggiornata": "2026-11-27",
-      "novita": "Depositi in syrupUSDC ancora in calo (circa 614 milioni di dollari, -35% in 30 giorni); rendimento stabile intorno al 5% (5,1% a 7 e a 30 giorni).",
+      "aggiornata": "2026-12-01",
+      "novita": "Link aggiornato: secondo Maple il vecchio sito syrup.fi è stato dismesso e syrupUSDC si usa da app.maple.finance. Rendimento circa 5,25%, depositi circa 602 milioni di dollari.",
       "requisiti": [
         "Wallet self-custody con USDC",
-        "Collegare il wallet all'app Maple (syrup.fi) e depositare"
+        "Collegare il wallet all'app Maple (app.maple.finance) e depositare"
       ],
       "termini": [
-        "Rendimento variabile: a fine novembre 2026 circa 5-5,1% (RWA.xyz e DefiLlama); in passato anche oltre il 6%",
+        "Rendimento variabile: al 1° dicembre 2026 circa 5,2-5,3% (DefiLlama); in passato anche oltre il 6%",
         "Rischio di credito: se i prestiti a istituzioni non vengono restituiti si può perdere capitale",
         "A novembre 2026 i depositi totali in syrupUSDC sono calati molto: circa 614 milioni di dollari, -35% in 30 giorni secondo RWA.xyz (27 novembre)",
         "A novembre 2026 il cofondatore e presidente Joe Flanagan ha lasciato Maple per divergenze sulla strategia; anche il COO lascia dal 27 novembre (Cointelegraph, post ufficiale Maple)",
@@ -1976,7 +1977,7 @@ window.PROMO_DATA = {
       ],
       "costi": "Commissioni di rete",
       "referral": null,
-      "link": "https://syrup.fi/",
+      "link": "https://app.maple.finance/",
       "fonte": "https://app.rwa.xyz/assets/syrupUSDC",
       "verifica": "media",
       "note": "Rendimento da aggregatori (RWA.xyz, 27 novembre 2026): 7 giorni 5,12%, 30 giorni 5,07%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
@@ -2757,6 +2758,123 @@ window.PROMO_DATA = {
       "note": "Condizioni lette nelle istruzioni ufficiali UniCredit 'Genius Pay 30 per te' il 30 novembre 2026. Vale solo per figli minorenni: chi non ha figli tra 11 e 17 anni non può usarla.",
       "profittevole": true,
       "profitto": "Il ragazzo spende 30€ in acquisti normali e ne riceve 30€ (100%).",
+      "italia": null
+    },
+    {
+      "id": "kraken-bitcoin-reward",
+      "nome": "Kraken: da 5$ a 100$ in Bitcoin per i nuovi clienti",
+      "provider": "Kraken",
+      "categoria": "crypto",
+      "valore": "da 5$ a 100$ in BTC (estratto a sorte)",
+      "valoreStima": 12,
+      "sintesi": "Nuovi clienti registrati da un link partner Kraken che depositano e scambiano almeno 100$ entro 30 giorni ricevono un premio in Bitcoin estratto a sorte tra 5$ e 100$.",
+      "facilita": 3,
+      "tempo": "20 minuti + 30 giorni per i requisiti",
+      "capitale": "Deposito di almeno 100$ (circa 90€) e 100$ di scambi crypto",
+      "rischio": "medio",
+      "scadenza": "2027-04-30",
+      "aggiunta": "2026-12-01",
+      "aggiornata": "2026-12-01",
+      "novita": "",
+      "requisiti": [
+        "Registrarsi a Kraken da un link di un partner partecipante (non vale per chi ha già avuto un account)",
+        "Entro 30 giorni: verifica dell'identità livello Intermediate",
+        "Entro 30 giorni: depositare almeno 100$ in valuta (euro) e fare almeno 100$ di scambi crypto"
+      ],
+      "termini": [
+        "Premio in BTC estratto a sorte: 5$ (33%), 10$ (32%), 15$ (15%), 25$ (12%), 50$ (6%), 100$ (2%)",
+        "Non contano scambi tra stablecoin o da euro a stablecoin, xStocks, margine, futures e bundle",
+        "Accredito entro 14 giorni, poi 30 giorni prima di poter prelevare il premio",
+        "Un solo premio per persona e per famiglia; può finire prima se termina il budget",
+        "Probabilmente non si somma al bonus con link invito (20€), perché serve un link partner",
+        "Rischio di mercato sulle crypto acquistate"
+      ],
+      "costi": "Nessun canone; commissioni di trading e spread",
+      "referral": null,
+      "link": "https://www.kraken.com/it",
+      "fonte": "https://www.kraken.com/legal/promotions",
+      "verifica": "alta",
+      "note": "Regolamento ufficiale 'Kraken New Customer Bitcoin Reward' valido dal 1° novembre 2026 al 30 aprile 2027 per i residenti SEE: l'Italia non è citata per nome ma rientra nel SEE.",
+      "profittevole": false,
+      "profitto": "Nel 65% dei casi il premio è 5-10$ a fronte di 100$ da depositare e scambiare, con commissioni e spread: guadagno piccolo e incerto.",
+      "italia": {
+        "stato": "autorizzato",
+        "testo": "Autorizzato MiCA in Irlanda (Central Bank of Ireland), opera in Italia; promo aperta ai residenti SEE."
+      }
+    },
+    {
+      "id": "db-time-deposit-3-5",
+      "nome": "Deutsche Bank db Time Deposit: 3,5% vincolato 6 mesi",
+      "provider": "Deutsche Bank",
+      "categoria": "liquidita",
+      "valore": "3,5% lordo fisso per 6 mesi",
+      "valoreStima": 0,
+      "sintesi": "Vincolo promozionale di 6 mesi al 3,5% lordo sulla nuova liquidità versata nel db Conto Deposito, da 3.000€ a 500.000€, attivabile fino al 31 dicembre 2026.",
+      "facilita": 3,
+      "tempo": "20 minuti + bonifico",
+      "capitale": "Da 3.000€ a 500.000€ per vincolo, bloccati 6 mesi",
+      "rischio": "basso",
+      "scadenza": "2026-12-31",
+      "aggiunta": "2026-12-01",
+      "aggiornata": "2026-12-01",
+      "novita": "",
+      "requisiti": [
+        "Essere cliente consumatore titolare di un db Conto Deposito",
+        "Portare nuova liquidità con bonifico da altre banche (o da conti Deutsche Bank non intestati a te) direttamente sull'IBAN del Conto Deposito",
+        "Attivare il db Time Deposit promozionale entro il 31 dicembre 2026"
+      ],
+      "termini": [
+        "3,5% annuo lordo fisso per 6 mesi; sugli interessi si paga la ritenuta del 26%",
+        "Non si può svincolare prima della scadenza",
+        "Minimo 3.000€, massimo 500.000€ per singolo vincolo",
+        "Nuova liquidità calcolata come differenza tra entrate e uscite: la pagina è poco chiara sul db contocarta, controlla il foglio informativo",
+        "Diverso dal db Conto Promo (3,5% sul conto corrente) già in elenco"
+      ],
+      "costi": "Nessun costo di apertura e tenuta del Conto Deposito (sito ufficiale); bollo da verificare nel foglio informativo",
+      "referral": null,
+      "link": "https://www.gruppodb.com/db-conto-deposito/",
+      "fonte": "https://www.gruppodb.com/db-conto-deposito/",
+      "verifica": "alta",
+      "note": "Condizioni lette sulla pagina ufficiale Deutsche Bank il 1° dicembre 2026. La campagna sembra attiva da alcuni mesi.",
+      "profittevole": false,
+      "profitto": "È un tasso su capitale vincolato: con 10.000€ per 6 mesi sono circa 130€ netti.",
+      "italia": null
+    },
+    {
+      "id": "banca-progetto-4",
+      "nome": "Banca Progetto Conto Progetto: 4% fino a giugno 2027",
+      "provider": "Banca Progetto",
+      "categoria": "liquidita",
+      "valore": "4% lordo dal 1° dicembre 2026 al 30 giugno 2027",
+      "valoreStima": 0,
+      "sintesi": "Conto deposito libero per nuovi clienti: tasso promozionale del 4% lordo dal 1° dicembre 2026 al 30 giugno 2027, senza durata fissa ma con 32 giorni di preavviso per riavere i soldi.",
+      "facilita": 3,
+      "tempo": "20 minuti (apertura online)",
+      "capitale": "Da 1€ fino a 1.000.000€",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-12-01",
+      "aggiornata": "2026-12-01",
+      "novita": "",
+      "requisiti": [
+        "Essere nuovo cliente e aprire Conto Progetto (aperture dal 1° novembre 2026 secondo il comparatore)",
+        "Versare la somma da far rendere"
+      ],
+      "termini": [
+        "4% annuo lordo dal 1° dicembre 2026 al 30 giugno 2027 (a novembre era il 3%); poi tasso base 1%",
+        "Le somme tornano disponibili 32 giorni dopo la richiesta di svincolo",
+        "Sugli interessi si paga la ritenuta del 26%; bollo 0,20% annuo",
+        "Data limite per aprire il conto non indicata nelle fonti lette",
+        "Alcune fonti dicono che vale anche per i già clienti: non confermato"
+      ],
+      "costi": "Nessun costo di apertura e gestione; bollo 0,20% annuo",
+      "referral": null,
+      "link": "https://www.bancaprogetto.it/it/privati/risparmio/conto-progetto",
+      "fonte": "https://www.qualebanca.com/conti/recensioni/banca-progetto-conto-deposito",
+      "verifica": "media",
+      "note": "Dati dal comparatore qualebanca (aggiornato al 17 novembre 2026), coerenti con l'estratto della pagina ufficiale nei risultati di ricerca; il sito ufficiale non era leggibile. Controlla il foglio informativo prima di aprire.",
+      "profittevole": false,
+      "profitto": "È un tasso sul capitale: con 10.000€ per 7 mesi sono circa 170€ netti, con 32 giorni di preavviso per i prelievi.",
       "italia": null
     }
   ],
