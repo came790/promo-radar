@@ -1,6 +1,19 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-01",
+  "aggiornato": "2026-12-02",
   "changelog": [
+    {
+      "data": "2026-12-02",
+      "voci": [
+        "Crédit Agricole Conto Online: da dicembre il canone è gratis per i primi 9 mesi, poi 2€ al mese azzerabili (under 35, stipendio o pensione, patrimonio da 5.000€ o dossier titoli). Buoni Amazon invariati fino al 12 gennaio 2027.",
+        "Aave USDC: tasso su Ethereum salito a circa 3,8% (Base circa 4,5%, Arbitrum circa 6,2%), sempre nel range indicato.",
+        "Nessuna nuova promo aggiunta: non trovate nuove promo bancarie o di exchange MiCA ben documentate. Non inseriti: Bitvavo 25€ con 100€ di scambi (solo estratti di ricerca, sito non leggibile, possibile conflitto con la promo 'trading gratis fino a 10.000€'), Gate Europe (voucher a posti limitati), airdrop Extended XTEN (solo per chi aveva già punti) e Variational VAR (derivati con leva su piattaforma non autorizzata MiCA), Banca Ifis Rendimax e Widiba (fonti discordanti o assenti).",
+        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link (buono Amazon 200€ e cashback 4%: chi ha aperto deve registrarsi al cashback entro il 18 dicembre), XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute.",
+        "In scadenza nei prossimi 10 giorni: Webank 2% (canone zero) domani 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; CA Auto Bank 3,75%, Tinaba deposito e concorso Revolut buoni Amazon il 9 dicembre; OKX Deposit Bonus il 10 dicembre; BBVA 4%+4% e Webank 100€ Amazon l'11 dicembre.",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Morpho e Maple, con rendimenti nei range indicati). Banca Progetto 4% resta a verifica media (sito ufficiale non raggiungibile).",
+        "Nessuna promo rimossa.",
+        "Siti non raggiungibili oggi (BBVA, Revolut, UniCredit/buddy, Freedom24, Coinbase, Bitvavo, Banca Progetto, Trade Republic, Widiba, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-01",
       "voci": [
@@ -271,24 +284,6 @@ window.PROMO_DATA = {
         "Scadute da meno di 30 giorni (restano in Scadute): Fineco Codice Amico, Banco BPM Conto You, IBL Banca (vincolo attivabile entro il 15 novembre solo da chi ha aperto il conto entro il 31 ottobre), ING 4% e ING Codice Amico. Nessuna nuova edizione trovata. Nessuna promo rimossa.",
         "Alcuni comparatori (sostariffe, facile.it) non raggiungibili oggi: verifiche fatte con ricerche web, siti ufficiali e DefiLlama."
       ]
-    },
-    {
-      "data": "2026-10-11",
-      "voci": [
-        "Nuova: Fineco Codice Amico, 50€ a chi apre il conto con un codice entro il 15 ottobre e accredita lo stipendio (o completa un'altra azione). Edizione da confermare sul sito Fineco.",
-        "Nuova: BPER Conto Online, fino a 100€ di cashback (20€ al mese per 5 mesi spendendo 500€ al mese). Non profittevole: 4% della spesa.",
-        "DeFi: rendimenti in calo. Sky sUSDS circa 3,5-3,6%, Aave USDC circa 3,7%, vault Morpho circa 2,8-4,3%.",
-        "Crypto.com: cambiata la meccanica del bonus, ora fino a 75€ a traguardi di trading in 30 giorni. Resta non profittevole.",
-        "SelfyConto Mediolanum: il 4% è su un Time Deposit a 6 mesi da attivare entro il 6 novembre (da 100€), con stipendio accreditato. Resta non profittevole.",
-        "Grass: le ricompense della Fase 2 si riscattano in USDC entro il 22 gennaio 2027, solo per chi era attivo prima di giugno 2026.",
-        "BBVA: precisato il tetto del cashback, 4% su massimo 210€ di spesa al mese (8,40€ al mese, 50,40€ in 6 mesi). Promo invariata.",
-        "IBL Banca: la data di fine promo (31 ottobre) non è confermata con certezza dalla fonte, affidabilità abbassata a media.",
-        "OKX: una fonte indica ora 'fino a 50 USD' con codice invito, senza requisiti chiari. Classificazione invariata.",
-        "KuCoin: fonti discordanti. Un tracker del registro ESMA indica KuCoin EU autorizzato MiCA in Austria dal 27 novembre 2025, un'altra fonte parla di un divieto austriaco a febbraio 2026. Resta tra gli esclusi finché non è chiaro; nessuna promo per l'Italia trovata.",
-        "Non inserite: Krak (app di Kraken, 10$ con invito, requisiti non confermati), Isybank (promo #amici scaduta il 30 settembre, nuova edizione non confermata).",
-        "In scadenza: Fineco Codice Amico il 15 ottobre; Banco BPM Conto You il 21 ottobre; SelfyConto il 30 ottobre; Tinaba e IBL Banca il 31 ottobre; ING e Crédit Agricole il 2 novembre.",
-        "Confermate senza variazioni: ING (4% e Codice Amico), Revolut, Crédit Agricole, HYPE, Tinaba, Banco BPM, Buddybank, Trade Republic, Bitpanda, Robinhood, Bybit EU. Nessuna promo rimossa."
-      ]
     }
   ],
   "promo": [
@@ -469,8 +464,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2027-01-12",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-01",
-      "novita": "Il canone gratuito è finito con le richieste del 30 novembre (nessuna proroga trovata). I buoni Amazon restano fino al 12 gennaio 2027.",
+      "aggiornata": "2026-12-02",
+      "novita": "Da dicembre il conto online ha il canone gratis per i primi 9 mesi, poi 2€ al mese azzerabili (es. under 35 o con stipendio accreditato). Buoni Amazon invariati fino al 12 gennaio 2027.",
       "requisiti": [
         "Aprire il conto online da nuovo cliente entro il 12 gennaio 2027",
         "50€: welcome bonus con codice VISA e una transazione con carta entro 60 giorni",
@@ -481,20 +476,20 @@ window.PROMO_DATA = {
       "termini": [
         "Premi in buoni regalo Amazon, non in denaro",
         "Solo nuovi clienti",
-        "Il canone gratuito valeva per le richieste di apertura entro il 30 novembre 2026: per le aperture da dicembre non è stata trovata una proroga, controlla il canone nel foglio informativo",
+        "Canone gratuito per i primi 9 mesi, poi 2€ al mese azzerabili se hai meno di 35 anni, accrediti stipendio o pensione, hai un patrimonio di almeno 5.000€ o un dossier titoli attivo",
         "Conto deposito: 4% annuo lordo per vincoli a 6 mesi, solo su nuova liquidità, minimo 5.000€ (massimo 500.000€); offerta valida fino a revoca, plafond 300 milioni",
         "Carta di debito gratuita per 2 anni, poi 2€/mese; carta di credito 49,99€/anno",
         "Oltre a VISA, un comparatore indica anche i codici UNIBOXCA2025 e WIZBII"
       ],
-      "costi": "Canone conto: gratis solo per le richieste fino al 30 novembre 2026, per le nuove aperture verifica il foglio informativo; carta di debito gratis 2 anni, poi 2€/mese",
+      "costi": "Canone 0€ per i primi 9 mesi, poi 2€/mese azzerabili (under 35, stipendio o pensione accreditati, patrimonio da 5.000€ o dossier titoli); carta di debito gratis 2 anni, poi 2€/mese",
       "referral": {
         "testo": "50€ in buoni Amazon per ogni amico che apre il conto, più altri 50€ se l'amico accredita lo stipendio; massimo 5 amici (500€).",
         "valore": "50-100€ ad amico, max 500€"
       },
       "link": "https://www.credit-agricole.it/",
-      "fonte": "https://www.credit-agricole.it/privati/investimenti/conto-deposito",
+      "fonte": "https://www.credit-agricole.it/privati/conti/conto-online-credit-agricole",
       "verifica": "alta",
-      "note": "Confermato sul sito ufficiale Crédit Agricole (pagina conto deposito aggiornata al 20 novembre 2026). I codici UNIBOXCA2025 e WIZBII non compaiono sul sito ufficiale. Controlla il regolamento prima di aprire.",
+      "note": "Confermato sul sito ufficiale Crédit Agricole (pagina Conto Online, FAQ aggiornate al 30 novembre 2026). I codici UNIBOXCA2025 e WIZBII non compaiono sul sito ufficiale. Controlla il regolamento prima di aprire.",
       "profittevole": true,
       "profitto": "50€ con il benvenuto e altri 100€ con lo stipendio senza spese obbligatorie; gli scaglioni sulle spese da soli non convengono.",
       "italia": null
@@ -1234,8 +1229,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-25",
-      "novita": "Su Ethereum il tasso è risalito a circa 2,7% (era 1,9%); Arbitrum circa 4,1%; su Base è sceso a circa 4,3% (era 7,2%).",
+      "aggiornata": "2026-12-02",
+      "novita": "Su Ethereum il tasso è salito a circa 3,8% (era 2,7%); Base circa 4,5%, Arbitrum circa 6,2%.",
       "requisiti": [
         "Wallet con USDC su una rete supportata (Base, Arbitrum, Ethereum)",
         "Collegare il wallet all'app Aave e fare Supply"
@@ -1250,7 +1245,7 @@ window.PROMO_DATA = {
       "link": "https://app.aave.com/",
       "fonte": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
       "verifica": "media",
-      "note": "Tasso rilevato il 25 novembre 2026 su Aavescan e DefiLlama: Ethereum circa 2,7% (media 30 giorni circa 4%), Arbitrum circa 4,1%, Base circa 4,2-4,4% (in calo costante dal 21 novembre). Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
+      "note": "Tasso rilevato il 2 dicembre 2026 su DefiLlama: Ethereum circa 3,8%, Base circa 4,5%, Arbitrum circa 6,2% (media 30 giorni circa 4,2%). Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
       "profittevole": false,
       "profitto": "Rende in proporzione al capitale: su 1.000€ circa 20-50€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
@@ -2328,7 +2323,7 @@ window.PROMO_DATA = {
       "link": "https://tinaba.bancaprofilo.it/conto-deposito",
       "fonte": "https://tinaba.bancaprofilo.it/conto-deposito",
       "verifica": "alta",
-      "note": "Tassi confermati sul sito ufficiale; date e condizioni lette dal Foglio Informativo Banca Profilo di novembre 2026 (copia ospitata su un sito esterno). Il costo della membership Premium non è stato verificato su fonte ufficiale.",
+      "note": "Tassi confermati sul sito ufficiale; date e condizioni lette dal Foglio Informativo Banca Profilo di novembre 2026 (pubblicato sul sito ufficiale Tinaba). Il costo della membership Premium non è stato verificato su fonte ufficiale.",
       "profittevole": false,
       "profitto": "Capitale vincolato: su 10.000€ a 12 mesi al 3,5-4% sono circa 260-300€ netti, ma per il 4% servono Premium (a pagamento) e lo stipendio.",
       "italia": null
