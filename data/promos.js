@@ -1,6 +1,20 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-02",
+  "aggiornato": "2026-12-03",
   "changelog": [
+    {
+      "data": "2026-12-03",
+      "voci": [
+        "Nuove: Bitpanda codice BYAPANDA26 (3% del primo trasferimento di crypto da un altro exchange, massimo 1.000€ in EURCV, solo nuovi clienti, primi 1.000 partecipanti, fino al 31 dicembre) e Banca AideXa X Risparmio ProntoSmart (fino al 3,9% lordo a 12 mesi, verifica media per un dato netto che non torna).",
+        "Credem Link: partita la nuova edizione 'Dicembre 2026' con codice INVERNO. Buono Amazon da 200€ aprendo il conto dal 3 dicembre 2026 al 28 gennaio 2027 e facendo almeno 2 cose su 3 entro il 31 marzo 2027 (1.000€ di spese con carta, stipendio, PAC da 50€ al mese).",
+        "Banca Progetto 4%: confermato sul sito ufficiale, vale anche per i già clienti; verifica alzata ad alta.",
+        "DeFi: Aave USDC su Arbitrum sceso a circa 4,1% (Ethereum circa 3,6%, Base circa 4,5%); Morpho salito a circa 3,5% su Ethereum e fino a 4,35% su Base; Maple syrupUSDC sceso a circa 4,9%.",
+        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4% (chi ha aperto deve registrarsi al cashback entro il 18 dicembre), XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute.",
+        "In scadenza nei prossimi 10 giorni: Webank 2% (canone zero) e canone gratis online di Banco BPM Conto You oggi 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; CA Auto Bank 3,75%, Tinaba deposito e concorso Revolut buoni Amazon il 9 dicembre; OKX Deposit Bonus il 10 dicembre; BBVA 4%+4% e Webank 100€ Amazon l'11 dicembre.",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky).",
+        "Nessuna promo rimossa. Non inserite: Banca Ifis Rendimax (tassi 'in attesa di approvazione'), Bitvavo 25€ (fonti discordanti), illimity Premium 2% (canone 7€ al mese dal 2027), Tyche Bank (fonti discordanti), Robinhood deposit match di novembre (esclude l'Italia).",
+        "Siti non raggiungibili oggi (BBVA, Revolut, Findomestic, Bitvavo, Trade Republic, DefiLlama, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-02",
       "voci": [
@@ -267,22 +281,6 @@ window.PROMO_DATA = {
         "Scadute da meno di 30 giorni (restano in Scadute): Fineco Codice Amico (domani compie 30 giorni e verrà rimossa), IBL Banca, ING 4% per 12 mesi. Nessuna nuova edizione trovata. Nessuna promo rimossa.",
         "Non inserite: MeglioBanca (promo in scadenza il 15 novembre), Webank (scadenza 3 dicembre ma condizioni non chiare), Findomestic (promo da 150€ scaduta).",
         "Alcuni siti non raggiungibili oggi (BBVA, buddy UniCredit, sostariffe): verifiche fatte con ricerche web, comparatori e DefiLlama."
-      ]
-    },
-    {
-      "data": "2026-11-13",
-      "voci": [
-        "Nuova edizione Crédit Agricole: buoni Amazon fino a 800€ + 4% per 4 mesi, apertura entro il 12 gennaio 2027 (fonti di stampa, verifica media). Sostituisce la promo da 250€ scaduta il 2 novembre.",
-        "Nuova edizione SelfyConto Mediolanum (1 novembre - 31 dicembre 2026): fino a 250€ in buoni Amazon, 50€ facili e 200€ solo con prodotti assicurativi/investimento. Non profittevole.",
-        "Nuova: Credem Link con codice PROMOLINK, apertura entro il 30 novembre 2026. Buono da 100€ con un traguardo (stipendio, 2.000€ di spese o PAC da 50€/mese), 200€ con almeno due.",
-        "Revolut: promo Black Friday, 20€ con un solo pagamento con carta (anche 0,01€) entro il 31 dicembre 2026, più concorso con buoni Amazon fino al 9 dicembre.",
-        "bunq: tasso bonus salito al 3,11% (base 1,61%), confermato sul sito ufficiale.",
-        "DeFi: rendimenti in leggera risalita. Sky sUSDS circa 3,8%, Aave USDC circa 3,9%, vault Morpho circa 3,4-4,5%.",
-        "Bitpanda: codice HELLOBITPANDA forse non più valido (era una campagna estiva), affidabilità abbassata. Tinaba: fonti discordanti, una indica il codice valido fino al 31 dicembre; affidabilità abbassata.",
-        "Confermate senza variazioni: BBVA (fino all'11 dicembre), Buddybank 80€, Trade Republic, HYPE, Fineco 100 ordini, BPER, Bitvavo, Young Platform, airdrop (nessun token confermato per MetaMask, Base, Hyperliquid, xStocks).",
-        "In scadenza nei prossimi 10 giorni: Buddybank 80€ il 16 novembre (nessuna proroga trovata). Prossime: BPER e Credem il 30 novembre, BBVA l'11 dicembre.",
-        "Scadute da meno di 30 giorni (restano in Scadute): Fineco Codice Amico, Banco BPM Conto You, IBL Banca (vincolo attivabile entro il 15 novembre solo da chi ha aperto il conto entro il 31 ottobre), ING 4% e ING Codice Amico. Nessuna nuova edizione trovata. Nessuna promo rimossa.",
-        "Alcuni comparatori (sostariffe, facile.it) non raggiungibili oggi: verifiche fatte con ricerche web, siti ufficiali e DefiLlama."
       ]
     }
   ],
@@ -1220,7 +1218,7 @@ window.PROMO_DATA = {
       "nome": "Aave: prestito di USDC",
       "provider": "Aave",
       "categoria": "defi",
-      "valore": "circa 2-5% annuo variabile",
+      "valore": "circa 3-5% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Depositi USDC nel più grande protocollo di lending e ricevi interessi variabili, prelevabili quando vuoi.",
       "facilita": 3,
@@ -1229,8 +1227,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-02",
-      "novita": "Su Ethereum il tasso è salito a circa 3,8% (era 2,7%); Base circa 4,5%, Arbitrum circa 6,2%.",
+      "aggiornata": "2026-12-03",
+      "novita": "Su Arbitrum il tasso è sceso a circa 4,1% (era 6,2%); Ethereum circa 3,6%, Base circa 4,5%.",
       "requisiti": [
         "Wallet con USDC su una rete supportata (Base, Arbitrum, Ethereum)",
         "Collegare il wallet all'app Aave e fare Supply"
@@ -1245,9 +1243,9 @@ window.PROMO_DATA = {
       "link": "https://app.aave.com/",
       "fonte": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
       "verifica": "media",
-      "note": "Tasso rilevato il 2 dicembre 2026 su DefiLlama: Ethereum circa 3,8%, Base circa 4,5%, Arbitrum circa 6,2% (media 30 giorni circa 4,2%). Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
+      "note": "Tasso rilevato il 3 dicembre 2026 su DefiLlama: Ethereum circa 3,6% (media 30 giorni circa 3,8%), Base circa 4,5%, Arbitrum circa 4,1%. Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 20-50€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-50€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1258,7 +1256,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 3-4,3% annuo variabile",
+      "valore": "circa 3,2-4,4% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1267,8 +1265,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-29",
-      "novita": "Rendimenti su Ethereum risaliti a circa 3,1-3,2% (il 23 novembre erano circa 2,5%); su Base stabili intorno al 4,2%.",
+      "aggiornata": "2026-12-03",
+      "novita": "Rendimenti saliti: su Ethereum circa 3,5% (erano 3,1-3,2%), su Base vault Prime fino a circa 4,35% (erano 4,2%).",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1284,9 +1282,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 29 novembre 2026 sull'API ufficiale Morpho e su DefiLlama: vault Gauntlet Prime e Steakhouse Prime su Base circa 4,2%, Steakhouse USDC su Base circa 3,2%, vault Steakhouse e Gauntlet Prime su Ethereum circa 3,1-3,2%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 3 dicembre 2026 sull'API ufficiale Morpho e su DefiLlama: su Base Gauntlet USDC Prime circa 4,35%, Steakhouse Prime USDC 4,1-4,35%, Steakhouse USDC circa 3,25%; su Ethereum Steakhouse USDC e Gauntlet USDC Prime circa 3,5-3,8%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-43€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 32-44€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1674,40 +1672,41 @@ window.PROMO_DATA = {
     },
     {
       "id": "credem-link-200-amazon",
-      "nome": "Credem Link: 200€ in buoni Amazon",
+      "nome": "Credem Link: 200€ in buoni Amazon (codice INVERNO)",
       "provider": "Credem",
       "categoria": "conto",
       "valore": "200€ Amazon",
       "valoreStima": 200,
-      "sintesi": "Buono Amazon da 200€ aprendo Credem Link online con il codice PROMOLINK entro il 30 novembre e accreditando 2 stipendi (o attivando un PAC da 50€ al mese) entro il 31 maggio 2027.",
+      "sintesi": "Nuova edizione: buono Amazon da 200€ aprendo Credem Link online con il codice INVERNO dal 3 dicembre 2026 al 28 gennaio 2027 e facendo entro il 31 marzo 2027 almeno 2 cose su 3 (1.000€ di spese con carta, accredito stipendio, PAC da 50€ al mese).",
       "facilita": 3,
-      "tempo": "20 minuti + accredito stipendio o PAC",
-      "capitale": "2 accrediti di stipendio, oppure un PAC da almeno 50€ al mese",
+      "tempo": "20 minuti + spese con carta, stipendio o PAC entro il 31 marzo 2027",
+      "capitale": "Due tra: 1.000€ di spese con carta di debito, accredito stipendio/pensione, PAC da almeno 50€ al mese per 24 mesi",
       "rischio": "basso",
-      "scadenza": "2026-11-30",
+      "scadenza": "2027-01-28",
       "aggiunta": "2026-11-13",
-      "aggiornata": "2026-11-17",
-      "novita": "Letto il regolamento ufficiale: il premio è un solo buono da 200€ con almeno una delle due condizioni (2 stipendi accreditati oppure PAC da 50€ al mese). Non esistono il buono da 100€ né la soglia di 2.000€ di spese con carta indicati da un articolo.",
+      "aggiornata": "2026-12-03",
+      "novita": "Nuova edizione 'Dicembre 2026': codice INVERNO, apertura dal 3 dicembre 2026 al 28 gennaio 2027. Ora servono almeno 2 condizioni su 3 (prima ne bastava una) e il buono arriva entro il 31 maggio 2027.",
       "requisiti": [
-        "Essere nuovo cliente e aprire online Credem Link dal 15 ottobre al 30 novembre 2026 con il codice PROMOLINK",
-        "Entro il 31 maggio 2027 avere almeno DUE accrediti di stipendio o pensione, OPPURE un PAC da almeno 50€ al mese su fondi Euromobiliare o sulla SICAV Euromobiliare International Fund ancora attivo al 31 maggio 2027",
-        "Avere ancora il conto aperto al 31 maggio 2027"
+        "Essere nuovo cliente e richiedere online Credem Link dal 3 dicembre 2026 al 28 gennaio 2027 inserendo il codice INVERNO",
+        "Dal 3 dicembre 2026 (e dopo l'apertura) al 31 marzo 2027 fare almeno DUE di queste tre cose: pagare almeno 1.000€ in totale con la carta di debito chiesta all'apertura; accreditare lo stipendio o la pensione; attivare un PAC da almeno 50€ al mese di durata minima 24 mesi su fondi Credem Euromobiliare o sulla SICAV Euromobiliare International Fund",
+        "Avere ancora attivi il conto (e l'accredito stipendio e/o il PAC, se scelti) quando arriva il buono"
       ],
       "termini": [
-        "Premio in buono regalo Amazon.it, non in denaro",
-        "Il buono arriva per email (da noreply-concorsi@credem.it) entro il 31 luglio 2027 e va scaricato entro 30 giorni",
-        "Esclusi: chi ha o ha chiuso da meno di 18 mesi un conto Credem, chi ha Internet Banking Credem, chi ha o ha avuto (negli ultimi 10 anni) rapporti con Credem Euromobiliare Private Banking, dipendenti e consulenti",
+        "Premio: un solo buono regalo Amazon.it da 200€, non denaro",
+        "Il buono arriva per email (da noreply-concorsi@credem.it) entro il 31 maggio 2027 e va scaricato entro 30 giorni",
+        "Per la soglia di 1.000€ non contano prelievi e ricariche telefoniche da ATM; per lo stipendio contano solo i bonifici con causale stipendio/pensione",
+        "Esclusi: chi ha già un conto o l'Internet Banking Credem, chi ha chiuso un conto Credem negli ultimi 18 mesi, chi ha o ha avuto negli ultimi 10 anni rapporti con Credem Euromobiliare Private Banking, dipendenti e consulenti",
         "Il PAC è un investimento con rischio di mercato",
-        "Non usare i codici delle vecchie edizioni (BONUS200, PROMO200)"
+        "Non usare i codici delle edizioni precedenti (PROMOLINK, BONUS200, PROMO200)"
       ],
       "costi": "Conto a canone zero per i nuovi clienti secondo le fonti; verifica il foglio informativo",
       "referral": null,
-      "link": "https://www.credem.it/",
-      "fonte": "https://www.credem.it/content/dam/credem/documenti/Trasparenza/operazioni-a-premio/regolamento-conto-credem-link-ottobre-2026.pdf",
+      "link": "https://www.credem.it/content/credem/it/privati-e-famiglie/conti-servizi-e-carte/conti/conto-corrente-online.html",
+      "fonte": "https://www.credem.it/content/dam/credem/documenti/Trasparenza/operazioni-a-premio/REGOLAMENTO%20CONTO%20CREDEM%20LINK%20DICEMBRE%202026_16.11.2026.pdf",
       "verifica": "alta",
-      "note": "Condizioni dal regolamento ufficiale 'Conto Credem Link Ottobre 2026'.",
+      "note": "Condizioni lette il 3 dicembre 2026 nel regolamento ufficiale 'Conto Credem Link Dicembre 2026'. Chi ha aperto con la vecchia edizione (PROMOLINK, fino al 30 novembre) segue il vecchio regolamento.",
       "profittevole": true,
-      "profitto": "Accreditando 2 stipendi ricevi 200€ in buoni Amazon senza spese.",
+      "profitto": "Con stipendio accreditato e 1.000€ di spese normali con la carta in 4 mesi ricevi 200€ in buoni Amazon senza costi.",
       "italia": null
     },
     {
@@ -1956,16 +1955,16 @@ window.PROMO_DATA = {
       "rischio": "alto",
       "scadenza": null,
       "aggiunta": "2026-11-16",
-      "aggiornata": "2026-12-01",
-      "novita": "Link aggiornato: secondo Maple il vecchio sito syrup.fi è stato dismesso e syrupUSDC si usa da app.maple.finance. Rendimento circa 5,25%, depositi circa 602 milioni di dollari.",
+      "aggiornata": "2026-12-03",
+      "novita": "Rendimento a 30 giorni sceso a circa 4,9% (era circa 5,1-5,3%); depositi stabili intorno a 604 milioni di dollari.",
       "requisiti": [
         "Wallet self-custody con USDC",
         "Collegare il wallet all'app Maple (app.maple.finance) e depositare"
       ],
       "termini": [
-        "Rendimento variabile: al 1° dicembre 2026 circa 5,2-5,3% (DefiLlama); in passato anche oltre il 6%",
+        "Rendimento variabile: al 3 dicembre 2026 circa 4,9% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
         "Rischio di credito: se i prestiti a istituzioni non vengono restituiti si può perdere capitale",
-        "A novembre 2026 i depositi totali in syrupUSDC sono calati molto: circa 614 milioni di dollari, -35% in 30 giorni secondo RWA.xyz (27 novembre)",
+        "Nel 2026 i depositi totali in syrupUSDC sono calati molto: circa 604 milioni di dollari al 3 dicembre, -35% in 30 giorni secondo RWA.xyz",
         "A novembre 2026 il cofondatore e presidente Joe Flanagan ha lasciato Maple per divergenze sulla strategia; anche il COO lascia dal 27 novembre (Cointelegraph, post ufficiale Maple)",
         "Rischio smart contract, di ancoraggio della stablecoin e di cambio euro/dollaro",
         "Il prelievo può richiedere tempo se la liquidità è scarsa"
@@ -1975,7 +1974,7 @@ window.PROMO_DATA = {
       "link": "https://app.maple.finance/",
       "fonte": "https://app.rwa.xyz/assets/syrupUSDC",
       "verifica": "media",
-      "note": "Rendimento da aggregatori (RWA.xyz, 27 novembre 2026): 7 giorni 5,12%, 30 giorni 5,07%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
+      "note": "Rendimento da aggregatore (RWA.xyz, 3 dicembre 2026): 30 giorni 4,93%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
       "profittevole": false,
       "profitto": "Rende in proporzione al capitale (su 1.000€ circa 45-60€ l'anno) con rischio di credito e tecnico.",
       "italia": {
@@ -2842,34 +2841,115 @@ window.PROMO_DATA = {
       "categoria": "liquidita",
       "valore": "4% lordo dal 1° dicembre 2026 al 30 giugno 2027",
       "valoreStima": 0,
-      "sintesi": "Conto deposito libero per nuovi clienti: tasso promozionale del 4% lordo dal 1° dicembre 2026 al 30 giugno 2027, senza durata fissa ma con 32 giorni di preavviso per riavere i soldi.",
+      "sintesi": "Conto deposito libero: tasso promozionale del 4% lordo dal 1° dicembre 2026 al 30 giugno 2027 per nuovi e già clienti, senza durata fissa ma con 32 giorni di preavviso per riavere i soldi.",
       "facilita": 3,
       "tempo": "20 minuti (apertura online)",
       "capitale": "Da 1€ fino a 1.000.000€",
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-12-01",
-      "aggiornata": "2026-12-01",
-      "novita": "",
+      "aggiornata": "2026-12-03",
+      "novita": "Confermato sul sito ufficiale: il 4% vale sia per i nuovi clienti sia per chi ha già Conto Progetto.",
       "requisiti": [
-        "Essere nuovo cliente e aprire Conto Progetto (aperture dal 1° novembre 2026 secondo il comparatore)",
-        "Versare la somma da far rendere"
+        "Aprire Conto Progetto online (serve un conto d'appoggio con IBAN italiano) oppure averlo già",
+        "Versare la somma da far rendere (da 1€ a 1.000.000€)"
       ],
       "termini": [
-        "4% annuo lordo dal 1° dicembre 2026 al 30 giugno 2027 (a novembre era il 3%); poi tasso base 1%",
-        "Le somme tornano disponibili 32 giorni dopo la richiesta di svincolo",
+        "4% annuo lordo (2,96% netto) dal 1° dicembre 2026 al 30 giugno 2027; poi tasso base 1%",
+        "Il sito ufficiale dice che il 4% vale per i nuovi clienti e per quelli già in essere",
+        "Le somme tornano disponibili 32 giorni dopo la richiesta di svincolo, senza penali; gli interessi maturano anche in quei giorni",
         "Sugli interessi si paga la ritenuta del 26%; bollo 0,20% annuo",
-        "Data limite per aprire il conto non indicata nelle fonti lette",
-        "Alcune fonti dicono che vale anche per i già clienti: non confermato"
+        "Nessuna data limite per aprire il conto indicata sul sito"
       ],
       "costi": "Nessun costo di apertura e gestione; bollo 0,20% annuo",
       "referral": null,
       "link": "https://www.bancaprogetto.it/it/privati/risparmio/conto-progetto",
-      "fonte": "https://www.qualebanca.com/conti/recensioni/banca-progetto-conto-deposito",
-      "verifica": "media",
-      "note": "Dati dal comparatore qualebanca (aggiornato al 17 novembre 2026), coerenti con l'estratto della pagina ufficiale nei risultati di ricerca; il sito ufficiale non era leggibile. Controlla il foglio informativo prima di aprire.",
+      "fonte": "https://www.bancaprogetto.it/it/privati/risparmio/conto-progetto",
+      "verifica": "alta",
+      "note": "Condizioni lette sul sito ufficiale il 3 dicembre 2026. Il sito indica un netto del 3,76%, ma con la ritenuta del 26% il netto corretto è 2,96%. Banca aderente al Fondo Interbancario di Tutela dei Depositi (garanzia fino a 100.000€). Controlla il foglio informativo prima di aprire.",
       "profittevole": false,
       "profitto": "È un tasso sul capitale: con 10.000€ per 7 mesi sono circa 170€ netti, con 32 giorni di preavviso per i prelievi.",
+      "italia": null
+    },
+    {
+      "id": "bitpanda-byapanda26-3",
+      "nome": "Bitpanda: 3% sul primo trasferimento di crypto (codice BYAPANDA26)",
+      "provider": "Bitpanda",
+      "categoria": "crypto",
+      "valore": "3% del trasferimento (max 1.000€ in EURCV)",
+      "valoreStima": 30,
+      "sintesi": "Per i nuovi clienti italiani: sposti su Bitpanda crypto che hai già su un altro exchange a tuo nome, le tieni lì 30 giorni e ricevi il 3% del valore in stablecoin EURCV.",
+      "facilita": 3,
+      "tempo": "30 minuti + 30 giorni di mantenimento",
+      "capitale": "Crypto già possedute su un altro exchange (es. 1.000€ trasferiti = 30€ di premio)",
+      "rischio": "medio",
+      "scadenza": "2026-12-31",
+      "aggiunta": "2026-12-03",
+      "aggiornata": "2026-12-03",
+      "novita": "",
+      "requisiti": [
+        "Essere nuovo cliente Bitpanda residente in Italia (mai avuto un account), registrato e verificato tra il 25 novembre e il 31 dicembre 2026",
+        "Inserire il codice BYAPANDA26 PRIMA di fare il trasferimento",
+        "Trasferire crypto da un exchange, broker o custode di terze parti intestato a te (non da wallet personali né da piattaforme del gruppo Bitpanda)",
+        "Lasciare le crypto su Bitpanda per 30 giorni dal trasferimento"
+      ],
+      "termini": [
+        "Premio: 3% del valore del PRIMO trasferimento idoneo, massimo l'equivalente di 1.000€, pagato in EURCV (stablecoin in euro)",
+        "Solo per i primi 1.000 partecipanti idonei: la promo può chiudere prima del 31 dicembre 2026 alle 23:59",
+        "Se prelevi o sposti le crypto entro 30 giorni perdi il premio",
+        "Data di pagamento indicata come provvisoria nel regolamento: '5 febbraio 2027'",
+        "Durante i 30 giorni il valore delle crypto può scendere (rischio che avresti comunque tenendole altrove)",
+        "Promo valida anche per Francia, Spagna e Polonia"
+      ],
+      "costi": "Commissione di prelievo dell'exchange di partenza e di rete; nessun canone Bitpanda",
+      "referral": null,
+      "link": "https://www.bitpanda.com/it/campaigns/bya-november",
+      "fonte": "https://www.bitpanda.com/it/campaigns/bya-november",
+      "verifica": "alta",
+      "note": "Condizioni lette sulla pagina ufficiale della campagna il 3 dicembre 2026.",
+      "profittevole": true,
+      "profitto": "Se hai già crypto su un altro exchange, spostarle per 30 giorni ti rende il 3% del valore con il solo costo del trasferimento.",
+      "italia": {
+        "stato": "autorizzato",
+        "testo": "Bitpanda è autorizzato MiCA in Germania (BaFin) e Austria (FMA) e opera in Italia; la campagna include espressamente l'Italia."
+      }
+    },
+    {
+      "id": "aidexa-prontosmart-3-9",
+      "nome": "Banca AideXa X Risparmio ProntoSmart: fino al 3,9% a 12 mesi",
+      "provider": "Banca AideXa",
+      "categoria": "liquidita",
+      "valore": "fino al 3,9% lordo a 12 mesi",
+      "valoreStima": 0,
+      "sintesi": "Conto deposito online da 1.000€ con durate da 3 a 36 mesi e rendimento fino al 3,9% lordo a 12 mesi; si può ritirare con 32 giorni di preavviso, ma si perdono gli interessi sulla somma ritirata.",
+      "facilita": 3,
+      "tempo": "20 minuti (apertura online con riconoscimento via webcam)",
+      "capitale": "Da 1.000€ (il calcolatore del sito arriva a 250.000€)",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-12-03",
+      "aggiornata": "2026-12-03",
+      "novita": "",
+      "requisiti": [
+        "Aprire X Risparmio ProntoSmart online con documento elettronico, codice fiscale e dispositivo con webcam",
+        "Avere un conto corrente (anche di un'altra banca) da usare per versamenti e prelievi",
+        "Versare almeno 1.000€ e scegliere la durata (da 3 a 36 mesi)"
+      ],
+      "termini": [
+        "Il sito indica solo il tasso massimo: 'fino al 3,9%' lordo per la durata di 12 mesi; i tassi delle altre durate non sono riportati sulla pagina",
+        "Prelievo anticipato possibile con 32 giorni di preavviso, ma sulle somme ritirate non vengono riconosciuti gli interessi maturati",
+        "Sugli interessi si paga la ritenuta del 26%; il rendimento è indicato al lordo dell'imposta di bollo",
+        "Dato da chiarire: il sito scrive '3,03% di guadagno netto in 12 mesi', mentre il 3,9% lordo meno il 26% dà circa 2,89%",
+        "Non è presentato come promozione e non ha una data di fine: il tasso può cambiare per le nuove aperture"
+      ],
+      "costi": "Nessun canone indicato; imposta di bollo 0,20% annuo (verifica nel foglio informativo chi la paga)",
+      "referral": null,
+      "link": "https://aidexa.it/depositi",
+      "fonte": "https://aidexa.it/depositi",
+      "verifica": "media",
+      "note": "Pagina ufficiale letta il 3 dicembre 2026; foglio informativo non letto. Una classifica di dicembre 2026 (finanza.economia-italia.com) lo indica al 3,90%. Prodotto diverso da AideXa Cedola e Libero già in catalogo.",
+      "profittevole": false,
+      "profitto": "È un tasso su capitale vincolato: con 10.000€ per 12 mesi circa 290€ netti, ma se ritiri prima perdi gli interessi sulla somma ritirata.",
       "italia": null
     }
   ],
