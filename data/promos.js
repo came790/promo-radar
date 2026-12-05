@@ -1,6 +1,21 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-04",
+  "aggiornato": "2026-12-05",
   "changelog": [
+    {
+      "data": "2026-12-05",
+      "voci": [
+        "Nuove: Raisin Sprint (3,10% lordo per 3 mesi senza vincolo, fino a 50.000€) e Raisin 'Invita un amico' (50€ + 50€ vincolando almeno 5.000€ per 6 mesi).",
+        "Banco BPM Conto You: prorogato il canone gratuito per chi apre online entro il 3 febbraio 2027; il buono Amazon da 100€ resta per aperture entro il 31 dicembre.",
+        "eToro: trovato un regolamento più recente (febbraio 2026, solo azioni) con scaglioni diversi (10/30/200/500$ da 200$): fonti discordanti, verifica abbassata a bassa.",
+        "AideXa: corretti i nomi delle schede Cedola (3,70%), Libero (3,55% fino a marzo 2028) e ProntoSmart (fino al 3,6%) per allinearli ai tassi in vigore dal 3 dicembre.",
+        "DeFi: Aave USDC in calo (Ethereum circa 2,9%, Base 3,5%, Arbitrum 3,6%); Morpho in calo (range ora 2,2-3,8%); Maple syrupUSDC risalito a circa 5,1% a 30 giorni.",
+        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute. Nessuna promo rimossa.",
+        "In scadenza nei prossimi 10 giorni: CA Auto Bank 3,75% e Tinaba deposito (9 dicembre), OKX Deposit Bonus (10 dicembre), BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct e BNL Smash (15 dicembre).",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e Sky sUSDS).",
+        "Non inserite: Scalable Capital 2,60% (tasso ordinario variabile, non una promo), BBVA 'Doppio 3%' (edizione di Natale 2025), ING cashback fino a 500€ (edizione 2025), airdrop già chiusi a snapshot passati (Zest, StandX, Midnight e altri).",
+        "Siti non raggiungibili oggi (Banca Progetto, buddybank, Revolut, Bitvavo, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-04",
       "voci": [
@@ -256,29 +271,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: ING Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, Tinaba, Banco BPM, SelfyConto, Fineco 100 ordini, IBL Banca, bunq, BPER, Credem Link, Fideuram Direct, Webank, Young Platform, Bitvavo, Robinhood, Crypto.com, Kraken, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks.",
         "Nessuna promo rimossa. Non inserite: Extended (airdrop XTEN, piattaforma non regolamentata), concorso isybank (premio a estrazione), buono Amazon Webank con carta (da verificare), Crédit Agricole deposito 4% (fonti discordanti).",
         "Siti non raggiungibili oggi (BBVA, buddy UniCredit, Crédit Agricole, Bitvavo, centro assistenza Coinbase, Revolut, Trade Republic): verifiche fatte con comparatori e risultati di ricerca."
-      ]
-    },
-    {
-      "data": "2026-11-15",
-      "voci": [
-        "Nuova: Fideuram Direct, buono Amazon da 100€ portando almeno 1.000€ da un'altra banca (fino a 1.000€ con cifre alte). Conto da richiedere entro il 15 dicembre 2026; confermato sul regolamento ufficiale. Profittevole.",
-        "Nuova: Revolut conto risparmio al 3,5% lordo per 4 mesi sui primi 15.000€ per i nuovi clienti (comparatore, verifica media).",
-        "Nuova: Webank, canone zero e 2% lordo fino al 31 marzo 2027 sulle somme tra 3.000€ e 100.000€ con stipendio, richiesta entro il 3 dicembre (sito ufficiale). Non profittevole.",
-        "Nuova edizione IBL Banca: Time Deposit a 12 mesi al 3,50% lordo per attivazioni entro il 31 dicembre 2026, confermato sul sito ufficiale (non è indicato se vale anche per i già clienti).",
-        "Kraken: confermati sul sito ufficiale 20€ a te e 20€ a chi invita (prima indicavamo circa 10$), Italia inclusa.",
-        "Crypto.com: pubblicati gli importi ufficiali, fino a 4 Mystery Box per un massimo di 180$ con 100$-5.000$ di scambi in 30 giorni. Chi usa un codice invito è escluso.",
-        "Bitpanda: il codice HELLOBITPANDA non risulta più valido. Resta solo il premio con invito, da 5€ con 500€ di acquisti. Ora non profittevole.",
-        "Robinhood: nuovo regolamento del 3 novembre, premio da 10€ in su in crypto con vincolo di 180 giorni; i link invito mostrano 25-30€.",
-        "MetaMask: il sito ufficiale dice che non ci sono piani per un token MASK e che la Stagione 1 di Rewards è finita.",
-        "Bitvavo: aggiunta la scadenza della promo, registrazione entro il 31 dicembre 2026. OKX: ricompense bloccate fino a 45 giorni (non 30).",
-        "Tinaba: aggiunto il programma Invita un amico (10€, o 20€ con Premium, a chi invita e 10€ all'amico). ING 4%: corretto il tetto a 200.000€ (promo chiusa).",
-        "DeFi: Aave USDC rientrato a circa 4,7% dal picco del 6,2%; Sky sUSDS 3,8% e vault Morpho circa 4-4,5% invariati.",
-        "Rimossa: Fineco Codice Amico, scaduta il 15 ottobre (più di 30 giorni) e senza nuova edizione.",
-        "In scadenza nei prossimi 10 giorni: Buddybank 80€ domani, 16 novembre (poi resta il bonus da 50€ fino al 20 gennaio 2027). Subito dopo: Tinaba, BPER e Credem Link il 30 novembre, Banco BPM e Webank il 3 dicembre.",
-        "Confermate senza variazioni: BBVA, ING Codice Amico, Revolut, Crédit Agricole, HYPE, Banco BPM, Buddybank, SelfyConto, Fineco 100 ordini, Trade Republic, bunq, BPER, Credem Link, Coinbase, Young Platform, Bybit EU, airdrop Grass, Base, Hyperliquid, xStocks, Sky e Morpho.",
-        "Scaduta da meno di 30 giorni (resta in Scadute): ING 4% per 12 mesi, nessuna nuova edizione trovata.",
-        "Non inserite: Bit2Me (bonus non confermato da fonti ufficiali e operatività in Italia non chiara), eToro (promo sui depositi crypto senza date chiare).",
-        "Siti non raggiungibili oggi (Revolut, buddy UniCredit, Bitvavo): verifiche fatte con comparatori e risultati di ricerca."
       ]
     }
   ],
@@ -622,10 +614,10 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2026-12-31",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-04",
-      "novita": "Finita il 3 dicembre la finestra del canone gratuito online, senza nuova data annunciata; il buono Amazon da 100€ resta valido per aperture fino al 31 dicembre 2026.",
+      "aggiornata": "2026-12-05",
+      "novita": "Prorogato il canone gratuito: Conto You a canone zero per chi lo apre online entro il 3 febbraio 2027. Il buono Amazon da 100€ resta valido per aperture entro il 31 dicembre 2026.",
       "requisiti": [
-        "Aprire Conto You online entro il 31 dicembre 2026",
+        "Aprire Conto You (online o in filiale) entro il 31 dicembre 2026",
         "Richiedere la carta Numia Debito Internazionale Mastercard (secondo il regolamento entro il 15 gennaio 2027)",
         "Spendere almeno 500€ con la carta su circuito Mastercard nei 30 giorni dalla richiesta e altri 500€ nei 30 giorni successivi, entro il 16 marzo 2027"
       ],
@@ -636,12 +628,12 @@ window.PROMO_DATA = {
         "La pagina collega regolamenti di più edizioni (estate e autunno 2026): controlla quello dell'edizione in corso",
         "Escluso chi ha chiuso un conto con Banco BPM nel 2026 (regolamento)"
       ],
-      "costi": "Il canone 0€ con bonifici online gratuiti valeva per chi apriva online entro il 3 dicembre 2026: per le aperture successive controlla il foglio informativo. Carta Numia Debito Internazionale senza costi di emissione e canone se richiesta entro il 28 febbraio 2027.",
+      "costi": "Canone 0€ per chi apre online entro il 3 febbraio 2027. Carta Numia Debito Internazionale senza costi di emissione e canone se richiesta entro i termini indicati sul sito (regolamento: 28 febbraio 2027; pagina: 30 aprile 2027).",
       "referral": null,
       "link": "https://www.bancobpm.it/privati/conti/conti-correnti/conto-you/",
       "fonte": "https://www.bancobpm.it/privati/conti/conti-correnti/conto-you/",
       "verifica": "alta",
-      "note": "Il buono vale per le aperture completate entro il 31 dicembre 2026 (regolamento e qualebanca); la data del 3 dicembre riguarda solo il canone gratuito. Richiedi subito la carta dopo l'apertura.",
+      "note": "Il buono vale per i conti aperti entro il 31 dicembre 2026 (regolamento: 'dal 04/11/2026 al 31/12/2026 online o in filiale'). Canone gratuito per aperture online entro il 3 febbraio 2027. Richiedi subito la carta dopo l'apertura.",
       "profittevole": false,
       "profitto": "Devi spendere 1.000€ per ricevere 100€ in buoni Amazon (10%).",
       "italia": null
@@ -1226,8 +1218,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-04",
-      "novita": "Su Arbitrum il tasso è risalito a circa 6,1% (pool piccolo e molto variabile); Ethereum circa 3,5%, Base circa 4%.",
+      "aggiornata": "2026-12-05",
+      "novita": "Tassi in calo: Ethereum circa 2,9% (era 3,5%), Base circa 3,5% (era 4%), Arbitrum circa 3,6% (era 6,1%).",
       "requisiti": [
         "Wallet con USDC su una rete supportata (Base, Arbitrum, Ethereum)",
         "Collegare il wallet all'app Aave e fare Supply"
@@ -1242,7 +1234,7 @@ window.PROMO_DATA = {
       "link": "https://app.aave.com/",
       "fonte": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
       "verifica": "media",
-      "note": "Tasso rilevato il 4 dicembre 2026 su DefiLlama: Ethereum circa 3,5% (media 30 giorni circa 3,7%), Base circa 4% (media 30 giorni circa 5,3%), Arbitrum circa 6,1% (media 30 giorni circa 4,4%, pool piccolo). Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
+      "note": "Tasso rilevato il 5 dicembre 2026 su DefiLlama: Ethereum circa 2,9% (media 30 giorni circa 3,7%), Base circa 3,5% (media 30 giorni circa 5,2%), Arbitrum circa 3,6% (media 30 giorni circa 4,5%, pool piccolo). Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
       "profittevole": false,
       "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-50€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
@@ -1255,7 +1247,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 2,7-4,5% annuo variabile",
+      "valore": "circa 2,2-3,8% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1264,8 +1256,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-04",
-      "novita": "Rendimenti su Ethereum scesi: circa 2,7% secondo l'API Morpho (3,2-3,4% su DefiLlama), prima circa 3,5%; su Base circa 4,1% (API Morpho) o 4,5% (DefiLlama).",
+      "aggiornata": "2026-12-05",
+      "novita": "Rendimenti in calo: su Base circa 3,6-3,8% (prima circa 4,1%), su Ethereum circa 2,2-2,3% (prima circa 2,7%).",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1281,9 +1273,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 4 dicembre 2026: API ufficiale Morpho, su Base Gauntlet USDC Prime e Steakhouse Prime USDC circa 4,1%, Steakhouse USDC circa 3%; su Ethereum Steakhouse Prime USDC e Gauntlet USDC Prime circa 2,7%. DefiLlama riporta valori più alti (Ethereum 3,2-3,4%, Base 4,5-4,7%): le fonti non coincidono. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 5 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 3,8%, Steakhouse Prime USDC circa 3,6%, Steakhouse USDC circa 2,8%; su Ethereum Steakhouse USDC circa 2,3% e Gauntlet USDC Prime circa 2,2%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 27-45€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 22-38€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1562,8 +1554,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-11-17",
-      "aggiornata": "2026-11-17",
-      "novita": "",
+      "aggiornata": "2026-12-05",
+      "novita": "Trovato un regolamento eToro più recente (febbraio 2026) con scaglioni diversi e solo azioni: fonti discordanti, verifica abbassata.",
       "requisiti": [
         "Aprire un nuovo conto eToro (nessun conto chiuso negli ultimi 30 giorni) e completare la verifica",
         "Indicare come interesse solo azioni o crypto",
@@ -1573,6 +1565,7 @@ window.PROMO_DATA = {
         "Conta solo il primo deposito: 40$ (500-999$), 100$ (1.000-4.999$), 300$ (5.000-9.999$), 500$ (da 10.000$)",
         "Il bonus arriva in azioni o crypto scelte tra quelle proposte, al netto delle commissioni eToro",
         "Promo iniziata il 13 novembre 2025, senza data di fine: eToro può chiuderla in qualsiasi momento",
+        "Un regolamento eToro aggiornato al 26 febbraio 2026 (promo 'Stocks Welcome Bonus', solo azioni) indica scaglioni diversi: 10$ (200-499$), 30$ (500-2.499$), 200$ (2.500-4.999$), 500$ (da 5.000$). Controlla in app quale offerta ti viene mostrata",
         "Italia inclusa tra i Paesi ammessi (Appendice A del regolamento)",
         "Rischio di mercato sugli strumenti ricevuti e sul capitale investito"
       ],
@@ -1580,8 +1573,8 @@ window.PROMO_DATA = {
       "referral": null,
       "link": "https://www.etoro.com/it/",
       "fonte": "https://etoro-cdn.etorostatic.com/studio/content/lp/cache_1/etoro-lps/deposit/Tiered-Airdrop-T%26Cs.pdf",
-      "verifica": "alta",
-      "note": "Regolamento ufficiale aggiornato al 13 novembre 2025; promo citata anche da finanzadigitale.com (5 novembre 2026).",
+      "verifica": "bassa",
+      "note": "Fonti discordanti: il regolamento 'Tiered Airdrop' (13 novembre 2025) e i comparatori (finanzadigitale.com, 5 novembre 2026) riportano 40/100/300/500$ da 500$ di deposito; un regolamento più recente solo azioni (26 febbraio 2026, etoro.com/wp-content/uploads/2026/02/TCs-for-Stocks-Welcome-Bonus-Airdrops-General-EU-GCC-AUS-UK-AUD-Update.pdf) riporta 10/30/200/500$ da 200$ di deposito.",
       "profittevole": false,
       "profitto": "Il bonus vale circa l'8% del deposito, ma devi bloccare almeno 500$ per 90 giorni e ricevi strumenti che possono perdere valore.",
       "italia": {
@@ -1936,7 +1929,7 @@ window.PROMO_DATA = {
       "link": "https://www.xtb.com/it",
       "fonte": "https://www.promarketer.it/?p=20781",
       "verifica": "media",
-      "note": "Non confermata sul sito ufficiale XTB (la pagina promozioni mostra solo zero commissioni): dati da due comparatori (promarketer, rankia).",
+      "note": "Non confermata sul sito ufficiale XTB (la pagina promozioni mostra solo zero commissioni): dati da due comparatori (promarketer, rankia). Scaduta il 30 novembre 2026; a dicembre nessuna nuova edizione trovata.",
       "profittevole": true,
       "profitto": "Depositi 30€ che restano tuoi e ricevi un'azione Enel gratis, senza spese.",
       "italia": null
@@ -1955,16 +1948,16 @@ window.PROMO_DATA = {
       "rischio": "alto",
       "scadenza": null,
       "aggiunta": "2026-11-16",
-      "aggiornata": "2026-12-03",
-      "novita": "Rendimento a 30 giorni sceso a circa 4,9% (era circa 5,1-5,3%); depositi stabili intorno a 604 milioni di dollari.",
+      "aggiornata": "2026-12-05",
+      "novita": "Rendimento a 30 giorni risalito a circa 5,1% (era circa 4,9%); depositi intorno a 613 milioni di dollari.",
       "requisiti": [
         "Wallet self-custody con USDC",
         "Collegare il wallet all'app Maple (app.maple.finance) e depositare"
       ],
       "termini": [
-        "Rendimento variabile: al 3 dicembre 2026 circa 4,9% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
+        "Rendimento variabile: al 5 dicembre 2026 circa 5,1% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
         "Rischio di credito: se i prestiti a istituzioni non vengono restituiti si può perdere capitale",
-        "Nel 2026 i depositi totali in syrupUSDC sono calati molto: circa 604 milioni di dollari al 3 dicembre, -35% in 30 giorni secondo RWA.xyz",
+        "Nel 2026 i depositi totali in syrupUSDC sono calati molto: circa 613 milioni di dollari al 5 dicembre, -34% in 30 giorni secondo RWA.xyz",
         "A novembre 2026 il cofondatore e presidente Joe Flanagan ha lasciato Maple per divergenze sulla strategia; anche il COO lascia dal 27 novembre (Cointelegraph, post ufficiale Maple)",
         "Rischio smart contract, di ancoraggio della stablecoin e di cambio euro/dollaro",
         "Il prelievo può richiedere tempo se la liquidità è scarsa"
@@ -1974,7 +1967,7 @@ window.PROMO_DATA = {
       "link": "https://app.maple.finance/",
       "fonte": "https://app.rwa.xyz/assets/syrupUSDC",
       "verifica": "media",
-      "note": "Rendimento da aggregatore (RWA.xyz, 3 dicembre 2026): 30 giorni 4,93%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
+      "note": "Rendimento da aggregatore (RWA.xyz, 5 dicembre 2026): 30 giorni 5,12%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
       "profittevole": false,
       "profitto": "Rende in proporzione al capitale (su 1.000€ circa 45-60€ l'anno) con rischio di credito e tecnico.",
       "italia": {
@@ -2329,7 +2322,7 @@ window.PROMO_DATA = {
     },
     {
       "id": "aidexa-cedola-4",
-      "nome": "Banca AideXa X Risparmio Cedola: 4% lordo vincolato",
+      "nome": "Banca AideXa X Risparmio Cedola: 3,70% lordo vincolato",
       "provider": "Banca AideXa",
       "categoria": "liquidita",
       "valore": "3,70% lordo (vincoli da 6 a 24 mesi)",
@@ -2341,8 +2334,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-11-27",
-      "aggiornata": "2026-12-04",
-      "novita": "Tassi scesi dal 3 dicembre 2026: 3,70% (prima 4%) a 6-24 mesi, 3,50% (prima 3,80%) a 3 e 36 mesi.",
+      "aggiornata": "2026-12-05",
+      "novita": "Corretto il nome della scheda: il tasso massimo è 3,70% dal 3 dicembre (era 4%).",
       "requisiti": [
         "Persona fisica consumatrice residente in Italia",
         "Avere un conto corrente di appoggio a proprio nome, anche in un'altra banca",
@@ -2594,7 +2587,7 @@ window.PROMO_DATA = {
     },
     {
       "id": "aidexa-libero-3-65",
-      "nome": "Banca AideXa X Risparmio Libero: 3,65% senza vincoli fino a fine 2027",
+      "nome": "Banca AideXa X Risparmio Libero: 3,55% senza vincoli fino a marzo 2028",
       "provider": "Banca AideXa",
       "categoria": "liquidita",
       "valore": "3,55% lordo fino al 31/03/2028",
@@ -2606,8 +2599,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-11-30",
-      "aggiornata": "2026-12-04",
-      "novita": "Dal 3 dicembre 2026 il tasso scende al 3,55% (prima 3,65%), ma vale più a lungo: fino al 31 marzo 2028 invece che al 31 dicembre 2027.",
+      "aggiornata": "2026-12-05",
+      "novita": "Corretto il nome della scheda: dal 3 dicembre 3,55% fino al 31 marzo 2028 (era 3,65% fino a fine 2027).",
       "requisiti": [
         "Persona fisica consumatrice residente in Italia",
         "Aprire X Risparmio Libero online e versare almeno 1.000€ con bonifico dal proprio conto di appoggio (anche di un'altra banca) entro 10 giorni lavorativi",
@@ -2915,7 +2908,7 @@ window.PROMO_DATA = {
     },
     {
       "id": "aidexa-prontosmart-3-9",
-      "nome": "Banca AideXa X Risparmio ProntoSmart: fino al 3,9% a 12 mesi",
+      "nome": "Banca AideXa X Risparmio ProntoSmart: fino al 3,6% a 12 mesi",
       "provider": "Banca AideXa",
       "categoria": "liquidita",
       "valore": "fino al 3,6% lordo (6-24 mesi)",
@@ -2927,8 +2920,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-12-03",
-      "aggiornata": "2026-12-04",
-      "novita": "Dal 3 dicembre 2026 il tasso massimo scende al 3,6% lordo (prima 3,9%); chiarito il netto (2,66%) e il rinnovo automatico a tasso più basso.",
+      "aggiornata": "2026-12-05",
+      "novita": "Corretto il nome della scheda: dal 3 dicembre il tasso arriva fino al 3,6% (era 3,9%).",
       "requisiti": [
         "Aprire X Risparmio ProntoSmart online con documento elettronico, codice fiscale e dispositivo con webcam",
         "Avere un conto corrente (anche di un'altra banca) da usare per versamenti e prelievi",
@@ -3063,6 +3056,82 @@ window.PROMO_DATA = {
       "profittevole": false,
       "profitto": "Serve un portafoglio da almeno 100.000€ per ricevere 150€ (lo 0,15%): interessante solo per chi ha già molti titoli da spostare.",
       "italia": null
+    },
+    {
+      "aggiunta": "2026-12-05",
+      "aggiornata": "2026-12-05",
+      "novita": "",
+      "italia": null,
+      "rischio": "basso",
+      "verifica": "alta",
+      "profittevole": false,
+      "id": "raisin-sprint-3-10",
+      "nome": "Raisin Sprint: 3,10% per 3 mesi senza vincolo",
+      "provider": "Raisin",
+      "categoria": "liquidita",
+      "valore": "3,10% lordo per 3 mesi (fino a 50.000€)",
+      "valoreStima": 0,
+      "sintesi": "Conto di benvenuto di Raisin: 3,10% annuo lordo fisso per i primi 3 mesi su massimo 50.000€, puoi prelevare quando vuoi senza penali.",
+      "facilita": 4,
+      "tempo": "15 minuti + riconoscimento online",
+      "capitale": "Da 1€ a 50.000€ (non vincolati)",
+      "scadenza": null,
+      "requisiti": [
+        "Essere nuovo cliente Raisin, oppure non aver avuto conti attivi su Raisin negli ultimi 12 mesi",
+        "Essere un privato (non un'azienda)",
+        "Aprire il Conto Raisin gratuito con riconoscimento online",
+        "Scegliere il prodotto 'Raisin Sprint' e versare da 1€ a 50.000€"
+      ],
+      "termini": [
+        "Tasso garantito per 3 mesi dall'attivazione; poi il prodotto si chiude e scegli se spostare i soldi su un'altra offerta o prelevarli",
+        "Non si somma con altre promo Raisin (neanche con 'Invita un amico')",
+        "Raisin non trattiene le tasse: ritenuta del 26% e IVAFE vanno in dichiarazione dei redditi (Raisin fornisce un report fiscale)",
+        "Garanzia dei depositi fino a 100.000€ per banca partner",
+        "La pagina non indica una data di fine dell'offerta"
+      ],
+      "costi": "Nessun costo di apertura o gestione",
+      "referral": null,
+      "link": "https://www.raisin.com/it-it/sprint/",
+      "fonte": "https://www.raisin.com/it-it/sprint/",
+      "note": "La pagina ufficiale non dice quale banca partner offre il prodotto (codice DBK499): potrebbe essere Deutsche Bank AG, ma è solo una deduzione. Controlla la scheda prima di versare.",
+      "profitto": "È un tasso sul capitale e dura solo 3 mesi: su 10.000€ circa 77€ lordi."
+    },
+    {
+      "aggiunta": "2026-12-05",
+      "aggiornata": "2026-12-05",
+      "novita": "",
+      "italia": null,
+      "rischio": "basso",
+      "verifica": "alta",
+      "profittevole": false,
+      "id": "raisin-invita-amico-50",
+      "nome": "Raisin: 50€ a te e 50€ all'amico",
+      "provider": "Raisin",
+      "categoria": "liquidita",
+      "valore": "50€ + 50€",
+      "valoreStima": 50,
+      "sintesi": "Chi apre Raisin con un link invito e mette almeno 5.000€ in un conto vincolato di almeno 6 mesi riceve 50€; altri 50€ vanno a chi ha invitato.",
+      "facilita": 3,
+      "tempo": "15 minuti",
+      "capitale": "Almeno 5.000€ vincolati per 6 mesi o più",
+      "scadenza": null,
+      "requisiti": [
+        "Registrarsi con il link personale di un cliente Raisin già attivo",
+        "Completare il riconoscimento online",
+        "Come primo investimento, mettere almeno 5.000€ in un unico conto vincolato di almeno 6 mesi (la cifra non si può dividere)"
+      ],
+      "termini": [
+        "Il bonus arriva entro 14 giorni sul Conto Raisin",
+        "Chi invita riceve il bonus per massimo 10 amici",
+        "Non vale se ti registri tramite partner o se usi altre promo Raisin (Sprint compresa)",
+        "La pagina cita dei termini di partecipazione ma non li collega e non indica una scadenza"
+      ],
+      "costi": "Nessun costo",
+      "referral": "50€ a te e 50€ all'amico, massimo 10 amici",
+      "link": "https://www.raisin.com/it-it/invita-un-amico/",
+      "fonte": "https://www.raisin.com/it-it/invita-un-amico/",
+      "note": "",
+      "profitto": "Devi vincolare 5.000€ per almeno 6 mesi per ricevere 50€: circa l'1% in più oltre al tasso del deposito."
     }
   ],
   "esclusi": [
