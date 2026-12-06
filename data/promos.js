@@ -1,6 +1,18 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-05",
+  "aggiornato": "2026-12-06",
   "changelog": [
+    {
+      "data": "2026-12-06",
+      "voci": [
+        "Nuova: Bitpanda Calendario dell'Avvento 2026 (una sfida al giorno da circa 10€ fino al 24 dicembre, premi a estrazione e finale da 50.000€ in BTC; nessun premio garantito).",
+        "DeFi: Aave USDC in calo su Base (circa 2,9%) e Arbitrum (circa 3,3%), valore ora 2,9-3,3%; Morpho in leggero calo (range ora 1,9-3,7%).",
+        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute. Nessuna promo rimossa.",
+        "In scadenza nei prossimi 10 giorni: CA Auto Bank 3,75% e Tinaba deposito (9 dicembre), OKX Deposit Bonus (10 dicembre), BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct e BNL Smash (15 dicembre).",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks, Sky sUSDS e Maple).",
+        "Da ricontrollare: un comparatore cita un nuovo cashback fino a 100€ su Conto BPER Light, ma non risulta sul sito ufficiale BPER; non inserito.",
+        "Siti non raggiungibili oggi (Revolut, Findomestic, buddybank, Banca Progetto, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-05",
       "voci": [
@@ -254,23 +266,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba, Banco BPM, Fineco 100 ordini, Fideuram Direct, Webank 2%, Trade Republic, IBL Banca, bunq, Bitvavo, Robinhood, OKX, Crypto.com, Kraken, airdrop MetaMask, Grass, Base, Hyperliquid, DeFi Sky, Aave, Morpho e Maple.",
         "Nessuna promo rimossa. Non inserite: airdrop Variational e infiniFi (piattaforme non regolamentate, dati non ufficiali), Extended (programma punti concluso), Deutsche Bank conto al 3% (fonti discordanti sulla scadenza), Satispay Spend & Invest (costo dell'abbonamento non verificato), Credem Presentaci un amico (solo una fonte).",
         "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, Bitvavo, centro assistenza Coinbase, Mediolanum, buddy UniCredit): verifiche fatte con comparatori e copie dei regolamenti."
-      ]
-    },
-    {
-      "data": "2026-11-16",
-      "voci": [
-        "Nuova edizione ING 4% per 12 mesi (II edizione 2026): 4% lordo sul Conto Arancio fino a 200.000€ con 1.000€ al mese, richiesta dal 16 novembre al 20 dicembre 2026, ora anche per ex clienti senza conti Arancio dal 2025 (sito ufficiale).",
-        "Trade Republic: dal 12 novembre 4% lordo sui primi 20.000€ per i nuovi clienti fino al 1° marzo 2027 (prima 3% fino a 50.000€). Oltre, tasso BCE al 2,5% (comparatori concordi, verifica media).",
-        "Nuova: XTB, 1 azione Enel in regalo depositando 30€ entro 7 giorni, fino al 30 novembre (comparatori, non confermata sul sito XTB). Profittevole.",
-        "Nuova: Maple syrupUSDC, rendimento variabile circa 4,5-6% su USDC prestati a istituzioni (DeFi, rischio alto). Non profittevole.",
-        "Bybit EU: pacchetto di benvenuto cambiato, ora fino a 30 USDC di regali più bonus sul saldo USDC fino a 100 USDC (solo comparatore, verifica bassa).",
-        "OKX: premio massimo salito a 400€ con nuovi scaglioni (da 5€ con 1€ di scambi a 400€ con 80.000€ di deposito). Coinbase: chi usa un invito non può girare la ruota premi; importi discordanti, verifica bassa.",
-        "HYPE: confermato sul sito ufficiale il codice CIAOHYPER valido fino al 31 dicembre. Bitpanda: programma inviti confermato sulla pagina ufficiale. BBVA: precisato il tasso dopo i 6 mesi (25% del tasso BCE).",
-        "DeFi: Aave USDC sceso a circa 3,8% su Ethereum; Sky sUSDS 3,8% e vault Morpho 4-4,5% invariati.",
-        "In scadenza nei prossimi 10 giorni: Buddybank 80€ oggi, 16 novembre (da domani resta il bonus da 50€ fino al 20 gennaio 2027). Subito dopo: Tinaba, BPER, Credem Link e XTB il 30 novembre.",
-        "Confermate senza variazioni: ING Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, Tinaba, Banco BPM, SelfyConto, Fineco 100 ordini, IBL Banca, bunq, BPER, Credem Link, Fideuram Direct, Webank, Young Platform, Bitvavo, Robinhood, Crypto.com, Kraken, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks.",
-        "Nessuna promo rimossa. Non inserite: Extended (airdrop XTEN, piattaforma non regolamentata), concorso isybank (premio a estrazione), buono Amazon Webank con carta (da verificare), Crédit Agricole deposito 4% (fonti discordanti).",
-        "Siti non raggiungibili oggi (BBVA, buddy UniCredit, Crédit Agricole, Bitvavo, centro assistenza Coinbase, Revolut, Trade Republic): verifiche fatte con comparatori e risultati di ricerca."
       ]
     }
   ],
@@ -1209,7 +1204,7 @@ window.PROMO_DATA = {
       "nome": "Aave: prestito di USDC",
       "provider": "Aave",
       "categoria": "defi",
-      "valore": "circa 3-5% annuo variabile",
+      "valore": "circa 2,9-3,3% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Depositi USDC nel più grande protocollo di lending e ricevi interessi variabili, prelevabili quando vuoi.",
       "facilita": 3,
@@ -1218,8 +1213,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-05",
-      "novita": "Tassi in calo: Ethereum circa 2,9% (era 3,5%), Base circa 3,5% (era 4%), Arbitrum circa 3,6% (era 6,1%).",
+      "aggiornata": "2026-12-06",
+      "novita": "Tassi in calo su Base (circa 2,9%, era 3,5%) e Arbitrum (circa 3,3%, era 3,6%); Ethereum stabile a circa 2,9%.",
       "requisiti": [
         "Wallet con USDC su una rete supportata (Base, Arbitrum, Ethereum)",
         "Collegare il wallet all'app Aave e fare Supply"
@@ -1234,9 +1229,9 @@ window.PROMO_DATA = {
       "link": "https://app.aave.com/",
       "fonte": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
       "verifica": "media",
-      "note": "Tasso rilevato il 5 dicembre 2026 su DefiLlama: Ethereum circa 2,9% (media 30 giorni circa 3,7%), Base circa 3,5% (media 30 giorni circa 5,2%), Arbitrum circa 3,6% (media 30 giorni circa 4,5%, pool piccolo). Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
+      "note": "Tasso rilevato il 6 dicembre 2026 su DefiLlama: Ethereum circa 2,9% (media 30 giorni circa 3,6%), Base circa 2,9% (media 30 giorni circa 5,1%), Arbitrum circa 3,3% (media 30 giorni circa 4,5%, pool piccolo). Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-50€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 29-33€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1247,7 +1242,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 2,2-3,8% annuo variabile",
+      "valore": "circa 1,9-3,7% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1256,8 +1251,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-05",
-      "novita": "Rendimenti in calo: su Base circa 3,6-3,8% (prima circa 4,1%), su Ethereum circa 2,2-2,3% (prima circa 2,7%).",
+      "aggiornata": "2026-12-06",
+      "novita": "Rendimenti ancora in leggero calo: su Base circa 2,7-3,7%, su Ethereum circa 1,9-2,2%.",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1273,9 +1268,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 5 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 3,8%, Steakhouse Prime USDC circa 3,6%, Steakhouse USDC circa 2,8%; su Ethereum Steakhouse USDC circa 2,3% e Gauntlet USDC Prime circa 2,2%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 6 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 3,7%, Steakhouse Prime USDC circa 3,5%, Steakhouse USDC circa 2,7%; su Ethereum Steakhouse USDC circa 2,2% e Gauntlet USDC Prime circa 1,9%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 22-38€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 19-37€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -2904,6 +2899,49 @@ window.PROMO_DATA = {
       "italia": {
         "stato": "autorizzato",
         "testo": "Bitpanda è autorizzato MiCA in Germania (BaFin) e Austria (FMA) e opera in Italia; la campagna include espressamente l'Italia."
+      }
+    },
+    {
+      "id": "bitpanda-advent-2026",
+      "nome": "Bitpanda: Calendario dell'Avvento 2026 (estrazioni a premi)",
+      "provider": "Bitpanda",
+      "categoria": "crypto",
+      "valore": "Estrazioni a premi (montepremi dichiarato 200.000€)",
+      "valoreStima": 0,
+      "sintesi": "Ogni giorno dal 1° al 24 dicembre una piccola sfida su Bitpanda (di solito un acquisto da 10€): chi la completa partecipa all'estrazione dei premi del giorno e, per ogni sfida, a quella finale di 50.000€ in Bitcoin.",
+      "facilita": 3,
+      "tempo": "5 minuti al giorno (dopo la registrazione e verifica)",
+      "capitale": "Piccoli acquisti, di solito almeno 10€ per sfida",
+      "rischio": "medio",
+      "scadenza": "2026-12-24",
+      "aggiunta": "2026-12-06",
+      "aggiornata": "2026-12-06",
+      "novita": "",
+      "requisiti": [
+        "Avere un account Bitpanda registrato e verificato (i nuovi utenti devono anche fare un deposito)",
+        "Fare l'adesione (opt-in) una volta, dalla storia in app o dall'email: le operazioni fatte prima non contano",
+        "Completare la sfida del giorno su Bitpanda Broker entro il 24 dicembre 2026 alle 23:59 (es. acquisto di almeno 10€ in ETH o XRP, uno swap da 10€, un piano di accumulo da 10€)"
+      ],
+      "termini": [
+        "Premi assegnati per estrazione: non c'è nessun premio garantito",
+        "Premi indicati per i primi giorni: 10 x 500€ in BTC (giorno 2), 10 x 1.000€ nell'asset acquistato (giorno 3), 3 x 3.000€ in 12 rate (giorno 4), 5 x 1.000€ in SOL (giorno 5), più viaggi (Monaco con il Bayern, Kitzbühel); per i giorni successivi i dettagli escono man mano",
+        "Ogni sfida completata dà una partecipazione all'estrazione finale di 50.000€ in Bitcoin, prevista per il 31 gennaio 2027",
+        "Massimo un premio per persona al giorno; premi non convertibili in denaro",
+        "Non contano L-Token, Fusion, Margin Trading, Crypto Index e Cash Plus",
+        "Esclusi i residenti in Regno Unito e Turchia; l'Italia non è citata esplicitamente tra i paesi ammessi",
+        "Rischio di mercato sulle crypto acquistate"
+      ],
+      "costi": "Nessun costo di partecipazione; spread e commissioni sugli acquisti",
+      "referral": null,
+      "link": "https://www.bitpanda.com/it/advent",
+      "fonte": "https://campaigns.bitpanda.com/it/adventcampaign2026",
+      "verifica": "media",
+      "note": "Condizioni lette sulla pagina ufficiale della campagna (in italiano) il 6 dicembre 2026. Il montepremi di 200.000€ non è dettagliato e l'Italia non è nominata espressamente: controlla in app che la campagna ti sia proposta prima di aderire.",
+      "profittevole": false,
+      "profitto": "È un concorso a estrazione: spendi poco (10€ a sfida) ma la probabilità di vincere è bassa e non è garantito nulla.",
+      "italia": {
+        "stato": "verificare",
+        "testo": "Bitpanda è autorizzato MiCA in Germania (BaFin) e Austria (FMA) e opera in Italia; la pagina della campagna è in italiano ma non cita l'Italia tra i paesi ammessi."
       }
     },
     {
