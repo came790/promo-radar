@@ -1,6 +1,20 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-06",
+  "aggiornato": "2026-12-07",
   "changelog": [
+    {
+      "data": "2026-12-07",
+      "voci": [
+        "Nuove: Fineco 'Invita un amico' (50€ netti a te e all'amico, aperture dal 10 dicembre 2026 al 10 febbraio 2027) e Findomestic 'L'amicizia ti premia' (30€ Amazon con il codice di un amico e 100€ di spese carta, entro il 15 dicembre).",
+        "Satispay: sul sito ufficiale ora compare il codice CONTO20 da 20€; il codice ALBA35 da 35€ resta confermato solo dai comparatori.",
+        "DeFi: Aave USDC in risalita su Ethereum (circa 3,4%), valore ora 3,0-3,4%; Morpho in risalita su Base (fino a circa 4,1%), range ora 1,9-4,1%. Sky sUSDS (3,8%) e Maple (circa 5,2%) invariati.",
+        "Crédit Agricole: aggiunta una nota, fonti discordanti sul canone gratis per 9 mesi (forse solo per richieste entro il 30 novembre). Buoni Amazon invariati.",
+        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute. Nessuna promo rimossa.",
+        "In scadenza nei prossimi 10 giorni: CA Auto Bank 3,75% e Tinaba deposito (9 dicembre), OKX Deposit Bonus (10 dicembre), BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct, BNL Smash e Findomestic 'L'amicizia ti premia' (15 dicembre).",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
+        "Non inserite: BPER DiPiù (vincolo su nuova liquidità, tasso discordante tra 3,40% e 3,60%), Credem Conto Deposito Più 4% (non confermato), airdrop Variational (exchange con leva non autorizzato MiCA), Extended (snapshot già chiuso).",
+        "Siti non raggiungibili oggi (BBVA, Revolut, Tinaba, Banca Progetto, buddybank, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-06",
       "voci": [
@@ -248,25 +262,6 @@ window.PROMO_DATA = {
         "Nessuna promo rimossa. Non inserite: Deutsche Bank conto al 3% (fonti ancora discordanti), Credem Presentaci un amico (regolamento ufficiale non trovato), Trading 212 (promo finita il 3 novembre), DEGIRO e Freedom24 (date discordanti), Bit2Me e Deblock (importi o stato MiCA non verificati), Robinhood 5% sui depositi (esclusa l'Italia).",
         "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, sostariffe, facile.it, buddy UniCredit, Tinaba): verifiche fatte con comparatori e regolamenti."
       ]
-    },
-    {
-      "data": "2026-11-17",
-      "voci": [
-        "Nuova: Webank, buono Amazon da 100€ richiedendo il conto entro l'11 dicembre e spendendo 1.000€ con la carta Numia in due mesi (sito ufficiale). Non profittevole.",
-        "Nuova: Satispay, 35€ di credito con il codice ALBA35 per i nuovi utenti che spendono 5€, registrazione entro il 21 dicembre (comparatori concordi, verifica media). Profittevole.",
-        "Nuova: eToro, bonus in azioni o crypto da 40$ a 500$ in base al primo deposito (da 500$), da tenere sul conto 90 giorni (regolamento ufficiale, eToro autorizzata MiCA). Non profittevole.",
-        "Buddybank: finita il 16 novembre l'offerta da 80€; ora 50€ con codice amico e 10€ di spesa, apertura entro il 20 gennaio 2027 (regolamento UniCredit). Il premio è in denaro.",
-        "Credem Link: corrette le condizioni leggendo il regolamento ufficiale. Il premio è un solo buono Amazon da 200€ con 2 stipendi accreditati oppure un PAC da 50€ al mese; non esistono il buono da 100€ né la soglia di 2.000€ di spese.",
-        "Young Platform: il vecchio bonus di benvenuto è finito; ora 10€ in crediti commissioni con codice amico e 50€ di acquisti (regolamento ufficiale).",
-        "SelfyConto: il prodotto per i 200€ va sottoscritto entro il 30 aprile 2027 (perfezionato entro il 31 maggio). XTB: deposito minimo indicato in 30$; i 7 giorni per depositare non risultano dalle fonti di oggi.",
-        "BPER: aggiunti i canoni dal sito ufficiale (Pro 2€ e Ultra 5€ al mese per 3 mesi). Bitpanda confermata sulla pagina ufficiale (+10€ al traguardo dei 1.000€). Bybit EU: la promo Move Your Funds è finita il 31 luglio.",
-        "xStocks: fino al 4 dicembre punti extra (5-20%) acquistando con il wallet Solflare; tenere xStocks su Kraken non dà punti. Hyperliquid: attenzione ai finti siti di riscatto per una 'Stagione 2'.",
-        "Coinbase: secondo una risposta dell'assistenza la ruota premi sarebbe solo per gli USA; verifica bassa invariata.",
-        "In scadenza nei prossimi 10 giorni: nessuna. Subito dopo: Tinaba, BPER, Credem Link e XTB il 30 novembre, Banco BPM e Webank (canone zero) il 3 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba, Banco BPM, Fineco 100 ordini, Fideuram Direct, Webank 2%, Trade Republic, IBL Banca, bunq, Bitvavo, Robinhood, OKX, Crypto.com, Kraken, airdrop MetaMask, Grass, Base, Hyperliquid, DeFi Sky, Aave, Morpho e Maple.",
-        "Nessuna promo rimossa. Non inserite: airdrop Variational e infiniFi (piattaforme non regolamentate, dati non ufficiali), Extended (programma punti concluso), Deutsche Bank conto al 3% (fonti discordanti sulla scadenza), Satispay Spend & Invest (costo dell'abbonamento non verificato), Credem Presentaci un amico (solo una fonte).",
-        "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, Bitvavo, centro assistenza Coinbase, Mediolanum, buddy UniCredit): verifiche fatte con comparatori e copie dei regolamenti."
-      ]
     }
   ],
   "promo": [
@@ -472,7 +467,7 @@ window.PROMO_DATA = {
       "link": "https://www.credit-agricole.it/",
       "fonte": "https://www.credit-agricole.it/privati/conti/conto-online-credit-agricole",
       "verifica": "alta",
-      "note": "Confermato sul sito ufficiale Crédit Agricole (pagina Conto Online, FAQ aggiornate al 30 novembre 2026). I codici UNIBOXCA2025 e WIZBII non compaiono sul sito ufficiale. Controlla il regolamento prima di aprire.",
+      "note": "Confermato sul sito ufficiale Crédit Agricole (pagina Conto Online, FAQ aggiornate al 30 novembre 2026). I codici UNIBOXCA2025 e WIZBII non compaiono sul sito ufficiale. Controlla il regolamento prima di aprire. Fonti discordanti sul canone gratis 9 mesi: un sito (27 novembre) lo indica solo per richieste entro il 30 novembre 2026, un altro (2 dicembre) lo dà ancora attivo. Verifica in fase di apertura.",
       "profittevole": true,
       "profitto": "50€ con il benvenuto e altri 100€ con lo stipendio senza spese obbligatorie; gli scaglioni sulle spese da soli non convengono.",
       "italia": null
@@ -1204,7 +1199,7 @@ window.PROMO_DATA = {
       "nome": "Aave: prestito di USDC",
       "provider": "Aave",
       "categoria": "defi",
-      "valore": "circa 2,9-3,3% annuo variabile",
+      "valore": "circa 3,0-3,4% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Depositi USDC nel più grande protocollo di lending e ricevi interessi variabili, prelevabili quando vuoi.",
       "facilita": 3,
@@ -1213,8 +1208,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-06",
-      "novita": "Tassi in calo su Base (circa 2,9%, era 3,5%) e Arbitrum (circa 3,3%, era 3,6%); Ethereum stabile a circa 2,9%.",
+      "aggiornata": "2026-12-07",
+      "novita": "Tasso su Ethereum risalito a circa 3,4% (era 2,9%); Base circa 3,1% e Arbitrum circa 3,1%.",
       "requisiti": [
         "Wallet con USDC su una rete supportata (Base, Arbitrum, Ethereum)",
         "Collegare il wallet all'app Aave e fare Supply"
@@ -1229,9 +1224,9 @@ window.PROMO_DATA = {
       "link": "https://app.aave.com/",
       "fonte": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
       "verifica": "media",
-      "note": "Tasso rilevato il 6 dicembre 2026 su DefiLlama: Ethereum circa 2,9% (media 30 giorni circa 3,6%), Base circa 2,9% (media 30 giorni circa 5,1%), Arbitrum circa 3,3% (media 30 giorni circa 4,5%, pool piccolo). Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
+      "note": "Tasso rilevato il 7 dicembre 2026 su DefiLlama: Ethereum circa 3,4% (media 30 giorni circa 3,6%), Base circa 3,1% (media 30 giorni circa 5%), Arbitrum circa 3,1% (media 30 giorni circa 4,5%, pool piccolo). Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 29-33€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-34€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1242,7 +1237,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 1,9-3,7% annuo variabile",
+      "valore": "circa 1,9-4,1% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1251,8 +1246,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-06",
-      "novita": "Rendimenti ancora in leggero calo: su Base circa 2,7-3,7%, su Ethereum circa 1,9-2,2%.",
+      "aggiornata": "2026-12-07",
+      "novita": "Rendimenti in leggera risalita su Base: circa 3,0-4,1% (prima 2,7-3,7%); Ethereum stabile a circa 1,9-2,2%.",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1268,9 +1263,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 6 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 3,7%, Steakhouse Prime USDC circa 3,5%, Steakhouse USDC circa 2,7%; su Ethereum Steakhouse USDC circa 2,2% e Gauntlet USDC Prime circa 1,9%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 7 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 4,1%, Steakhouse Prime USDC circa 3,9%, Steakhouse USDC circa 3,0%; su Ethereum Steakhouse USDC circa 2,2% e Gauntlet USDC Prime circa 1,9%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 19-37€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 19-41€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1864,8 +1859,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2026-12-21",
       "aggiunta": "2026-11-17",
-      "aggiornata": "2026-11-17",
-      "novita": "",
+      "aggiornata": "2026-12-07",
+      "novita": "Sul sito ufficiale Satispay ora compare il codice CONTO20 (20€ di benvenuto); il codice ALBA35 da 35€ risulta solo da comparatori.",
       "requisiti": [
         "Non essere mai stato registrato su Satispay",
         "Inserire il codice ALBA35 durante la registrazione (dopo non si può aggiungere) e completarla entro 2 giorni",
@@ -1875,14 +1870,15 @@ window.PROMO_DATA = {
         "Il bonus è credito da spendere nei negozi Satispay: non si trasferisce sul conto né si invia ad altri utenti",
         "Non contano ricariche telefoniche, bollettini, PagoPA, gift card, invii ad amici e investimenti",
         "Codice valido fino al 21 dicembre 2026 secondo le fonti; il programma Welcome ufficiale vale fino al 31 dicembre 2026",
-        "Importo e codice non sono riportati sulla pagina ufficiale: controlla in app prima di registrarti"
+        "Importo e codice non sono riportati sulla pagina ufficiale: controlla in app prima di registrarti",
+        "Il sito ufficiale (7 dicembre 2026) pubblicizza il codice CONTO20 con 20€ di benvenuto, senza scadenza indicata: se ALBA35 non funziona in app, usa CONTO20"
       ],
       "costi": "App e conto gratuiti nel piano base",
       "referral": null,
       "link": "https://satispay.com/it-it/",
       "fonte": "https://www.tuttoandroid.net/news/2026/09/23/satispay-bonus-35-euro-autunno-2026-1173455/",
       "verifica": "media",
-      "note": "Codice e importo da articoli di siti tecnologici e comparatori (settembre-ottobre 2026), concordi; regolamento ufficiale del programma Welcome: https://satispay.com/en-it/legal-hub/programs/welcome-bonus/",
+      "note": "Codice e importo da articoli di siti tecnologici e comparatori (settembre-ottobre 2026), concordi; regolamento ufficiale del programma Welcome: https://satispay.com/en-it/legal-hub/programs/welcome-bonus/ Il 7 dicembre 2026 la home ufficiale satispay.com/it-it mostra 'CONTO20' da 20€; ALBA35 non compare sul sito ufficiale.",
       "profittevole": true,
       "profitto": "Spendi 5€ e ricevi 35€ di credito da usare nei negozi che accettano Satispay.",
       "italia": null
@@ -3170,6 +3166,89 @@ window.PROMO_DATA = {
       "fonte": "https://www.raisin.com/it-it/invita-un-amico/",
       "note": "",
       "profitto": "Devi vincolare 5.000€ per almeno 6 mesi per ricevere 50€: circa l'1% in più oltre al tasso del deposito."
+    },
+    {
+      "id": "fineco-invita-amico-50",
+      "nome": "Fineco: Invita un amico 50€ + 50€",
+      "provider": "FinecoBank",
+      "categoria": "conto",
+      "valore": "50€ (netti) a te e all'amico",
+      "valoreStima": 50,
+      "sintesi": "Chi apre il conto Fineco con il codice amico di un cliente dal 10 dicembre 2026 al 10 febbraio 2027 riceve 50€ sul conto, come chi lo ha invitato, completando un requisito tra stipendio, liquidità, ordini o spese carta.",
+      "facilita": 3,
+      "tempo": "20 minuti + un requisito entro il 15 aprile 2027",
+      "capitale": "Stipendio, oppure 20.000€ di nuova liquidità, oppure 5 ordini da 500€ in tutto, oppure 2.500€ di spese carta",
+      "rischio": "basso",
+      "scadenza": "2027-02-10",
+      "aggiunta": "2026-12-07",
+      "aggiornata": "2026-12-07",
+      "novita": "",
+      "requisiti": [
+        "Non avere né aver avuto un conto Fineco negli ultimi 2 anni; essere maggiorenne e privato (esclusi professionisti e ditte individuali)",
+        "Richiedere il conto con il Codice Amico di un cliente Fineco dal 10 dicembre 2026 al 10 febbraio 2027",
+        "Entro il 15 aprile 2027 almeno uno tra: primo accredito di stipendio o pensione; almeno 5 ordini per almeno 500€ in tutto (azioni, ETF, obbligazioni quotate); almeno 2.500€ di pagamenti con carta richiesta nel periodo; oppure 20.000€ di nuova liquidità entro il 15 marzo 2027 tenuti fino al 15 aprile",
+        "Confermare l'addendum contrattuale che compare dal 29 aprile 2027 entro il 20 maggio 2027, altrimenti il bonus non arriva"
+      ],
+      "termini": [
+        "50€ accreditati sul conto, al netto della ritenuta del 26%",
+        "Chi invita può ricevere al massimo 20 bonus per anno solare",
+        "La nuova liquidità non può arrivare da altri conti Fineco; prelievi e storni non contano nelle spese carta",
+        "Conto cointestato: un solo bonus",
+        "Esclusi fondi, PAC, futures, opzioni, CFD e warrant dagli ordini validi"
+      ],
+      "costi": "Canone secondo il foglio informativo Fineco (non indicato nel regolamento della promo)",
+      "referral": {
+        "testo": "Chi invita riceve 50€ per ogni amico che completa i requisiti, massimo 20 all'anno.",
+        "valore": "50€ ad amico, max 20 l'anno"
+      },
+      "link": "https://finecobank.it/it/promo/mgm61/dettagli_iniziativa.html",
+      "fonte": "https://finecobank.it/it/promo/mgm61/dettagli_iniziativa.html",
+      "verifica": "alta",
+      "note": "Termini letti sulla pagina ufficiale dell'iniziativa il 7 dicembre 2026. Serve il codice di un amico già cliente Fineco. Controlla il canone del conto sul foglio informativo prima di aprire.",
+      "profittevole": true,
+      "profitto": "50€ netti senza spese se sposti lo stipendio; senza stipendio servono 2.500€ di spese carta o 5 ordini, comunque fattibili.",
+      "italia": null
+    },
+    {
+      "id": "findomestic-amicizia-30-amazon",
+      "nome": "Findomestic: L'amicizia ti premia (30€ Amazon)",
+      "provider": "Findomestic",
+      "categoria": "conto",
+      "valore": "30€ Amazon",
+      "valoreStima": 30,
+      "sintesi": "Aprendo il Conto Corrente Smile con il codice di un amico già cliente entro il 15 dicembre e spendendo 100€ con la carta ricevi un buono Amazon da 30€; anche chi invita riceve 30€.",
+      "facilita": 4,
+      "tempo": "15 minuti + 100€ di spese carta",
+      "capitale": "100€ di spese con carta",
+      "rischio": "basso",
+      "scadenza": "2026-12-15",
+      "aggiunta": "2026-12-07",
+      "aggiornata": "2026-12-07",
+      "novita": "",
+      "requisiti": [
+        "Maggiorenne residente in Italia, senza un conto corrente Findomestic prima del 14 ottobre 2026",
+        "Richiedere online il Conto Corrente Smile con il codice promo di un amico entro il 15 dicembre 2026 (apertura confermata entro il 29 dicembre)",
+        "Spendere almeno 100€ con la carta di debito entro 30 giorni dall'apertura e comunque entro il 28 gennaio 2027",
+        "Richiedere il buono in app (Findomestic Club) entro il 1° marzo 2027"
+      ],
+      "termini": [
+        "Contano pagamenti nei negozi, online e con Apple Pay, Google Pay, Samsung Pay o Garmin Pay; non contano bonifici, ricariche, prelievi e gioco",
+        "Il buono arriva via e-mail entro 180 giorni dalla fine dell'iniziativa e non è convertibile in denaro",
+        "Chi invita deve essere già cliente e aver ricevuto l'e-mail dell'iniziativa: massimo 5 premi da 30€",
+        "Non è chiaro se si somma al buono da 150€ della promo 'Smile ti premia 3.0': controlla il regolamento"
+      ],
+      "costi": "Canone 0€; bonifici e bonifici istantanei 0,50€",
+      "referral": {
+        "testo": "Chi invita riceve un buono Amazon da 30€ per ogni amico che completa i requisiti, massimo 5 (150€).",
+        "valore": "30€ ad amico, max 150€"
+      },
+      "link": "https://www.findomestic.it/conto-corrente.shtml",
+      "fonte": "https://www.ponss.it/codice-amico/findomestic",
+      "verifica": "media",
+      "note": "Il regolamento ufficiale è elencato sul sito Findomestic (https://secure.findomestic.it/documenti/trasparenza/lamiciziatipremia3ed.pdf) ma oggi non era leggibile: i dettagli vengono dal comparatore.",
+      "profittevole": true,
+      "profitto": "Spendi 100€ che spenderesti comunque e ricevi 30€ in buoni Amazon.",
+      "italia": null
     }
   ],
   "esclusi": [
