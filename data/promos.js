@@ -1,6 +1,19 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-07",
+  "aggiornato": "2026-12-08",
   "changelog": [
+    {
+      "data": "2026-12-08",
+      "voci": [
+        "Nuove: Mediobanca Premier Conto Deposito 4% lordo a 12 mesi su nuova liquidità (almeno 20.000€, vincoli entro il 31 dicembre 2026, confermato sul sito ufficiale) e Cherry Bank Cherry Vincolato 4,05% a 12 mesi (solo comparatori, verifica media).",
+        "DeFi: Morpho in salita (Ethereum circa 3,0%, Base fino a circa 4,4%), valore ora 3,0-4,4%. Aave USDC (3,2-3,3%), Sky sUSDS (3,8%) e Maple (circa 5,2%) invariati.",
+        "Bitpanda Calendario dell'Avvento: corretto l'elenco dei premi (non sono più abbinati ai singoli giorni). Banca Progetto: aggiunta nota sull'uscita dall'amministrazione straordinaria (9 aprile 2026); tasso 4% invariato.",
+        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute. Nessuna promo rimossa.",
+        "In scadenza nei prossimi 10 giorni: CA Auto Bank 3,75% e Tinaba deposito (9 dicembre, nessuna nuova edizione annunciata), OKX Deposit Bonus (10 dicembre), BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct, BNL Smash e Findomestic 'L'amicizia ti premia' (15 dicembre).",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
+        "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), illimity Conto Premium 2% (canone 7€ al mese dal 2027), Tyche Bank (fonti discordanti), BPER DiPiù e cashback Conto Light (non confermati sul sito ufficiale), airdrop RISEx e BULK (nessuna fonte ufficiale, non autorizzati MiCA).",
+        "Siti non raggiungibili oggi (BBVA, Revolut, buddybank, Banca Progetto, Cherry Bank, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-07",
       "voci": [
@@ -249,18 +262,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba, Banco BPM, Buddybank, SelfyConto, BPER, Credem Link, Fideuram Direct, Webank 2% e 100€ Amazon, Satispay, XTB, BancoPosta, Trade Republic, IBL Banca, bunq, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto, Crypto.com, Kraken, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks, DeFi Sky, Aave e Maple.",
         "Nessuna promo rimossa. Non inserite: illimity Conto Premium 2% (manca una scadenza per l'apertura e dopo dicembre costa 7€ al mese), Banca Ifis Rendimax 4% (tassi indicati 'in attesa di approvazione'), concorso isybank e Mastercard (a estrazione, chiude il 23 novembre), Deutsche Bank 3% e Credem Presentaci un amico (ancora senza regolamento ufficiale), Robinhood 5% sui depositi crypto (esclusa l'Italia).",
         "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, pagine Bitvavo, rwa.xyz, regolamento PDF Findomestic): verifiche fatte con comparatori, aggregatori e regolamenti."
-      ]
-    },
-    {
-      "data": "2026-11-18",
-      "voci": [
-        "Nuova: Conto BancoPosta, canone azzerato per 12 mesi con il codice PROMOCONTO aprendo online entro il 21 dicembre (sito ufficiale Poste). Non profittevole: è solo un risparmio sul canone.",
-        "Crédit Agricole: precisati i dettagli da comparatori e stampa. Invita un amico vale per massimo 5 amici (50€ più altri 50€ se l'amico accredita lo stipendio); il 4% per 4 mesi sul conto deposito richiede almeno 5.000€ vincolati; scaglioni spese 50€/100€/150€ da 1.000€/2.000€/3.000€.",
-        "Revolut: oltre ai 20€ di benvenuto (fino al 31 dicembre) è attivo fino al 9 dicembre un concorso con 3 buoni Amazon da 800€ (a estrazione, quindi non inserito come promo).",
-        "In scadenza nei prossimi 10 giorni: nessuna. Subito dopo: Tinaba, BPER, Credem Link e XTB il 30 novembre, Banco BPM e Webank (canone zero e 2%) il 3 dicembre, punti extra xStocks con Solflare il 4 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, HYPE, Tinaba, Banco BPM, Buddybank, SelfyConto, Fineco 100 ordini, BPER, Credem Link, Fideuram Direct, Webank 2% e 100€ Amazon, Satispay, XTB, Trade Republic, IBL Banca, bunq, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX, Crypto.com, Kraken, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks, DeFi Sky, Aave, Morpho e Maple.",
-        "Nessuna promo rimossa. Non inserite: Deutsche Bank conto al 3% (fonti ancora discordanti), Credem Presentaci un amico (regolamento ufficiale non trovato), Trading 212 (promo finita il 3 novembre), DEGIRO e Freedom24 (date discordanti), Bit2Me e Deblock (importi o stato MiCA non verificati), Robinhood 5% sui depositi (esclusa l'Italia).",
-        "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, sostariffe, facile.it, buddy UniCredit, Tinaba): verifiche fatte con comparatori e regolamenti."
       ]
     }
   ],
@@ -1237,7 +1238,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 1,9-4,1% annuo variabile",
+      "valore": "circa 3,0-4,4% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1246,8 +1247,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-07",
-      "novita": "Rendimenti in leggera risalita su Base: circa 3,0-4,1% (prima 2,7-3,7%); Ethereum stabile a circa 1,9-2,2%.",
+      "aggiornata": "2026-12-08",
+      "novita": "Rendimenti in salita: su Ethereum circa 3,0% (prima 1,9-2,2%), su Base circa 3,3-4,4% (prima fino a 4,1%).",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1263,9 +1264,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 7 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 4,1%, Steakhouse Prime USDC circa 3,9%, Steakhouse USDC circa 3,0%; su Ethereum Steakhouse USDC circa 2,2% e Gauntlet USDC Prime circa 1,9%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati l'8 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 4,4%, Steakhouse Prime USDC circa 4,2%, Steakhouse USDC circa 3,3%; su Ethereum Steakhouse USDC circa 3,0% e Gauntlet USDC Prime circa 3,0%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 19-41€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-44€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -2831,8 +2832,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-12-01",
-      "aggiornata": "2026-12-03",
-      "novita": "Confermato sul sito ufficiale: il 4% vale sia per i nuovi clienti sia per chi ha già Conto Progetto.",
+      "aggiornata": "2026-12-08",
+      "novita": "Condizioni invariate. Aggiunta una nota: la banca è uscita dall'amministrazione straordinaria il 9 aprile 2026 (fonte Banca d'Italia); i depositi restano garantiti fino a 100.000€.",
       "requisiti": [
         "Aprire Conto Progetto online (serve un conto d'appoggio con IBAN italiano) oppure averlo già",
         "Versare la somma da far rendere (da 1€ a 1.000.000€)"
@@ -2849,7 +2850,7 @@ window.PROMO_DATA = {
       "link": "https://www.bancaprogetto.it/it/privati/risparmio/conto-progetto",
       "fonte": "https://www.bancaprogetto.it/it/privati/risparmio/conto-progetto",
       "verifica": "alta",
-      "note": "Condizioni lette sul sito ufficiale il 3 dicembre 2026. Il sito indica un netto del 3,76%, ma con la ritenuta del 26% il netto corretto è 2,96%. Banca aderente al Fondo Interbancario di Tutela dei Depositi (garanzia fino a 100.000€). Controlla il foglio informativo prima di aprire.",
+      "note": "Condizioni lette sul sito ufficiale il 3 dicembre 2026 (confermate da qualebanca.com l'8 dicembre). Il sito indica un netto del 3,76%, ma con la ritenuta del 26% il netto corretto è 2,96%. La banca è stata commissariata dalla Banca d'Italia a marzo 2025 e ricapitalizzata con l'aiuto di grandi banche e del FITD; l'amministrazione straordinaria si è chiusa il 9 aprile 2026 (alcune classifiche la escludono ancora). Banca aderente al Fondo Interbancario di Tutela dei Depositi (garanzia fino a 100.000€). Controlla il foglio informativo prima di aprire.",
       "profittevole": false,
       "profitto": "È un tasso sul capitale: con 10.000€ per 7 mesi sono circa 170€ netti, con 32 giorni di preavviso per i prelievi.",
       "italia": null
@@ -2911,8 +2912,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": "2026-12-24",
       "aggiunta": "2026-12-06",
-      "aggiornata": "2026-12-06",
-      "novita": "",
+      "aggiornata": "2026-12-08",
+      "novita": "Corretto l'elenco dei premi: i premi non vengono più abbinati ai singoli giorni (alcuni abbinamenti erano sbagliati); controlla il premio del giorno sulla pagina ufficiale.",
       "requisiti": [
         "Avere un account Bitpanda registrato e verificato (i nuovi utenti devono anche fare un deposito)",
         "Fare l'adesione (opt-in) una volta, dalla storia in app o dall'email: le operazioni fatte prima non contano",
@@ -2920,7 +2921,7 @@ window.PROMO_DATA = {
       ],
       "termini": [
         "Premi assegnati per estrazione: non c'è nessun premio garantito",
-        "Premi indicati per i primi giorni: 10 x 500€ in BTC (giorno 2), 10 x 1.000€ nell'asset acquistato (giorno 3), 3 x 3.000€ in 12 rate (giorno 4), 5 x 1.000€ in SOL (giorno 5), più viaggi (Monaco con il Bayern, Kitzbühel); per i giorni successivi i dettagli escono man mano",
+        "Premi diversi ogni giorno (ad esempio 10 x 500€ in BTC, 10 x 1.000€ nell'asset acquistato, 3 x 3.000€ in 12 rate, 5 x 1.000€ in SOL, 10 x 1.000€ in azioni, viaggi a Kitzbühel e al Super Bowl): il premio di ogni giorno è indicato sulla pagina della campagna",
         "Ogni sfida completata dà una partecipazione all'estrazione finale di 50.000€ in Bitcoin, prevista per il 31 gennaio 2027",
         "Massimo un premio per persona al giorno; premi non convertibili in denaro",
         "Non contano L-Token, Fusion, Margin Trading, Crypto Index e Cash Plus",
@@ -2932,7 +2933,7 @@ window.PROMO_DATA = {
       "link": "https://www.bitpanda.com/it/advent",
       "fonte": "https://campaigns.bitpanda.com/it/adventcampaign2026",
       "verifica": "media",
-      "note": "Condizioni lette sulla pagina ufficiale della campagna (in italiano) il 6 dicembre 2026. Il montepremi di 200.000€ non è dettagliato e l'Italia non è nominata espressamente: controlla in app che la campagna ti sia proposta prima di aderire.",
+      "note": "Condizioni lette sulla pagina ufficiale della campagna (in italiano) il 6 e l'8 dicembre 2026. Il montepremi di 200.000€ non è dettagliato e l'Italia non è nominata espressamente: controlla in app che la campagna ti sia proposta prima di aderire.",
       "profittevole": false,
       "profitto": "È un concorso a estrazione: spendi poco (10€ a sfida) ma la probabilità di vincere è bassa e non è garantito nulla.",
       "italia": {
@@ -3248,6 +3249,81 @@ window.PROMO_DATA = {
       "note": "Il regolamento ufficiale è elencato sul sito Findomestic (https://secure.findomestic.it/documenti/trasparenza/lamiciziatipremia3ed.pdf) ma oggi non era leggibile: i dettagli vengono dal comparatore.",
       "profittevole": true,
       "profitto": "Spendi 100€ che spenderesti comunque e ricevi 30€ in buoni Amazon.",
+      "italia": null
+    },
+    {
+      "id": "mediobanca-premier-vincolo-4",
+      "nome": "Mediobanca Premier Conto Deposito: 4% a 12 mesi",
+      "provider": "Mediobanca Premier",
+      "categoria": "liquidita",
+      "valore": "4% lordo a 12 mesi (interessi anticipati)",
+      "valoreStima": 0,
+      "sintesi": "Vincolo di 12 mesi al 4% lordo su nuova liquidità (almeno 20.000€ per vincolo), attivabile dal 1° al 31 dicembre 2026. Gli interessi vengono pagati subito, all'apertura del vincolo.",
+      "facilita": 3,
+      "tempo": "20-30 minuti (apertura online)",
+      "capitale": "Almeno 20.000€ di nuova liquidità per vincolo",
+      "rischio": "basso",
+      "scadenza": "2026-12-31",
+      "aggiunta": "2026-12-08",
+      "aggiornata": "2026-12-08",
+      "novita": "",
+      "requisiti": [
+        "Aprire il Conto Deposito Mediobanca Premier (nuovi clienti) oppure averlo già (già clienti)",
+        "Portare almeno 20.000€ di nuova liquidità per ogni vincolo",
+        "Attivare il vincolo a 12 mesi tra il 1° e il 31 dicembre 2026"
+      ],
+      "termini": [
+        "4% annuo lordo (circa 2,96% netto dopo la ritenuta del 26%), interessi accreditati in anticipo all'apertura del vincolo",
+        "Non conta come nuova liquidità il denaro che arriva da banche del gruppo (Banca MPS, Widiba, Mediobanca, Mediobanca Premier); stipendi e pensioni invece contano",
+        "Per i già clienti la nuova liquidità si calcola rispetto al patrimonio del 12 novembre 2026; la pagina riporta due versioni della regola, controlla il foglio informativo",
+        "Puoi svincolare in anticipo senza penali, ma perdi il 4% e si applica il tasso base",
+        "I bonifici in uscita vanno solo verso i conti collegati"
+      ],
+      "costi": "Apertura, chiusura, versamenti e prelievi gratuiti; nessun conto corrente obbligatorio; bollo 0,20% annuo a carico del cliente",
+      "referral": null,
+      "link": "https://www.mediobancapremier.com/public/conti/conto-deposito",
+      "fonte": "https://www.mediobancapremier.com/public/conti/conto-deposito",
+      "verifica": "alta",
+      "note": "Condizioni lette sulla pagina ufficiale l'8 dicembre 2026. Il massimo per vincolo indicato nei dati della pagina (3.000.000€) non è chiaro: verifica nel foglio informativo.",
+      "profittevole": false,
+      "profitto": "È un tasso su capitale vincolato per 12 mesi: con 20.000€ sono circa 590€ netti in un anno.",
+      "italia": null
+    },
+    {
+      "id": "cherry-bank-vincolato-4",
+      "nome": "Cherry Bank Cherry Vincolato: 4,05% a 12 mesi",
+      "provider": "Cherry Bank",
+      "categoria": "liquidita",
+      "valore": "4,05% lordo a 12 mesi (fino al 4,35% a 60 mesi)",
+      "valoreStima": 0,
+      "sintesi": "Conto deposito vincolato con tassi alti su tutte le durate: 4% a 6 mesi, 4,05% a 12 e 18 mesi, fino al 4,35% a 60 mesi. Non è una promo a tempo ma il listino attuale, che può cambiare.",
+      "facilita": 3,
+      "tempo": "20-30 minuti (apertura online)",
+      "capitale": "Da 3.000€ a 3.000.000€",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-12-08",
+      "aggiornata": "2026-12-08",
+      "novita": "",
+      "requisiti": [
+        "Aprire Cherry Vincolato online (serve un conto d'appoggio)",
+        "Vincolare almeno 3.000€"
+      ],
+      "termini": [
+        "Tassi lordi indicati dai comparatori: 6 mesi 4,00%, 12 e 18 mesi 4,05%, 24 e 36 mesi 4,10%, 48 mesi 4,20%, 60 mesi 4,35%",
+        "Il vincolo non si può sciogliere in anticipo in nessun caso",
+        "Interessi pagati ogni tre mesi",
+        "Ritenuta del 26% sugli interessi (4,05% lordo = circa 3% netto)",
+        "Il tasso è quello del listino del giorno in cui apri il vincolo"
+      ],
+      "costi": "Nessun costo di apertura e gestione; bollo 0,20% annuo a carico del cliente",
+      "referral": null,
+      "link": "https://www.cherrybank.it/privati/conto-deposito-cherry-vincolato/",
+      "fonte": "https://www.qualebanca.com/conti/recensioni/cherry-bank-conto-deposito",
+      "verifica": "media",
+      "note": "Tassi da qualebanca.com (rilevati il 1° dicembre 2026) e Milano Finanza (21 novembre 2026); sito ufficiale non raggiungibile l'8 dicembre. A giugno 2026 il tasso a 12 mesi era più basso (3,25%): controlla il foglio informativo prima di aprire. Banca aderente al Fondo Interbancario di Tutela dei Depositi (garanzia fino a 100.000€).",
+      "profittevole": false,
+      "profitto": "È un tasso su capitale vincolato senza possibilità di svincolo: con 10.000€ per 12 mesi sono circa 300€ netti.",
       "italia": null
     }
   ],
