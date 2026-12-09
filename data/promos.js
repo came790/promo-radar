@@ -1,6 +1,21 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-08",
+  "aggiornato": "2026-12-09",
   "changelog": [
+    {
+      "data": "2026-12-09",
+      "voci": [
+        "Nessuna nuova promo confermata oggi: le offerte di dicembre trovate sono già nel catalogo o non confermate su fonte ufficiale.",
+        "Cherry Bank Cherry Vincolato: tassi (4,00% a 6 mesi, 4,05% a 12 mesi, fino al 4,35% a 60 mesi) ora confermati sul foglio informativo ufficiale, verifica alzata ad alta; serve il conto corrente online Cherry Bank.",
+        "OKX Deposit Bonus: ultimo giorno domani 10 dicembre (secondo una fonte non ufficiale chiude alle 11:00). OKX bonus di benvenuto: un comparatore indica un'offerta diversa, fino a 150€ in voucher per contratti con leva; fonti discordanti.",
+        "Kraken Bitcoin Reward: precisato che bisogna registrarsi con il codice KRAKEN (o KRAKENPRO per Kraken Pro). Importi e date invariati.",
+        "Crédit Agricole: aggiunta una nota, fonti discordanti sulla durata del vincolo al 4% del conto deposito (4 o 6 mesi). Buoni Amazon invariati.",
+        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel e Kraken Black Friday. CA Auto Bank 3,75% e Tinaba conto deposito finiscono oggi, nessuna proroga annunciata. Restano nella sezione Scadute. Nessuna promo rimossa.",
+        "In scadenza nei prossimi 10 giorni: OKX Deposit Bonus (10 dicembre), BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct, BNL Smash e Findomestic 'L'amicizia ti premia' (15 dicembre), ING 4% per 12 mesi e ING Codice Amico (aperture entro il 20 dicembre), Satispay e BancoPosta (21 dicembre).",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, DeFi con rendimenti nei range indicati, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
+        "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), illimity deposito 4% (fonti discordanti), Credem Conto Deposito Più (non confermato), BPER DiPiù 3,60% (vincolo su nuova liquidità), OKX USDT Deposit Bonus (nessuna fonte ufficiale, scade domani), N26 e isybank (importi non confermati).",
+        "Siti non raggiungibili oggi (BBVA, Revolut, buddybank, Banca Progetto, ponss.it, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-08",
       "voci": [
@@ -248,21 +263,6 @@ window.PROMO_DATA = {
         "Nessuna promo rimossa. Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), Credem Presentaci un amico (regolamento ufficiale non trovato), CA Auto Bank 3,75% con codice (solo da forum), TF Bank (è una carta di credito), Fineco Invita un amico (finita il 16 novembre).",
         "Siti non raggiungibili oggi (BBVA, Crédit Agricole, regolamento Credem, Trade Republic, Bitvavo, syrup.fi, sostariffe, facile.it): verifiche fatte con comparatori, regolamenti e aggregatori."
       ]
-    },
-    {
-      "data": "2026-11-19",
-      "voci": [
-        "Nuova: Findomestic Conto Smile, buono Amazon da 150€ richiedendo il conto entro l'11 gennaio 2027 e accreditando lo stipendio o almeno 500€ al mese per 3 mesi (sito ufficiale). Profittevole.",
-        "Nuova: Findomestic Conto Deposito, 3% lordo sulle nuove somme non vincolate fino al 30 dicembre 2026 (sito ufficiale). Non profittevole.",
-        "Nuova: OKX Europe Deposit Bonus, 2% sui depositi di crypto fatti dal 10 novembre al 10 dicembre 2026 (max 850€ in USDC), da tenere sul conto fino all'11 marzo 2027 (pagina ufficiale, Italia ammessa). Non profittevole.",
-        "Morpho: rendimenti dei vault USDC principali saliti a circa 4-5% (prima 4-4,5%).",
-        "Fineco: precisato che i 100 ordini gratis vanno usati entro 30 giorni dall'apertura e su quali mercati valgono (comparatori).",
-        "Precisazioni nelle note: bunq (la pagina ufficiale indica anche un tasso base 1,51% oltre i 10.000€, testo non coerente), Maple (rendimento attuale circa 4,5-5,3%), nuovo indirizzo della fonte MetaMask.",
-        "In scadenza nei prossimi 10 giorni: nessuna. Subito dopo: Tinaba, BPER, Credem Link e XTB il 30 novembre, Banco BPM e Webank (canone zero e 2%) il 3 dicembre, punti extra xStocks con Solflare il 4 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba, Banco BPM, Buddybank, SelfyConto, BPER, Credem Link, Fideuram Direct, Webank 2% e 100€ Amazon, Satispay, XTB, BancoPosta, Trade Republic, IBL Banca, bunq, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto, Crypto.com, Kraken, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks, DeFi Sky, Aave e Maple.",
-        "Nessuna promo rimossa. Non inserite: illimity Conto Premium 2% (manca una scadenza per l'apertura e dopo dicembre costa 7€ al mese), Banca Ifis Rendimax 4% (tassi indicati 'in attesa di approvazione'), concorso isybank e Mastercard (a estrazione, chiude il 23 novembre), Deutsche Bank 3% e Credem Presentaci un amico (ancora senza regolamento ufficiale), Robinhood 5% sui depositi crypto (esclusa l'Italia).",
-        "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, pagine Bitvavo, rwa.xyz, regolamento PDF Findomestic): verifiche fatte con comparatori, aggregatori e regolamenti."
-      ]
     }
   ],
   "promo": [
@@ -468,7 +468,7 @@ window.PROMO_DATA = {
       "link": "https://www.credit-agricole.it/",
       "fonte": "https://www.credit-agricole.it/privati/conti/conto-online-credit-agricole",
       "verifica": "alta",
-      "note": "Confermato sul sito ufficiale Crédit Agricole (pagina Conto Online, FAQ aggiornate al 30 novembre 2026). I codici UNIBOXCA2025 e WIZBII non compaiono sul sito ufficiale. Controlla il regolamento prima di aprire. Fonti discordanti sul canone gratis 9 mesi: un sito (27 novembre) lo indica solo per richieste entro il 30 novembre 2026, un altro (2 dicembre) lo dà ancora attivo. Verifica in fase di apertura.",
+      "note": "Confermato sul sito ufficiale Crédit Agricole (pagina Conto Online, FAQ aggiornate al 30 novembre 2026). I codici UNIBOXCA2025 e WIZBII non compaiono sul sito ufficiale. Controlla il regolamento prima di aprire. Fonti discordanti sul canone gratis 9 mesi: un sito (27 novembre) lo indica solo per richieste entro il 30 novembre 2026, un altro (2 dicembre) lo dà ancora attivo. Verifica in fase di apertura. Fonti discordanti anche sul conto deposito: alcuni comparatori (ottobre 2026) indicano il 4% su vincoli a 4 mesi (e 3% a 6 mesi), Facile.it (26 novembre) il 4% a 6 mesi: controlla il foglio informativo.",
       "profittevole": true,
       "profitto": "50€ con il benvenuto e altri 100€ con lo stipendio senza spese obbligatorie; gli scaglioni sulle spese da soli non convengono.",
       "italia": null
@@ -1364,9 +1364,9 @@ window.PROMO_DATA = {
     {
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-16",
-      "novita": "Il premio massimo indicato ora è fino a 400€ (non 200€). Nuovi scaglioni: 5€ con 1€ di scambi, 15€ con 1.000€ di deposito e 20.000€ di scambi, fino a 400€ con 80.000€ e 600.000€.",
-      "note": "Condizioni discordanti tra le fonti.",
+      "aggiornata": "2026-12-09",
+      "novita": "Un comparatore aggiornato al 2 dicembre 2026 indica un'offerta diversa: fino a 150€ in voucher per contratti perpetui (50€ con 100€ di deposito, 100€ con 200€ di scambi). Gli importi cambiano in base al link e all'utente.",
+      "note": "Condizioni discordanti tra le fonti: un comparatore (28 agosto 2026) riporta gli scaglioni fino a 400€, un altro (2 dicembre 2026) fino a 150€ in voucher X-Perps. Il regolamento ufficiale dice che importi e soglie sono visibili solo in app.",
       "referral": null,
       "id": "okx-benvenuto",
       "nome": "OKX: bonus di benvenuto a scaglioni",
@@ -1389,7 +1389,8 @@ window.PROMO_DATA = {
         "Scaglioni riportati da un comparatore: 15€ con 1.000€ di deposito e 20.000€ di scambi; 35€ con 20.000€/80.000€; 100€ con 30.000€/150.000€; 200€ con 50.000€/300.000€; 400€ con 80.000€/600.000€",
         "Le ricompense restano bloccate fino a 45 giorni e lo sblocco richiede di mantenere un saldo minimo; accredito entro 48 ore",
         "Gli scambi USDC/EUR non contano",
-        "Rischio di mercato sulle crypto acquistate"
+        "Rischio di mercato sulle crypto acquistate",
+        "Un comparatore con link partner (verificato il 2 dicembre 2026) indica invece fino a 150€ in voucher X-Perps (per contratti perpetui con leva, non denaro prelevabile): 50€ con deposito di almeno 100€ e 100€ con almeno 200€ di scambi. Gli importi dipendono dal link di registrazione e dall'utente"
       ],
       "costi": "Nessun canone; commissioni di trading",
       "link": "https://www.okx.com/it",
@@ -2091,8 +2092,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": "2026-12-10",
       "aggiunta": "2026-11-19",
-      "aggiornata": "2026-11-27",
-      "novita": "Condizioni confermate, ma il conto alla rovescia per l'iscrizione sulla pagina ufficiale segna zero: le iscrizioni potrebbero essere già chiuse prima del 10 dicembre. Controlla in app prima di depositare.",
+      "aggiornata": "2026-12-09",
+      "novita": "Ultimo giorno domani 10 dicembre: secondo un articolo sponsorizzato la campagna chiude alle 11:00 ora italiana e il deposito deve essere già accreditato entro quell'ora.",
       "requisiti": [
         "Verifica identità avanzata (KYC) su OKX Europe",
         "Iscriversi alla campagna dalla pagina ufficiale PRIMA di depositare",
@@ -2101,6 +2102,7 @@ window.PROMO_DATA = {
       ],
       "termini": [
         "Premio fisso del 2% (pubblicizzato come '8% APR' perché calcolato su circa 3 mesi), massimo 850€ in USDC",
+        "La campagna finisce il 10 dicembre 2026: il regolamento rimanda l'orario esatto alla pagina della campagna; secondo un articolo sponsorizzato (coinacademy.fr) la chiusura è alle 11:00 ora italiana e conta il momento in cui il deposito viene accreditato, non quando lo invii",
         "Non valgono euro, bonifici SEPA, carte, Apple/Google Pay e trasferimenti interni",
         "Pagato in 7 rate dal 17 dicembre 2026 all'11 marzo 2027: se prelevi, le rate successive si riducono",
         "Chi partecipa ad altre campagne Deposit Bonus o di affiliati può essere escluso",
@@ -2111,7 +2113,7 @@ window.PROMO_DATA = {
       "link": "https://my.okx.com/campaigns/deposit-bonus-november-8-percent-apr",
       "fonte": "https://my.okx.com/campaigns/deposit-bonus-november-8-percent-apr",
       "verifica": "alta",
-      "note": "Condizioni rilette sulla pagina ufficiale della campagna il 27 novembre 2026; l'Italia è tra i Paesi ammessi. Il timer di iscrizione mostra 00:00:00: non è chiaro se le iscrizioni siano chiuse o se il timer non si carichi.",
+      "note": "Condizioni rilette sulla pagina ufficiale della campagna il 9 dicembre 2026; l'Italia è tra i Paesi ammessi (con Francia, Spagna, Svezia, Polonia e Belgio). Il timer di iscrizione mostra ancora 00:00:00: non è chiaro se le iscrizioni siano già chiuse. Nessuna nuova edizione di dicembre annunciata.",
       "profittevole": false,
       "profitto": "È un rendimento sul capitale lasciato sull'exchange per circa 4 mesi: su 1.000€ sono 20€, con rischio piattaforma e di prezzo.",
       "italia": {
@@ -2752,12 +2754,13 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": "2027-04-30",
       "aggiunta": "2026-12-01",
-      "aggiornata": "2026-12-01",
-      "novita": "",
+      "aggiornata": "2026-12-09",
+      "novita": "Precisato dal regolamento ufficiale che la registrazione va fatta con il codice KRAKEN (o KRAKENPRO per Kraken Pro).",
       "requisiti": [
         "Registrarsi a Kraken da un link di un partner partecipante (non vale per chi ha già avuto un account)",
+        "Secondo il regolamento la registrazione deve avvenire con il codice KRAKEN (per l'app Kraken) oppure KRAKENPRO (per Kraken Pro): di solito il link partner lo inserisce da solo, controlla",
         "Entro 30 giorni: verifica dell'identità livello Intermediate",
-        "Entro 30 giorni: depositare almeno 100$ in valuta (euro) e fare almeno 100$ di scambi crypto"
+        "Entro 30 giorni: depositare almeno 100$ in valuta (euro) e fare almeno 100$ di scambi crypto (sull'app Kraken con codice KRAKEN, su Kraken Pro con codice KRAKENPRO)"
       ],
       "termini": [
         "Premio in BTC estratto a sorte: 5$ (33%), 10$ (32%), 15$ (15%), 25$ (12%), 50$ (6%), 100$ (2%)",
@@ -3303,25 +3306,27 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-12-08",
-      "aggiornata": "2026-12-08",
-      "novita": "",
+      "aggiornata": "2026-12-09",
+      "novita": "Tassi confermati sul foglio informativo ufficiale del 20 novembre 2026; corretto un requisito: serve il Conto Corrente Online Cherry Bank (non basta un conto d'appoggio di un'altra banca).",
       "requisiti": [
-        "Aprire Cherry Vincolato online (serve un conto d'appoggio)",
-        "Vincolare almeno 3.000€"
+        "Essere cliente consumatore titolare del Conto Corrente Online Cherry Bank (il vincolo è un servizio collegato a quel conto: va aperto prima o insieme)",
+        "Vincolare almeno 3.000€ presi dal saldo del conto corrente Cherry"
       ],
       "termini": [
-        "Tassi lordi indicati dai comparatori: 6 mesi 4,00%, 12 e 18 mesi 4,05%, 24 e 36 mesi 4,10%, 48 mesi 4,20%, 60 mesi 4,35%",
-        "Il vincolo non si può sciogliere in anticipo in nessun caso",
-        "Interessi pagati ogni tre mesi",
+        "Tassi lordi fissi dal foglio informativo del 20 novembre 2026: 6 mesi 4,00%, 12 e 18 mesi 4,05%, 24 e 36 mesi 4,10%, 48 mesi 4,20%, 60 mesi 4,35%",
+        "Il vincolo non si può sciogliere in anticipo in nessun caso, neanche in parte",
+        "Interessi pagati ogni tre mesi sul conto corrente Cherry",
         "Ritenuta del 26% sugli interessi (4,05% lordo = circa 3% netto)",
+        "Si possono fare più vincoli, fino a 3.000.000€ in totale",
+        "Finché ci sono vincoli attivi non puoi chiudere il conto corrente Cherry",
         "Il tasso è quello del listino del giorno in cui apri il vincolo"
       ],
-      "costi": "Nessun costo di apertura e gestione; bollo 0,20% annuo a carico del cliente",
+      "costi": "Nessun costo per aprire o chiudere i vincoli; bollo 0,20% annuo a carico del cliente, addebitato sul conto corrente; eventuali costi del Conto Corrente Online Cherry Bank sono a parte (vedi il suo foglio informativo)",
       "referral": null,
-      "link": "https://www.cherrybank.it/privati/conto-deposito-cherry-vincolato/",
-      "fonte": "https://www.qualebanca.com/conti/recensioni/cherry-bank-conto-deposito",
-      "verifica": "media",
-      "note": "Tassi da qualebanca.com (rilevati il 1° dicembre 2026) e Milano Finanza (21 novembre 2026); sito ufficiale non raggiungibile l'8 dicembre. A giugno 2026 il tasso a 12 mesi era più basso (3,25%): controlla il foglio informativo prima di aprire. Banca aderente al Fondo Interbancario di Tutela dei Depositi (garanzia fino a 100.000€).",
+      "link": "https://www.cherrybank.it/servizi-bancari/conto-deposito/",
+      "fonte": "https://www.cherrybank.it/wp-content/uploads/2026/11/M380-FIA-CV-ONLINE024_FoglioInformativo_CherryVincolato_20112026.pdf",
+      "verifica": "alta",
+      "note": "Tassi confermati il 9 dicembre 2026 sul foglio informativo ufficiale Cherry Vincolato del 20 novembre 2026 (uguali a quelli di qualebanca.com). La pagina ufficiale dice che i vincoli sono riservati ai nuovi correntisti del conto corrente online Cherry Bank. A giugno 2026 il tasso a 12 mesi era più basso (3,25%): i tassi possono cambiare. Banca aderente al Fondo Interbancario di Tutela dei Depositi (garanzia fino a 100.000€).",
       "profittevole": false,
       "profitto": "È un tasso su capitale vincolato senza possibilità di svincolo: con 10.000€ per 12 mesi sono circa 300€ netti.",
       "italia": null
