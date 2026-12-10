@@ -1,6 +1,20 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-09",
+  "aggiornato": "2026-12-10",
   "changelog": [
+    {
+      "data": "2026-12-10",
+      "voci": [
+        "Nuova: Tyche Bank ContoTe vincolato al 4% lordo a 6, 12, 18 e 24 mesi (minimo 10.000€, non svincolabile), confermato sul foglio informativo ufficiale del 17 novembre 2026.",
+        "DeFi: Morpho in salita, ora circa 3,4-4,5% (Ethereum circa 4,2-4,3%, Base fino a circa 4,5%). Aave USDC (3,0-3,3%), Sky sUSDS (3,8%) e Maple (circa 5,1%) invariati.",
+        "ING Codice Amico: corretti i termini dal regolamento ufficiale (ammessi gli ex clienti che non hanno chiuso un conto ING dal 1° novembre 2023; anche chi invita deve spendere 150€ con carta ING). Importi invariati.",
+        "Crédit Agricole: il sito ufficiale conferma canone gratis per 9 mesi e deposito al 4% per 6 mesi, tolti i dubbi dalle note. Revolut 20€: chiuso il concorso collegato con buoni Amazon (iscrizioni fino al 9 dicembre), bonus invariato. Bitpanda Calendario dell'Avvento: precisati premi ed esclusioni.",
+        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday, CA Auto Bank 3,75% e Tinaba conto deposito (9 dicembre). OKX Deposit Bonus finisce oggi senza nuove campagne annunciate. Restano nella sezione Scadute. Nessuna promo rimossa.",
+        "In scadenza nei prossimi 10 giorni: BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct, BNL Smash e Findomestic 'L'amicizia ti premia' (15 dicembre), ING 4% per 12 mesi e ING Codice Amico (aperture entro il 20 dicembre), Satispay e BancoPosta (21 dicembre).",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
+        "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'; dal 7 dicembre illimity è stata incorporata in Banca Ifis), illimity deposito (fonti discordanti), Credem Conto Deposito Più e Mediolanum Time Deposit (non confermati), Scalable Capital 2,60% (tasso variabile, non una promo), N26, isybank e Trading 212 (nessuna promo attiva confermata).",
+        "Siti non raggiungibili oggi (BBVA, Revolut, buddybank, Banca Progetto, Cherry Bank, Coinbase, Bybit EU, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-09",
       "voci": [
@@ -249,20 +263,6 @@ window.PROMO_DATA = {
         "Nessuna promo rimossa. Non inserite: Banca Ifis Rendimax (nessuna promo ufficiale), MeglioBanca (apertura entro il 15 novembre, scaduta), Hello Bank 3% (non presente sul sito ufficiale), buddybank 80€ (solo forum), Robinhood deposit match di novembre (esclusa l'Italia), airdrop Aster, StandX ed Extended (non verificati o non adatti).",
         "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, Coinbase, Bitvavo, Trade Republic, pagina promo Bybit EU): verifiche fatte con comparatori, regolamenti e aggregatori."
       ]
-    },
-    {
-      "data": "2026-11-20",
-      "voci": [
-        "Nuova: Deutsche Bank db Conto Promo, 3,5% lordo sui soldi sul conto fino al 31 maggio 2027 per i nuovi clienti che aprono entro il 31 dicembre 2026, senza vincoli (pagina ufficiale). Non profittevole: è un tasso sul capitale.",
-        "Aave: tasso USDC su Ethereum sceso a circa 1,9% (media 30 giorni 4,4%); Arbitrum 3,6%, Base 7,2%. Nuovo intervallo circa 2-5%.",
-        "Morpho: rendimenti dei vault USDC principali saliti dal 19 novembre a circa 5-7% su Base e 4,7% su Ethereum (prima circa 4,5%).",
-        "Maple syrupUSDC: depositi totali in forte calo (circa -27% in un mese secondo RWA.xyz); rendimento stabile intorno al 5%.",
-        "SelfyConto Mediolanum: condizioni ora confermate sul sito ufficiale (verifica alzata ad alta), nessuna variazione.",
-        "In scadenza nei prossimi 10 giorni: Tinaba, BPER, Credem Link e XTB il 30 novembre; sempre il 30 novembre finisce il canone gratis del conto Crédit Agricole (il resto della promo resta fino al 12 gennaio). Subito dopo: Banco BPM e Webank (canone zero e 2%) il 3 dicembre, punti extra xStocks con Solflare il 4 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba, Banco BPM, Buddybank, Fineco 100 ordini, BPER, Credem Link, Fideuram Direct, Webank 2% e 100€ Amazon, Satispay, XTB, BancoPosta, Findomestic Conto Smile e Conto Deposito, Trade Republic, IBL Banca, bunq, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Crypto.com, Kraken, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky.",
-        "Nessuna promo rimossa. Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), Credem Presentaci un amico (regolamento ufficiale non trovato), CA Auto Bank 3,75% con codice (solo da forum), TF Bank (è una carta di credito), Fineco Invita un amico (finita il 16 novembre).",
-        "Siti non raggiungibili oggi (BBVA, Crédit Agricole, regolamento Credem, Trade Republic, Bitvavo, syrup.fi, sostariffe, facile.it): verifiche fatte con comparatori, regolamenti e aggregatori."
-      ]
     }
   ],
   "promo": [
@@ -363,18 +363,20 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2026-12-20",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-14",
-      "novita": "Nuova edizione: 50€ a te e 50€ a chi ti invita (prima 75€ + 75€). Apertura entro il 20 dicembre 2026 e 150€ di spesa con carta entro il 28 febbraio 2027 (prima servivano 250€).",
+      "aggiornata": "2026-12-10",
+      "novita": "Corretti i termini dal regolamento ufficiale: possono partecipare anche gli ex clienti (se non hanno chiuso un conto ING dal 1° novembre 2023) e anche chi invita deve spendere 150€ con carta ING entro il 28 febbraio 2027. Importi invariati.",
       "requisiti": [
         "Aprire il primo Conto Corrente Arancio Più inserendo un Codice Amico entro il 20 dicembre 2026",
         "Richiedere la carta di debito Mastercard ING e/o la carta di credito Mastercard Gold ING (se di credito va attivata entro il 28 febbraio 2027)",
         "Spendere almeno 150€ con la carta entro il 28 febbraio 2027"
       ],
       "termini": [
-        "Vale solo per chi non ha mai avuto un conto corrente ING",
+        "Possono partecipare anche gli ex clienti, purché non abbiano chiuso un conto corrente ING dal 1° novembre 2023 in poi",
         "Chi invita riceve 50€ per ogni amico idoneo, fino a 10 amici (massimo 500€)",
+        "Anche chi invita deve avere una carta ING e spendere almeno 150€ entro il 28 febbraio 2027 per ricevere il premio",
         "Il sito ING indica l'iniziativa valida fino al 28 febbraio 2027 (termine per spese e accrediti)",
-        "Il cashback viene accreditato sul conto dopo la verifica dei requisiti"
+        "Il cashback viene accreditato sul conto dopo la verifica dei requisiti",
+        "Valgono solo le aperture da sito o app (non telefono, Hub Arancio o consulenti); bonus accreditato entro il 31 marzo 2027"
       ],
       "costi": "Canone azzerabile con accredito stipendio o entrate mensili; verifica il canone di Arancio Più nel foglio informativo",
       "referral": {
@@ -384,7 +386,7 @@ window.PROMO_DATA = {
       "link": "https://www.ing.it/",
       "fonte": "https://www.ponss.it/codice-amico/banca-ing-italia",
       "verifica": "alta",
-      "note": "Importo e validità fino al 28 febbraio 2027 confermati sulla home del sito ING; date di apertura e soglia di spesa dal comparatore.",
+      "note": "Confermato sul regolamento ufficiale 'Invita i tuoi amici in ING – 2026 Edizione VI' (letto il 10 dicembre 2026).",
       "profittevole": true,
       "profitto": "Spendi 150€ in acquisti normali e ricevi 50€ (33%).",
       "italia": null
@@ -403,8 +405,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2026-12-31",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-21",
-      "novita": "Condizioni della promo invariate. Novità: la filiale italiana di Revolut è in amministrazione giudiziaria per un anno; il servizio per i clienti continua regolarmente.",
+      "aggiornata": "2026-12-10",
+      "novita": "Chiuso il concorso collegato (3 buoni Amazon da 800€, iscrizioni fino al 9 dicembre). Il bonus di 20€ resta invariato fino al 31 dicembre 2026.",
       "requisiti": [
         "Aprire il conto dal link della promozione (non dall'app store diretto)",
         "Completare la verifica dell'identità",
@@ -412,7 +414,6 @@ window.PROMO_DATA = {
       ],
       "termini": [
         "Solo nuovi clienti maggiorenni in Italia",
-        "Concorso collegato: 3 buoni Amazon da 800€ estratti tra chi si iscrive entro il 9 dicembre 2026 (anche già clienti)",
         "Altre pagine Revolut chiedono ancora 20€ di spesa entro 30 giorni: valgono le condizioni del link da cui ti registri",
         "In più: 3,5% annuo lordo per 4 mesi sui primi 15.000€ nel conto deposito libero per i nuovi clienti"
       ],
@@ -443,8 +444,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2027-01-12",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-02",
-      "novita": "Da dicembre il conto online ha il canone gratis per i primi 9 mesi, poi 2€ al mese azzerabili (es. under 35 o con stipendio accreditato). Buoni Amazon invariati fino al 12 gennaio 2027.",
+      "aggiornata": "2026-12-10",
+      "novita": "Il sito ufficiale conferma il canone gratis per 9 mesi e il 4% del conto deposito per vincoli a 6 mesi (tolti i dubbi delle fonti discordanti). Buoni Amazon invariati fino al 12 gennaio 2027.",
       "requisiti": [
         "Aprire il conto online da nuovo cliente entro il 12 gennaio 2027",
         "50€: welcome bonus con codice VISA e una transazione con carta entro 60 giorni",
@@ -468,7 +469,7 @@ window.PROMO_DATA = {
       "link": "https://www.credit-agricole.it/",
       "fonte": "https://www.credit-agricole.it/privati/conti/conto-online-credit-agricole",
       "verifica": "alta",
-      "note": "Confermato sul sito ufficiale Crédit Agricole (pagina Conto Online, FAQ aggiornate al 30 novembre 2026). I codici UNIBOXCA2025 e WIZBII non compaiono sul sito ufficiale. Controlla il regolamento prima di aprire. Fonti discordanti sul canone gratis 9 mesi: un sito (27 novembre) lo indica solo per richieste entro il 30 novembre 2026, un altro (2 dicembre) lo dà ancora attivo. Verifica in fase di apertura. Fonti discordanti anche sul conto deposito: alcuni comparatori (ottobre 2026) indicano il 4% su vincoli a 4 mesi (e 3% a 6 mesi), Facile.it (26 novembre) il 4% a 6 mesi: controlla il foglio informativo.",
+      "note": "Confermato sul sito ufficiale Crédit Agricole (pagina Conto Online, letta il 10 dicembre 2026): canone zero per i primi 9 mesi ancora indicato e conto deposito al 4% lordo per 6 mesi. I codici UNIBOXCA2025 e WIZBII non compaiono sul sito ufficiale. Controlla il regolamento prima di aprire.",
       "profittevole": true,
       "profitto": "50€ con il benvenuto e altri 100€ con lo stipendio senza spese obbligatorie; gli scaglioni sulle spese da soli non convengono.",
       "italia": null
@@ -586,7 +587,7 @@ window.PROMO_DATA = {
       "link": "https://www.tinaba.bancaprofilo.it/",
       "fonte": "https://tinaba.bancaprofilo.it/promozioni-e-regolamenti-altro",
       "verifica": "alta",
-      "note": "Regolamento letto sulla pagina ufficiale Tinaba 'promozioni e regolamenti' il 27 novembre 2026. Banca Profilo può prorogare l'iniziativa.",
+      "note": "Regolamento letto sulla pagina ufficiale Tinaba 'promozioni e regolamenti' (ricontrollato il 10 dicembre 2026). Il regolamento dice che la promo è pensata per i nuovi clienti che arrivano dal Rosso Reward Program, ma tra le condizioni non chiede di farne parte. Banca Profilo può prorogare l'iniziativa.",
       "profittevole": true,
       "profitto": "Ricarichi 50€ che restano tuoi e ricevi 20€, senza spese né stipendio.",
       "italia": null
@@ -1238,7 +1239,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 3,0-4,4% annuo variabile",
+      "valore": "circa 3,4-4,5% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1247,8 +1248,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-08",
-      "novita": "Rendimenti in salita: su Ethereum circa 3,0% (prima 1,9-2,2%), su Base circa 3,3-4,4% (prima fino a 4,1%).",
+      "aggiornata": "2026-12-10",
+      "novita": "Rendimenti ancora in salita: su Ethereum circa 4,2-4,3% (prima circa 3,0%), su Base circa 3,4-4,5% (prima 3,3-4,4%).",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1264,9 +1265,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati l'8 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 4,4%, Steakhouse Prime USDC circa 4,2%, Steakhouse USDC circa 3,3%; su Ethereum Steakhouse USDC circa 3,0% e Gauntlet USDC Prime circa 3,0%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 10 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 4,5%, Steakhouse Prime USDC circa 4,3%, Steakhouse USDC circa 3,4%; su Ethereum Steakhouse USDC circa 4,3% e Gauntlet USDC Prime circa 4,2%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-44€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 34-45€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -2915,8 +2916,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": "2026-12-24",
       "aggiunta": "2026-12-06",
-      "aggiornata": "2026-12-08",
-      "novita": "Corretto l'elenco dei premi: i premi non vengono più abbinati ai singoli giorni (alcuni abbinamenti erano sbagliati); controlla il premio del giorno sulla pagina ufficiale.",
+      "aggiornata": "2026-12-10",
+      "novita": "Precisati i premi (alcuni sono nell'azione o nell'ETF acquistato) e le esclusioni: alcune sfide riguardano proprio Fusion e il trading a margine. Campagna invariata fino al 24 dicembre.",
       "requisiti": [
         "Avere un account Bitpanda registrato e verificato (i nuovi utenti devono anche fare un deposito)",
         "Fare l'adesione (opt-in) una volta, dalla storia in app o dall'email: le operazioni fatte prima non contano",
@@ -2924,10 +2925,10 @@ window.PROMO_DATA = {
       ],
       "termini": [
         "Premi assegnati per estrazione: non c'è nessun premio garantito",
-        "Premi diversi ogni giorno (ad esempio 10 x 500€ in BTC, 10 x 1.000€ nell'asset acquistato, 3 x 3.000€ in 12 rate, 5 x 1.000€ in SOL, 10 x 1.000€ in azioni, viaggi a Kitzbühel e al Super Bowl): il premio di ogni giorno è indicato sulla pagina della campagna",
+        "Premi diversi ogni giorno (ad esempio 10 x 500€ in BTC, 10 x 1.000€ nell'azione acquistata, 5 x 1.000€ nell'ETF acquistato, 3 x 3.000€ in 12 rate, 5 x 1.000€ in SOL, viaggi a Kitzbühel e al Super Bowl): il premio di ogni giorno è indicato sulla pagina della campagna",
         "Ogni sfida completata dà una partecipazione all'estrazione finale di 50.000€ in Bitcoin, prevista per il 31 gennaio 2027",
         "Massimo un premio per persona al giorno; premi non convertibili in denaro",
-        "Non contano L-Token, Fusion, Margin Trading, Crypto Index e Cash Plus",
+        "Alcuni prodotti (L-Token, Fusion, Margin Trading, Crypto Index, Cash Plus) sono esclusi da certe sfide, ma alcune sfide del calendario riguardano proprio Fusion e il trading a margine: segui le regole della sfida del giorno",
         "Esclusi i residenti in Regno Unito e Turchia; l'Italia non è citata esplicitamente tra i paesi ammessi",
         "Rischio di mercato sulle crypto acquistate"
       ],
@@ -2936,7 +2937,7 @@ window.PROMO_DATA = {
       "link": "https://www.bitpanda.com/it/advent",
       "fonte": "https://campaigns.bitpanda.com/it/adventcampaign2026",
       "verifica": "media",
-      "note": "Condizioni lette sulla pagina ufficiale della campagna (in italiano) il 6 e l'8 dicembre 2026. Il montepremi di 200.000€ non è dettagliato e l'Italia non è nominata espressamente: controlla in app che la campagna ti sia proposta prima di aderire.",
+      "note": "Condizioni lette sulla pagina ufficiale della campagna (in italiano) il 6, l'8 e il 10 dicembre 2026. Il montepremi di 200.000€ non è dettagliato e l'Italia non è nominata espressamente: controlla in app che la campagna ti sia proposta prima di aderire.",
       "profittevole": false,
       "profitto": "È un concorso a estrazione: spendi poco (10€ a sfida) ma la probabilità di vincere è bassa e non è garantito nulla.",
       "italia": {
@@ -3329,6 +3330,43 @@ window.PROMO_DATA = {
       "note": "Tassi confermati il 9 dicembre 2026 sul foglio informativo ufficiale Cherry Vincolato del 20 novembre 2026 (uguali a quelli di qualebanca.com). La pagina ufficiale dice che i vincoli sono riservati ai nuovi correntisti del conto corrente online Cherry Bank. A giugno 2026 il tasso a 12 mesi era più basso (3,25%): i tassi possono cambiare. Banca aderente al Fondo Interbancario di Tutela dei Depositi (garanzia fino a 100.000€).",
       "profittevole": false,
       "profitto": "È un tasso su capitale vincolato senza possibilità di svincolo: con 10.000€ per 12 mesi sono circa 300€ netti.",
+      "italia": null
+    },
+    {
+      "id": "tyche-contote-vincolato-4",
+      "nome": "Tyche Bank ContoTe: vincolato al 4%",
+      "provider": "Tyche Bank",
+      "categoria": "liquidita",
+      "valore": "4% lordo a 6, 12, 18 e 24 mesi (2,96% netto)",
+      "valoreStima": 0,
+      "sintesi": "Conto deposito online ContoTe: vincoli al 4% lordo da 6 a 24 mesi, minimo 10.000€, senza bisogno di un conto corrente Tyche.",
+      "facilita": 4,
+      "tempo": "20 minuti online",
+      "capitale": "Minimo 10.000€ per vincolo (multipli di 1.000€, massimo 1 milione)",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-12-10",
+      "aggiornata": "2026-12-10",
+      "novita": "",
+      "requisiti": [
+        "Aprire ContoTe online (conto deposito, non serve un conto corrente Tyche Bank)",
+        "Bonificare le somme e attivare un vincolo da almeno 10.000€ (multipli di 1.000€)"
+      ],
+      "termini": [
+        "Tassi lordi: 4,00% a 6, 12, 18 e 24 mesi; 3,75% a 36 mesi; 3,90% a 48 mesi; 3,95% a 60 mesi",
+        "Le somme vincolate non si possono svincolare prima della scadenza",
+        "Interessi pagati alla fine di ogni trimestre, tassati al 26%",
+        "Il tasso vale per i vincoli attivati mentre è in vigore questo foglio informativo: la banca può cambiarlo per i nuovi vincoli",
+        "Deposito protetto dal Fondo Interbancario di Tutela dei Depositi fino a 100.000€"
+      ],
+      "costi": "Nessuna spesa di apertura o gestione; imposta di bollo 0,20% a carico della banca",
+      "referral": null,
+      "link": "https://www.contote.it/",
+      "fonte": "https://cdn.prod.website-files.com/673b2a61a2cf856a2b669368/6afb0bd4fe7b3160f21b420a_Foglio%20Informativo%20ContoTe_17.11.2026.pdf",
+      "verifica": "alta",
+      "note": "Tassi letti sul foglio informativo ufficiale ContoTe del 17 novembre 2026. Alcuni comparatori riportano ancora il vecchio 3,50% a 12 mesi. Nessuna data di fine indicata.",
+      "profittevole": false,
+      "profitto": "Tasso su capitale vincolato: su 10.000€ per 12 mesi circa 296€ netti, ma i soldi restano bloccati fino a scadenza.",
       "italia": null
     }
   ],
