@@ -1,6 +1,23 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-10",
+  "aggiornato": "2026-12-11",
   "changelog": [
+    {
+      "data": "2026-12-11",
+      "voci": [
+        "Nuove: Fideuram Direct PAC in ETF con quote raddoppiate (fino a 300€ sui primi 3 versamenti, entro il 30 dicembre) e Fideuram Direct 'Presenta un amico' (Cash Deposit al 4% lordo per 6 mesi fino a 20.000€, a te e all'amico), confermate sul sito ufficiale.",
+        "CA Auto Bank: nuova edizione del Conto Remunerato al 4% lordo fino al 25 febbraio 2027 con il codice XMAS2026 (prima 3,75% fino al 9 dicembre).",
+        "Tinaba conto deposito: promo prorogata al 12 gennaio 2027, tassi invariati.",
+        "Findomestic Conto Deposito: dopo il 3% il tasso sarà del 2,50% lordo fino al 30 giugno 2027. Findomestic 'L'amicizia ti premia': confermata sul regolamento ufficiale, verifica alzata ad alta.",
+        "DeFi: Morpho in calo su Ethereum (circa 2,8-2,9%), ora circa 2,8-4,6%. Aave USDC (circa 3,1-3,3%), Sky sUSDS (3,8%) e Maple (circa 5%) invariati.",
+        "OKX Deposit Bonus: confermata la chiusura del 10 dicembre, nessuna nuova edizione. Kraken invita un amico: la pagina ufficiale indica 15 giorni per i requisiti, il regolamento 30 (aggiunto nelle note).",
+        "Ultimo giorno oggi: BBVA 4%+4% e Webank 100€ Amazon, nessuna proroga trovata.",
+        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday e OKX Deposit Bonus. Restano nella sezione Scadute. Nessuna promo rimossa.",
+        "In scadenza nei prossimi 10 giorni: Fideuram Direct buoni Amazon, BNL Smash, Findomestic 'L'amicizia ti premia' e vincoli del Conto Deposito CA Auto Bank (15 dicembre), ING 4% per 12 mesi e ING Codice Amico (20 dicembre), Satispay e BancoPosta (21 dicembre).",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
+        "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), Fideuram Cash Deposit 4% con Direct Advisory (richiede consulenza a pagamento), illimity Conto Premium 2% (meno di 2 mesi di promo), BPER 'Porta un amico' 30€ in voucher sport e Santander IoPosso (non confermate), Bitvavo 25€ (solo link affiliati).",
+        "Siti non raggiungibili oggi (BBVA, Revolut, Banca Progetto, Cherry Bank, Coinbase, Bitvavo, Bybit EU, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-10",
       "voci": [
@@ -249,19 +266,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: BBVA, ING 4% e Codice Amico (sito ufficiale), Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba, Banco BPM, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, BPER (sito ufficiale), Credem Link, Fideuram Direct, Webank 2% e 100€ Amazon, Satispay, XTB, BancoPosta, Findomestic Conto Smile e Conto Deposito (sito ufficiale), Deutsche Bank (sito ufficiale), CA Auto Bank (sito ufficiale), Trade Republic, IBL Banca, bunq, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Crypto.com, Kraken, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple (rendimenti nelle stesse fasce).",
         "Non inserite: UniCredit 'passaparola' fino a 500€ entro il 31 gennaio 2027 (trovata solo su un forum, nessuna pagina ufficiale), BBVA Gran Cashback (articolo del 2025, non più attivo), SelfyConto vincoli al 3% (edizione 2025), conto deposito Crédit Agricole al 4% per 4 mesi (scaduto il 2 novembre).",
         "Siti non raggiungibili oggi (Webank, alcuni comparatori e forum): verifiche fatte con altre fonti e con le verifiche dei giorni scorsi."
-      ]
-    },
-    {
-      "data": "2026-11-21",
-      "voci": [
-        "Nuova: CA Auto Bank Conto Remunerato, 3,75% lordo sui soldi sul conto con il codice AUTUMN26, ma solo fino al 9 dicembre 2026 (ora confermata sul sito ufficiale). Non profittevole.",
-        "Nuova: Fineco CashPark Svincolabile, 2% lordo per 12 mesi sulla nuova liquidità per chi è già cliente Fineco, adesione entro il 22 dicembre 2026 (sito ufficiale). Non profittevole.",
-        "Revolut (20€ e risparmio 3,5%): condizioni invariate; aggiunta la notizia dell'amministrazione giudiziaria di un anno sulla filiale italiana. Il servizio per i clienti continua regolarmente.",
-        "BPER: tolta dalle note la frase sui canoni 'da confermare' (i canoni sono già indicati dal sito ufficiale).",
-        "In scadenza nei prossimi 10 giorni: Tinaba, BPER, Credem Link e XTB il 30 novembre; sempre il 30 novembre finisce il canone gratis del conto Crédit Agricole. Subito dopo: Banco BPM e Webank (canone zero e 2%) il 3 dicembre, punti extra xStocks con Solflare il 4 dicembre, CA Auto Bank il 9 dicembre, OKX Deposit Bonus il 10 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Crédit Agricole, HYPE, Tinaba, Banco BPM, Buddybank, SelfyConto, Fineco 100 ordini, BPER, Credem Link, Fideuram Direct, Webank 2% e 100€ Amazon, Satispay, XTB, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, Trade Republic, IBL Banca, bunq, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Crypto.com, Kraken, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple (rendimenti nelle stesse fasce).",
-        "Nessuna promo rimossa. Non inserite: Banca Ifis Rendimax (nessuna promo ufficiale), MeglioBanca (apertura entro il 15 novembre, scaduta), Hello Bank 3% (non presente sul sito ufficiale), buddybank 80€ (solo forum), Robinhood deposit match di novembre (esclusa l'Italia), airdrop Aster, StandX ed Extended (non verificati o non adatti).",
-        "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, Coinbase, Bitvavo, Trade Republic, pagina promo Bybit EU): verifiche fatte con comparatori, regolamenti e aggregatori."
       ]
     }
   ],
@@ -1239,7 +1243,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 3,4-4,5% annuo variabile",
+      "valore": "circa 2,8-4,6% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1248,8 +1252,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-10",
-      "novita": "Rendimenti ancora in salita: su Ethereum circa 4,2-4,3% (prima circa 3,0%), su Base circa 3,4-4,5% (prima 3,3-4,4%).",
+      "aggiornata": "2026-12-11",
+      "novita": "Rendimenti su Ethereum scesi a circa 2,8-2,9% (dal 4,2-4,3%); su Base circa 3,2-4,3%.",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1265,9 +1269,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 10 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 4,5%, Steakhouse Prime USDC circa 4,3%, Steakhouse USDC circa 3,4%; su Ethereum Steakhouse USDC circa 4,3% e Gauntlet USDC Prime circa 4,2%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati l'11 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 4,3%, Steakhouse Prime USDC circa 4,1%, Steakhouse USDC circa 3,2%; su Ethereum Steakhouse USDC circa 2,9% e Gauntlet USDC Prime circa 2,8% (DefiLlama indica valori un po' più alti, 3,5-4,6%). Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 34-45€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 28-46€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1450,7 +1454,7 @@ window.PROMO_DATA = {
       "aggiunta": "2026-10-06",
       "aggiornata": "2026-11-15",
       "novita": "Confermato sul sito ufficiale: 20€ a te e 20€ a chi invita (prima indicavamo circa 10$), Italia inclusa.",
-      "note": "L'importo minimo di deposito e di acquisto non è nel regolamento: lo vedi in app prima di depositare.",
+      "note": "L'importo minimo di deposito e di acquisto non è nel regolamento: lo vedi in app prima di depositare. La pagina inviti ufficiale indica 15 giorni per completare i requisiti, il regolamento 30: per sicurezza completali entro 15 giorni.",
       "referral": {
         "testo": "Anche chi invita riceve 20€ quando l'amico completa i requisiti.",
         "valore": "20€ ad amico"
@@ -2050,21 +2054,21 @@ window.PROMO_DATA = {
       "categoria": "liquidita",
       "valore": "3% lordo fino al 30 dicembre 2026",
       "valoreStima": 0,
-      "sintesi": "Conto deposito libero (non vincolato) che paga il 3% lordo sulle somme nuove fino al 30 dicembre 2026, poi un tasso legato all'Euribor.",
+      "sintesi": "Conto deposito libero (non vincolato) che paga il 3% lordo sulle somme nuove fino al 30 dicembre 2026, poi il 2,50% lordo fino al 30 giugno 2027.",
       "facilita": 4,
       "tempo": "20 minuti",
       "capitale": "Da 100€ a 500.000€",
       "rischio": "basso",
       "scadenza": "2026-12-30",
       "aggiunta": "2026-11-19",
-      "aggiornata": "2026-11-19",
-      "novita": "",
+      "aggiornata": "2026-12-11",
+      "novita": "Ora è indicato il tasso dopo la promo: 2,50% lordo dal 1° gennaio al 30 giugno 2027.",
       "requisiti": [
         "Aprire il Conto Deposito Findomestic o versare nuove somme tra il 6 ottobre e il 30 dicembre 2026",
         "Per chi è già cliente vale solo la liquidità in più rispetto a quella che aveva in Findomestic il 5 ottobre 2026"
       ],
       "termini": [
-        "3% = 2% di tasso base + 1% promozionale, fino al 30 dicembre 2026; poi tasso indicizzato all'Euribor 6 mesi",
+        "3% = 2% di tasso base + 1% promozionale, fino al 30 dicembre 2026; poi 2,50% lordo dal 1° gennaio al 30 giugno 2027 (dato del sito ufficiale)",
         "Somme non vincolate: si possono spostare in ogni momento senza penali",
         "Imposta di bollo 0,20% l'anno a carico del cliente; interessi tassati al 26%",
         "Interessi pagati il 30 giugno e il 31 dicembre"
@@ -2114,7 +2118,7 @@ window.PROMO_DATA = {
       "link": "https://my.okx.com/campaigns/deposit-bonus-november-8-percent-apr",
       "fonte": "https://my.okx.com/campaigns/deposit-bonus-november-8-percent-apr",
       "verifica": "alta",
-      "note": "Condizioni rilette sulla pagina ufficiale della campagna il 9 dicembre 2026; l'Italia è tra i Paesi ammessi (con Francia, Spagna, Svezia, Polonia e Belgio). Il timer di iscrizione mostra ancora 00:00:00: non è chiaro se le iscrizioni siano già chiuse. Nessuna nuova edizione di dicembre annunciata.",
+      "note": "Campagna terminata il 10 dicembre 2026 (la pagina ufficiale dice 'Campaign has ended', controllato l'11 dicembre): chi ha partecipato riceve 7 rate dal 17 dicembre 2026 all'11 marzo 2027 e deve tenere il deposito fino all'ultima. Nessuna nuova edizione annunciata.",
       "profittevole": false,
       "profitto": "È un rendimento sul capitale lasciato sull'exchange per circa 4 mesi: su 1.000€ sono 20€, con rischio piattaforma e di prezzo.",
       "italia": {
@@ -2161,30 +2165,30 @@ window.PROMO_DATA = {
     },
     {
       "id": "ca-autobank-conto-remunerato-3-75",
-      "nome": "CA Auto Bank Conto Remunerato: 3,75% fino al 9 dicembre",
+      "nome": "CA Auto Bank Conto Remunerato: 4% fino al 25 febbraio 2027",
       "provider": "CA Auto Bank",
       "categoria": "liquidita",
-      "valore": "3,75% lordo fino al 9 dicembre 2026",
+      "valore": "4% lordo fino al 25 febbraio 2027",
       "valoreStima": 0,
-      "sintesi": "Conto online gratuito che paga il 3,75% lordo sui soldi lasciati sul conto, senza vincoli, ma solo fino al 9 dicembre 2026. Serve il codice promo AUTUMN26.",
+      "sintesi": "Conto online gratuito che paga il 4% lordo sui soldi lasciati sul conto, senza vincoli e senza stipendio, fino al 25 febbraio 2027. Serve il codice promo XMAS2026.",
       "facilita": 3,
       "tempo": "20 minuti (apertura online)",
       "capitale": "Nessun minimo indicato",
       "rischio": "basso",
-      "scadenza": "2026-12-09",
+      "scadenza": "2027-02-25",
       "aggiunta": "2026-11-21",
-      "aggiornata": "2026-11-21",
-      "novita": "",
+      "aggiornata": "2026-12-11",
+      "novita": "Nuova edizione: tasso salito dal 3,75% al 4% lordo, valido fino al 25 febbraio 2027, con il nuovo codice XMAS2026 (prima AUTUMN26).",
       "requisiti": [
         "Essere un nuovo cliente: nessun altro conto corrente CA Auto Bank attivato prima del 15 ottobre 2026",
-        "Richiedere il Conto Remunerato online inserendo il codice promo AUTUMN26",
-        "L'apertura è soggetta ad approvazione della banca"
+        "Richiedere il Conto Remunerato online inserendo il codice promo XMAS2026",
+        "L'apertura è soggetta ad approvazione della banca; non serve accreditare lo stipendio"
       ],
       "termini": [
-        "Il 3,75% annuo lordo vale sulla giacenza, senza vincoli, solo fino al 9 dicembre 2026",
-        "Dopo il 9 dicembre si applica il tasso indicato nei documenti contrattuali (non scritto nella pagina della promo)",
+        "Il 4% annuo lordo vale sulla giacenza, senza vincoli, fino al 25 febbraio 2027 ('Offerta valida fino al 25/02/2027')",
+        "La pagina non indica un termine separato per la richiesta né il tasso dopo il 25 febbraio 2027 (rimanda ai fogli informativi)",
         "La pagina non indica un importo massimo remunerato",
-        "Chi apre il Conto Remunerato può collegarci un Conto Deposito vincolato con tassi promozionali fino al 15 dicembre 2026 (dal 3,30% a 6 mesi al 3,75% da 36 mesi, minimo 1.000€, bollo a carico del cliente)",
+        "Chi apre il Conto Remunerato può collegarci un Conto Deposito con tassi promozionali per vincoli attivati entro il 15 dicembre 2026: vincolato 3,30% a 6 mesi, 3,60% a 12, 3,70% a 24, 3,75% da 36 a 60 mesi; svincolabile 3,00% a 6 mesi, 3,10% a 12, 3,20% a 24 e 36, 2,00% a 48 e 60 mesi (0,60% se il conto d'appoggio è in un'altra banca)",
         "Sugli interessi si paga la ritenuta del 26%"
       ],
       "costi": "Nessuna spesa di apertura, gestione e chiusura; bonifici gratis; carta di debito virtuale gratuita (non permette prelievi di contante).",
@@ -2192,9 +2196,9 @@ window.PROMO_DATA = {
       "link": "https://www.ca-autobank.it/conto-remunerato",
       "fonte": "https://www.ca-autobank.it/conto-remunerato",
       "verifica": "alta",
-      "note": "Promo prima segnalata solo sui forum, ora confermata sul sito ufficiale. Il tasso promozionale dura pochi giorni: controlla il tasso successivo nel foglio informativo prima di aprire.",
+      "note": "Nuova edizione letta sul sito ufficiale l'11 dicembre 2026. Attenzione: la nota 1 della pagina cita ancora il 3,75% fino al 9 dicembre 2026 per le richieste ricevute dal 15 ottobre; non è chiaro se il 4% valga anche per chi ha aperto con la promo precedente. Controlla il tasso nel foglio informativo prima di aprire.",
       "profittevole": false,
-      "profitto": "È un tasso sul capitale e dura solo fino al 9 dicembre: con 10.000€ sono circa 18€ lordi.",
+      "profitto": "È un tasso sul capitale per circa due mesi e mezzo: con 10.000€ sono circa 80€ lordi (circa 60€ netti).",
       "italia": null
     },
     {
@@ -2283,19 +2287,19 @@ window.PROMO_DATA = {
       "categoria": "liquidita",
       "valore": "fino al 4% lordo a 12 mesi",
       "valoreStima": 0,
-      "sintesi": "Conto deposito vincolato di Tinaba: 3% lordo a 3 mesi per tutti, a 12 mesi 3% (Start) o 3,5% (Premium), +0,5% se accrediti lo stipendio su un conto Banca Profilo. Tassi validi sulle somme vincolate entro il 9 dicembre 2026.",
+      "sintesi": "Conto deposito vincolato di Tinaba: 3% lordo a 3 mesi per tutti, a 12 mesi 3% (Start) o 3,5% (Premium), +0,5% se accrediti lo stipendio su un conto Banca Profilo. Tassi validi sulle somme vincolate entro il 12 gennaio 2027.",
       "facilita": 3,
       "tempo": "15 minuti",
       "capitale": "Da 1.000€ vincolati",
       "rischio": "basso",
-      "scadenza": "2026-12-09",
+      "scadenza": "2027-01-12",
       "aggiunta": "2026-11-23",
-      "aggiornata": "2026-11-23",
-      "novita": "",
+      "aggiornata": "2026-12-11",
+      "novita": "Promo prorogata: i tassi (invariati) valgono ora sulle somme vincolate entro il 12 gennaio 2027 (prima il 9 dicembre 2026).",
       "requisiti": [
-        "Avere l'app Tinaba (wallet Banca Profilo) e vincolare almeno 1.000€ entro il 9 dicembre 2026",
+        "Avere l'app Tinaba (wallet Banca Profilo) e vincolare almeno 1.000€ entro il 12 gennaio 2027",
         "Per i tassi Premium: attivare la membership Tinaba Premium e tenerla fino alla scadenza del vincolo",
-        "Per il +0,5% (solo vincoli a 6 e 12 mesi aperti tra l'11 novembre e il 9 dicembre 2026): accreditare lo stipendio su un conto Banca Profilo entro il 9 febbraio 2027 e riceverne almeno 4 nel periodo del vincolo"
+        "Per il +0,5% (solo vincoli a 6 e 12 mesi): accreditare lo stipendio su un conto Banca Profilo e riceverne almeno 4 nel periodo del vincolo. Nella promo precedente lo stipendio andava accreditato entro il 9 febbraio 2027: le nuove date non sono ancora pubblicate"
       ],
       "termini": [
         "Tassi lordi Start / Premium: 3 mesi 3% / 3%; 6 mesi 2,5% / 3%; 12 mesi 3% / 3,5%; 18 e 24 mesi 2% / 2,55%",
@@ -2310,7 +2314,7 @@ window.PROMO_DATA = {
       "link": "https://tinaba.bancaprofilo.it/conto-deposito",
       "fonte": "https://tinaba.bancaprofilo.it/conto-deposito",
       "verifica": "alta",
-      "note": "Tassi confermati sul sito ufficiale; date e condizioni lette dal Foglio Informativo Banca Profilo di novembre 2026 (pubblicato sul sito ufficiale Tinaba). Il costo della membership Premium non è stato verificato su fonte ufficiale.",
+      "note": "Proroga al 12 gennaio 2027 letta sulla pagina ufficiale (aggiornata il 9 dicembre 2026). Il Foglio Informativo aggiornato non è stato trovato: le date della maggiorazione per lo stipendio vengono dalla versione di novembre e potrebbero cambiare. Il costo della membership Premium non è stato verificato su fonte ufficiale.",
       "profittevole": false,
       "profitto": "Capitale vincolato: su 10.000€ a 12 mesi al 3,5-4% sono circa 260-300€ netti, ma per il 4% servono Premium (a pagamento) e lo stipendio.",
       "italia": null
@@ -3248,9 +3252,9 @@ window.PROMO_DATA = {
         "valore": "30€ ad amico, max 150€"
       },
       "link": "https://www.findomestic.it/conto-corrente.shtml",
-      "fonte": "https://www.ponss.it/codice-amico/findomestic",
-      "verifica": "media",
-      "note": "Il regolamento ufficiale è elencato sul sito Findomestic (https://secure.findomestic.it/documenti/trasparenza/lamiciziatipremia3ed.pdf) ma oggi non era leggibile: i dettagli vengono dal comparatore.",
+      "fonte": "https://secure.findomestic.it/documenti/trasparenza/lamiciziatipremia3ed.pdf",
+      "verifica": "alta",
+      "note": "Condizioni confermate sul regolamento ufficiale 'L'amicizia ti premia – 3° edizione' (letto l'11 dicembre 2026).",
       "profittevole": true,
       "profitto": "Spendi 100€ che spenderesti comunque e ricevi 30€ in buoni Amazon.",
       "italia": null
@@ -3367,6 +3371,84 @@ window.PROMO_DATA = {
       "note": "Tassi letti sul foglio informativo ufficiale ContoTe del 17 novembre 2026. Alcuni comparatori riportano ancora il vecchio 3,50% a 12 mesi. Nessuna data di fine indicata.",
       "profittevole": false,
       "profitto": "Tasso su capitale vincolato: su 10.000€ per 12 mesi circa 296€ netti, ma i soldi restano bloccati fino a scadenza.",
+      "italia": null
+    },
+    {
+      "id": "fideuram-direct-pac-raddoppio",
+      "nome": "Fideuram Direct: PAC in ETF con quote raddoppiate (fino a 300€)",
+      "provider": "Fideuram Direct (Intesa Sanpaolo)",
+      "categoria": "conto",
+      "valore": "fino a 300€ in quote di ETF",
+      "valoreStima": 300,
+      "sintesi": "Attivando il tuo primo PAC in ETF (DirectPlanETF) entro il 30 dicembre, la banca raddoppia le quote comprate con i primi 3 versamenti periodici: fino a 100€ a versamento, 300€ in tutto.",
+      "facilita": 3,
+      "tempo": "30 minuti per aprire il conto + 3 mesi di versamenti",
+      "capitale": "300€ (100€ per 3 versamenti) investiti in ETF",
+      "rischio": "medio",
+      "scadenza": "2026-12-30",
+      "aggiunta": "2026-12-11",
+      "aggiornata": "2026-12-11",
+      "novita": "",
+      "requisiti": [
+        "Sottoscrivere un nuovo DirectPlanETF tra le 7:00 del 1° ottobre e le 19:00 del 30 dicembre 2026",
+        "Essere primo intestatario di un conto corrente in euro Fideuram Direct con contratto My Key (chi non è cliente può aprire il Conto Direct Start)",
+        "Esclusi Conto di Base, Conto Direct Trader e Conto Scudo Banca Diretta"
+      ],
+      "termini": [
+        "Il raddoppio vale sui primi 3 ordini periodici del primo PAC in ETF: quote raddoppiate fino a 100€ per ordine, massimo 300€",
+        "Nessuna commissione di compravendita fino al 3 gennaio 2028",
+        "Le quote sono ETF: il loro valore sale e scende (rischio di mercato); sui guadagni si paga il 26% e sui titoli il bollo dello 0,2% annuo",
+        "Il regolamento completo non è pubblicato sulla pagina: non è chiaro se si somma ai buoni Amazon di 'Entra in Fideuram Direct'",
+        "Sulla stessa pagina: Fideuram Cash Deposit a 6 mesi al 3,75% lordo (da 5.000€ a 200.000€), da chiedere al numero 800.991.188 entro il 30 dicembre 2026; se lo chiudi prima perdi metà degli interessi"
+      ],
+      "costi": "Canone Conto Direct Start 5€/mese, azzerato per chi richiede il conto online entro il 31 dicembre 2026 (foglio informativo); carta di debito 1€/mese; imposta di bollo come per legge",
+      "referral": null,
+      "link": "https://www.fideuramdirect.it/it/landing/pac-in-etf-con-raddoppio-quote.html",
+      "fonte": "https://www.fideuramdirect.it/it/landing/pac-in-etf-con-raddoppio-quote.html",
+      "verifica": "alta",
+      "note": "Condizioni lette sulla pagina ufficiale l'11 dicembre 2026. Controlla l'importo minimo per ordine del PAC e il canone nel foglio informativo prima di aprire.",
+      "profittevole": true,
+      "profitto": "Investi 300€ e ricevi fino a 300€ in più in quote di ETF: il premio pareggia la spesa, ma il valore delle quote può scendere.",
+      "italia": null
+    },
+    {
+      "id": "fideuram-direct-amico-4",
+      "nome": "Fideuram Direct Presenta un amico: 4% per 6 mesi",
+      "provider": "Fideuram Direct (Intesa Sanpaolo)",
+      "categoria": "liquidita",
+      "valore": "4% lordo per 6 mesi (fino a 20.000€)",
+      "valoreStima": 0,
+      "sintesi": "Se apri il Conto Direct Start con il codice di un amico già cliente entro il 30 dicembre, tu e lui potete attivare un Cash Deposit al 4% lordo per 6 mesi su una somma da 5.000€ a 20.000€.",
+      "facilita": 3,
+      "tempo": "30 minuti per aprire il conto",
+      "capitale": "Da 5.000€ a 20.000€ vincolati per 6 mesi",
+      "rischio": "basso",
+      "scadenza": "2026-12-30",
+      "aggiunta": "2026-12-11",
+      "aggiornata": "2026-12-11",
+      "novita": "",
+      "requisiti": [
+        "Maggiorenne residente in Italia, mai stato cliente Fideuram Intesa Sanpaolo Private Banking",
+        "Aprire e attivare il primo Conto Direct Start con il codice univoco di un amico già cliente tra il 1° ottobre e il 30 dicembre 2026, operando a distanza (non tramite Private Banker)",
+        "Dopo l'e-mail di conferma, richiedere il Cash Deposit dall'area clienti entro le 19:00 del 31 gennaio 2027"
+      ],
+      "termini": [
+        "Cash Deposit al 4% annuo lordo per 6 mesi su un unico versamento da 5.000€ a 20.000€: al massimo 400€ di interessi lordi (circa 296€ netti)",
+        "Interessi tassati al 26%; imposta di bollo a carico del cliente",
+        "Le condizioni di svincolo anticipato non sono nella pagina: sono nel foglio informativo del Fideuram Cash Deposit",
+        "Il regolamento in PDF della promo (Ed. 4/26) non era raggiungibile: dettagli letti dalla pagina ufficiale"
+      ],
+      "costi": "Canone Conto Direct Start 5€/mese, azzerato per chi richiede il conto online entro il 31 dicembre 2026 (foglio informativo); carta di debito 1€/mese; imposta di bollo come per legge",
+      "referral": {
+        "testo": "Chi invita (codice nell'app Welcome+, sezione Profilo, o al numero 800.991.188) riceve un Cash Deposit al 4% lordo per 6 mesi da 5.000€ a 20.000€ per ogni amico, fino a 5 amici.",
+        "valore": "fino a 400€ lordi ad amico, max 5 amici"
+      },
+      "link": "https://www.fideuramdirect.it/it/landing/promo-mgm.html",
+      "fonte": "https://www.fideuramdirect.it/it/landing/promo-mgm.html",
+      "verifica": "alta",
+      "note": "Condizioni lette sulla pagina ufficiale l'11 dicembre 2026.",
+      "profittevole": false,
+      "profitto": "È un tasso su capitale vincolato: con 20.000€ per 6 mesi sono circa 296€ netti, meno bollo.",
       "italia": null
     }
   ],
