@@ -1,6 +1,20 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-11",
+  "aggiornato": "2026-12-12",
   "changelog": [
+    {
+      "data": "2026-12-12",
+      "voci": [
+        "Nuove: Widiba 4% lordo sui vincoli a 6 mesi per i nuovi clienti (apertura entro il 13 gennaio 2027), ING 4% su Conto Arancio per 12 mesi per chi ha già il conto corrente ING (adesione entro il 31 gennaio 2027) e il concorso Kraken da 500.000€ in Bitcoin (fino al 7 gennaio 2027, è un'estrazione). Tutte confermate su fonte ufficiale.",
+        "BBVA: nuova edizione al 4,25% di interessi e 4,25% di cashback per 6 mesi, apertura entro il 27 gennaio 2027 (cashback ora su massimo 140€ al mese). Confermata solo da comparatori (sito BBVA non raggiungibile): verifica media.",
+        "Tinaba conto deposito: nuovo Foglio Informativo di dicembre, per il +0,5% con lo stipendio il primo accredito va fatto entro il 12 marzo 2027. Tassi invariati.",
+        "Bitpanda invito amico: corretto il testo, il codice BYAPANDA26 (scheda a parte) è attivo fino al 31 dicembre.",
+        "Scaduta ieri, nessuna nuova edizione: Webank 100€ Amazon. Restano nella sezione Scadute anche BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday e OKX Deposit Bonus. Nessuna promo rimossa.",
+        "In scadenza nei prossimi 10 giorni: Fideuram Direct buoni Amazon, BNL Smash, Findomestic 'L'amicizia ti premia' e vincoli del Conto Deposito CA Auto Bank (15 dicembre), ING 4% per 12 mesi e ING Codice Amico (20 dicembre), Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre).",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, DeFi e airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
+        "Non inserite: Scalable Capital 4,50% a 4 mesi (solo con abbonamento PRIME+ a pagamento), Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), Credem Conto Deposito Più (fonti discordanti), N26 invita un amico (importo non indicato per l'Italia), airdrop Jumper e altri non confermati.",
+        "Siti non raggiungibili oggi (BBVA, Revolut, Coinbase, Banca Progetto, Cherry Bank, Bybit EU, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-11",
       "voci": [
@@ -257,43 +271,33 @@ window.PROMO_DATA = {
         "Nessuna promo rimossa. Non inserite: BBVA Passaparola (importi discordanti, pagina ufficiale non raggiungibile), Banca Progetto 4% (nessuna fonte affidabile), Fideuram Direct deposito 3,75% (solo forum), AideXa 3,65% (non presente sul sito ufficiale), Credem conto deposito 3% (scade il 30 novembre, legato a Credem Link), airdrop Aster, StandX e Doppler (solo per chi era già idoneo).",
         "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, Coinbase, Bitvavo, facile.it, sostariffe.it, syrup.fi): verifiche fatte con comparatori, regolamenti e aggregatori."
       ]
-    },
-    {
-      "data": "2026-11-22",
-      "voci": [
-        "Nessuna variazione: nessuna promo nuova, cambiata o rimossa oggi.",
-        "In scadenza nei prossimi 10 giorni: Tinaba, BPER, Credem Link e XTB il 30 novembre; sempre il 30 novembre finisce il canone gratis del conto Crédit Agricole. Subito dopo: Banco BPM e Webank (canone zero e 2%) il 3 dicembre, punti extra xStocks con Solflare il 4 dicembre, CA Auto Bank il 9 dicembre, OKX Deposit Bonus il 10 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico (sito ufficiale), Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba, Banco BPM, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, BPER (sito ufficiale), Credem Link, Fideuram Direct, Webank 2% e 100€ Amazon, Satispay, XTB, BancoPosta, Findomestic Conto Smile e Conto Deposito (sito ufficiale), Deutsche Bank (sito ufficiale), CA Auto Bank (sito ufficiale), Trade Republic, IBL Banca, bunq, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Crypto.com, Kraken, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple (rendimenti nelle stesse fasce).",
-        "Non inserite: UniCredit 'passaparola' fino a 500€ entro il 31 gennaio 2027 (trovata solo su un forum, nessuna pagina ufficiale), BBVA Gran Cashback (articolo del 2025, non più attivo), SelfyConto vincoli al 3% (edizione 2025), conto deposito Crédit Agricole al 4% per 4 mesi (scaduto il 2 novembre).",
-        "Siti non raggiungibili oggi (Webank, alcuni comparatori e forum): verifiche fatte con altre fonti e con le verifiche dei giorni scorsi."
-      ]
     }
   ],
   "promo": [
     {
       "id": "bbva-4-4",
-      "nome": "BBVA: 4% interessi + 4% cashback",
+      "nome": "BBVA: 4,25% interessi + 4,25% cashback",
       "provider": "BBVA",
       "categoria": "conto",
-      "valore": "4% + 4% per 6 mesi",
+      "valore": "4,25% + 4,25% per 6 mesi",
       "valoreStima": 100,
-      "sintesi": "Conto a zero spese: 4% lordo sulla giacenza e 4% di cashback sugli acquisti con carta per i primi 6 mesi.",
+      "sintesi": "Conto a zero spese: 4,25% lordo sulla giacenza e 4,25% di cashback sugli acquisti con carta per i primi 6 mesi, per chi apre entro il 27 gennaio 2027.",
       "facilita": 5,
       "tempo": "10 minuti, tutto da app",
       "capitale": "Nessun minimo",
       "rischio": "basso",
-      "scadenza": "2026-12-11",
+      "scadenza": "2027-01-27",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-10-06",
-      "novita": "",
+      "aggiornata": "2026-12-12",
+      "novita": "Nuova edizione: tassi saliti al 4,25% (interessi e cashback) per chi apre il conto entro il 27 gennaio 2027; il cashback ora vale sui primi 140€ di spesa al mese (max 35,70€ in tutto, prima 50,40€).",
       "requisiti": [
-        "Essere nuovo cliente BBVA e aprire il conto online entro l'11 dicembre 2026",
+        "Essere nuovo cliente BBVA e aprire il conto online entro il 27 gennaio 2027",
         "Per il cashback: pagare con la carta di debito BBVA (fisica o virtuale)",
         "Per gli interessi: basta tenere i soldi sul conto, nessun vincolo"
       ],
       "termini": [
-        "Interessi 4% lordo annuo per 6 mesi dall'apertura fino a 200.000€ (2,10% sulla parte tra 200.000€ e 1 milione); dopo i 6 mesi tasso variabile pari al 25% del tasso BCE, aggiornato ogni trimestre",
-        "Cashback 4% sugli acquisti per 6 mesi, calcolato su un massimo di 210€ di spesa al mese: al massimo 8,40€ al mese, 50,40€ in tutto",
+        "Interessi 4,25% lordo annuo per i primi 6 mesi fino a 200.000€ (2,25% sulla parte fino a 1 milione); il tasso dopo i 6 mesi non è indicato dai comparatori (nell'edizione precedente era il 25% del tasso BCE)",
+        "Cashback 4,25% sugli acquisti per 6 mesi, calcolato su un massimo di 140€ di spesa al mese: al massimo 5,95€ al mese, 35,70€ in tutto",
         "Gli interessi sono tassati al 26%; imposta di bollo 34,20€/anno se la giacenza media supera 5.000€",
         "Non serve accreditare lo stipendio"
       ],
@@ -303,11 +307,11 @@ window.PROMO_DATA = {
         "valore": "20€ ad amico, max 200€"
       },
       "link": "https://www.bbva.it/",
-      "fonte": "https://www.qualebanca.com/guide/conti/promozioni-conti-correnti",
-      "verifica": "alta",
-      "note": "",
+      "fonte": "https://www.ponss.it/codice-amico/bbva",
+      "verifica": "media",
+      "note": "Nuova edizione confermata da due comparatori (ponss.it aggiornato l'11 dicembre 2026 e qualebanca.com); il sito ufficiale BBVA non era raggiungibile (errore 403). Data di inizio e tasso dopo i 6 mesi da verificare sul sito BBVA.",
       "profittevole": true,
-      "profitto": "Nessuna spesa obbligatoria: 4% sulla giacenza, 4% sulle spese che faresti comunque e 20€ per ogni amico.",
+      "profitto": "Nessuna spesa obbligatoria: 4,25% sulla giacenza, 4,25% sulle spese che faresti comunque e 20€ per ogni amico.",
       "italia": null
     },
     {
@@ -1509,7 +1513,7 @@ window.PROMO_DATA = {
       "categoria": "crypto",
       "valore": "da 5€ a 100€ (in base agli acquisti)",
       "valoreStima": 5,
-      "sintesi": "Le campagne con codice promo sono finite: oggi il premio di benvenuto passa dal programma 'Dillo a un amico' e parte da 5€ acquistando 500€ di crypto.",
+      "sintesi": "Il premio di benvenuto classico passa dal programma 'Dillo a un amico' e parte da 5€ acquistando 500€ di crypto (per chi trasferisce crypto da un altro exchange c'è anche il codice BYAPANDA26, scheda a parte).",
       "facilita": 4,
       "tempo": "15 minuti, bonus dopo l'acquisto",
       "capitale": "500€ di acquisto crypto",
@@ -1520,7 +1524,7 @@ window.PROMO_DATA = {
         "Acquistare almeno 500€ in totale (il premio sale fino a 100€ con 10.000€ di acquisti)"
       ],
       "termini": [
-        "Secondo una fonte di novembre 2026 tutte le campagne con codice del 2026 sono finite (l'ultima, BTCBONUS, dal 10 al 31 agosto); HELLOBITPANDA non risulta da fonti ufficiali",
+        "Dal 25 novembre al 31 dicembre 2026 è attivo anche il codice BYAPANDA26 (3% sul primo trasferimento di crypto, scheda separata); HELLOBITPANDA non risulta da fonti ufficiali",
         "Scaglioni (500, 1.000, 2.000, 5.000 e 10.000€ di acquisti): 5€ a testa con 500€, altri 10€ a 1.000€, fino a 100€ a testa con 10.000€; contano solo acquisti di crypto o indici crypto",
         "Solo nuovi clienti: chi ha già avuto un account è escluso",
         "Le crypto acquistate sono tue e puoi rivenderle, ma paghi lo spread e il prezzo può scendere",
@@ -2294,27 +2298,28 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2027-01-12",
       "aggiunta": "2026-11-23",
-      "aggiornata": "2026-12-11",
-      "novita": "Promo prorogata: i tassi (invariati) valgono ora sulle somme vincolate entro il 12 gennaio 2027 (prima il 9 dicembre 2026).",
+      "aggiornata": "2026-12-12",
+      "novita": "Pubblicato il nuovo Foglio Informativo: per il +0,5% con lo stipendio il primo accredito va fatto entro il 12 marzo 2027 (vale per i vincoli aperti dal 9 dicembre al 12 gennaio). Tassi invariati.",
       "requisiti": [
         "Avere l'app Tinaba (wallet Banca Profilo) e vincolare almeno 1.000€ entro il 12 gennaio 2027",
         "Per i tassi Premium: attivare la membership Tinaba Premium e tenerla fino alla scadenza del vincolo",
-        "Per il +0,5% (solo vincoli a 6 e 12 mesi): accreditare lo stipendio su un conto Banca Profilo e riceverne almeno 4 nel periodo del vincolo. Nella promo precedente lo stipendio andava accreditato entro il 9 febbraio 2027: le nuove date non sono ancora pubblicate"
+        "Per il +0,5% (solo vincoli a 6 e 12 mesi aperti dal 9 dicembre 2026 al 12 gennaio 2027): accreditare lo stipendio su un conto Banca Profilo, con il primo accredito entro il 12 marzo 2027, e riceverne almeno 4 nel periodo del vincolo"
       ],
       "termini": [
         "Tassi lordi Start / Premium: 3 mesi 3% / 3%; 6 mesi 2,5% / 3%; 12 mesi 3% / 3,5%; 18 e 24 mesi 2% / 2,55%",
         "Con accredito stipendio +0,5% su 6 e 12 mesi: a 12 mesi 3,5% (Start) o 4% (Premium)",
         "Vale come stipendio un bonifico con causale ABI 27 o uno stipendio dal sistema Tinaba; se le condizioni non sono rispettate si applica il tasso senza maggiorazione",
         "Svincolo anticipato senza costi: se parziale gli interessi si ricalcolano sulla parte rimasta, se totale non ricevi interessi",
+        "Per la maggiorazione stipendio non bisogna svincolare il deposito prima della scadenza né chiudere il conto",
         "Il +0,5% vale fino a esaurimento del plafond della promo",
         "Interessi tassati al 26% e imposta di bollo a carico del cliente"
       ],
       "costi": "Nessuna spesa di apertura, svincolo o chiusura; la membership Premium è a pagamento (costo da verificare in app)",
       "referral": null,
       "link": "https://tinaba.bancaprofilo.it/conto-deposito",
-      "fonte": "https://tinaba.bancaprofilo.it/conto-deposito",
+      "fonte": "https://tinaba.bancaprofilo.it/wp-content/uploads/2026/12/FI-e-DDS-Deposito-Vincolato_Promo-Stipendio_dicembre.pdf",
       "verifica": "alta",
-      "note": "Proroga al 12 gennaio 2027 letta sulla pagina ufficiale (aggiornata il 9 dicembre 2026). Il Foglio Informativo aggiornato non è stato trovato: le date della maggiorazione per lo stipendio vengono dalla versione di novembre e potrebbero cambiare. Il costo della membership Premium non è stato verificato su fonte ufficiale.",
+      "note": "Proroga al 12 gennaio 2027 confermata sulla pagina ufficiale e sul Foglio Informativo di dicembre 2026. Il costo della membership Premium non è stato verificato su fonte ufficiale.",
       "profittevole": false,
       "profitto": "Capitale vincolato: su 10.000€ a 12 mesi al 3,5-4% sono circa 260-300€ netti, ma per il 4% servono Premium (a pagamento) e lo stipendio.",
       "italia": null
@@ -3449,6 +3454,126 @@ window.PROMO_DATA = {
       "note": "Condizioni lette sulla pagina ufficiale l'11 dicembre 2026.",
       "profittevole": false,
       "profitto": "È un tasso su capitale vincolato: con 20.000€ per 6 mesi sono circa 296€ netti, meno bollo.",
+      "italia": null
+    },
+    {
+      "id": "kraken-holiday-sweepstakes-500k",
+      "nome": "Kraken: concorso di Natale da 500.000€ in Bitcoin",
+      "provider": "Kraken",
+      "categoria": "crypto",
+      "valore": "Un solo premio da 500.000€ in BTC (estrazione)",
+      "valoreStima": 0,
+      "sintesi": "Fino al 7 gennaio 2027 ogni euro depositato su Kraken dopo l'iscrizione al concorso vale una partecipazione all'estrazione di un unico premio da 500.000€ in Bitcoin; si può partecipare anche gratis con un modulo (10 partecipazioni).",
+      "facilita": 4,
+      "tempo": "5 minuti (con conto Kraken già verificato)",
+      "capitale": "Nessun minimo: ogni 1€ depositato = 1 partecipazione",
+      "rischio": "basso",
+      "scadenza": "2027-01-07",
+      "aggiunta": "2026-12-12",
+      "aggiornata": "2026-12-12",
+      "novita": "",
+      "requisiti": [
+        "Iscriversi alla card 'Holiday €500K Sweepstakes' nel Rewards Hub di Kraken tra il 19 novembre 2026 e il 7 gennaio 2027 (ore 14:00 UTC)",
+        "Fare depositi (euro o crypto) dopo l'iscrizione: i depositi precedenti non contano",
+        "In alternativa, partecipazione gratuita con il modulo indicato nel regolamento (10 partecipazioni, una sola volta, senza conto né deposito)"
+      ],
+      "termini": [
+        "1 partecipazione per ogni euro intero depositato, massimo 1.000.000 di partecipazioni a persona; gli scambi non danno partecipazioni",
+        "Un unico premio da 500.000€ pagato in Bitcoin (o in Ether se il BTC non fosse disponibile)",
+        "Estrazione entro 5 giorni lavorativi dalla fine del concorso; il vincitore deve avere un conto Kraken con verifica Intermediate",
+        "Ammessi i residenti SEE tranne Polonia e Norvegia: l'Italia non è esclusa",
+        "Nessun obbligo di tenere i fondi depositati indicato nel regolamento"
+      ],
+      "costi": "Nessun costo di partecipazione; eventuali commissioni di deposito o prelievo",
+      "referral": null,
+      "link": "https://www.kraken.com/it",
+      "fonte": "https://www.kraken.com/legal/holiday-deposit-sweepstakes-terms-11-26",
+      "verifica": "alta",
+      "note": "Regolamento ufficiale letto il 12 dicembre 2026. Organizzatore Tulip HoldCo Ltd. (Isole Vergini Britanniche); nel SEE i servizi Kraken sono forniti da Payward Europe Solutions Limited (Irlanda).",
+      "profittevole": false,
+      "profitto": "È un'estrazione con un solo premio: la probabilità di vincere è minima e non c'è alcun guadagno garantito.",
+      "italia": {
+        "stato": "autorizzato",
+        "testo": "Kraken è autorizzato MiCA in Irlanda (Central Bank of Ireland) e opera in Italia; il concorso è aperto ai residenti SEE esclusi Polonia e Norvegia."
+      }
+    },
+    {
+      "id": "widiba-vincolo-4-6mesi",
+      "nome": "Widiba: 4% lordo sui vincoli a 6 mesi per i nuovi clienti",
+      "provider": "Banca Widiba (Gruppo MPS)",
+      "categoria": "liquidita",
+      "valore": "4% lordo a 6 mesi (da 5.000€ a 1 milione)",
+      "valoreStima": 0,
+      "sintesi": "Chi apre il Conto Widiba entro il 13 gennaio 2027 può vincolare da 5.000€ a 1 milione a 6 mesi al 4% lordo, attivando i vincoli entro 30 giorni dall'apertura; canone zero il primo anno.",
+      "facilita": 3,
+      "tempo": "20-30 minuti online + tempi di apertura del conto",
+      "capitale": "Da 5.000€ vincolati per 6 mesi",
+      "rischio": "basso",
+      "scadenza": "2027-01-13",
+      "aggiunta": "2026-12-12",
+      "aggiornata": "2026-12-12",
+      "novita": "",
+      "requisiti": [
+        "Essere nuovo cliente Widiba, maggiorenne e residente in Italia",
+        "Completare la richiesta di apertura del Conto Widiba online tra il 3 dicembre 2026 e il 13 gennaio 2027 (la banca deve accettarla)",
+        "Attivare i vincoli a 6 mesi dall'Area Privata entro 30 giorni dall'apertura effettiva del conto"
+      ],
+      "termini": [
+        "Tasso 4% lordo annuo solo sui vincoli a 6 mesi: minimo 5.000€, massimo 1.000.000€ in tutto",
+        "Dopo i 30 giorni dall'apertura non si possono più aprire vincoli al tasso promozionale",
+        "Esclusi chi è già cliente del Gruppo MPS (anche cointestatario), chi ha chiuso un rapporto MPS negli ultimi 6 mesi, chi ha già aderito a promo Widiba per nuovi clienti, dipendenti e consulenti MPS/Widiba",
+        "Svincolo anticipato possibile ma sulle somme svincolate si applica il tasso della Linea Libera",
+        "Interessi tassati al 26%; imposta di bollo 0,20% annuo",
+        "Per i già clienti c'è un'offerta separata 'Porta nuovi risparmi': 4% a 6 mesi sui nuovi risparmi (minimo 1.000€) fino al 13 gennaio 2027"
+      ],
+      "costi": "Canone zero per il primo anno; il canone successivo è nel foglio informativo (non verificato)",
+      "referral": null,
+      "link": "https://www.widiba.it/banca-online/dettagli-promo/dettaglio-promo-tasso-2",
+      "fonte": "https://www.widiba.it/banca/pb_nw/pdfDocumentTemplate.action?print=true&sezId=home&pageId=home&template=REGOLAMENTO_PROMO_TASSO_400_122026",
+      "verifica": "alta",
+      "note": "Condizioni lette sul regolamento ufficiale 'Tasso 4% Dicembre 2026' il 12 dicembre 2026.",
+      "profittevole": false,
+      "profitto": "Capitale vincolato: su 10.000€ per 6 mesi al 4% lordo sono circa 148€ netti prima del bollo.",
+      "italia": null
+    },
+    {
+      "id": "ing-incrementa-risparmi-4-gia-clienti",
+      "nome": "ING: 4% su Conto Arancio per 12 mesi per chi ha già il conto corrente",
+      "provider": "ING",
+      "categoria": "liquidita",
+      "valore": "4% lordo per 12 mesi fino a 300.000€ (già clienti)",
+      "valoreStima": 0,
+      "sintesi": "Per chi aveva già un Conto Corrente Arancio al 7 settembre 2026 ma non ha un Conto Arancio: aprendolo entro il 31 gennaio 2027 e portando nuova liquidità, ottiene il 4% lordo da febbraio 2027 a gennaio 2028, con accredito mensile di almeno 1.000€.",
+      "facilita": 3,
+      "tempo": "10 minuti dall'area riservata",
+      "capitale": "Nuova liquidità fino a 300.000€ (somme non vincolate)",
+      "rischio": "basso",
+      "scadenza": "2027-01-31",
+      "aggiunta": "2026-12-12",
+      "aggiornata": "2026-12-12",
+      "novita": "",
+      "requisiti": [
+        "Essere titolare di un Conto Corrente Arancio (anche Più o Light) al 7 settembre 2026 e non avere un Conto Arancio al 1° dicembre 2026",
+        "Aver dato il consenso alla profilazione al 1° dicembre 2026 (la promo è proposta solo ai clienti selezionati)",
+        "Aderire e aprire almeno un Conto Arancio tra il 1° dicembre 2026 e il 31 gennaio 2027",
+        "Da febbraio 2027 accreditare ogni mese sul Conto Corrente Arancio uno stipendio, una pensione o un bonifico di almeno 1.000€"
+      ],
+      "termini": [
+        "4% lordo sulla nuova liquidità portata tra il 1° dicembre 2026 e il 31 gennaio 2027, fino a 300.000€; tasso promozionale dal 1° febbraio 2027 al 31 gennaio 2028",
+        "Non conta il denaro spostato da altri prodotti ING o ricavato vendendo investimenti in ING",
+        "Se manca l'accredito mensile la promo può interrompersi in anticipo",
+        "Non cumulabile con altri tassi promozionali su Conto Arancio",
+        "Esiste un'altra versione per chi ha già un Conto Arancio senza tasso promo (adesione solo fino al 15 dicembre 2026)",
+        "Interessi tassati al 26%; imposta di bollo a carico del cliente"
+      ],
+      "costi": "Conto Arancio senza spese; canone del Conto Corrente Arancio secondo il foglio informativo",
+      "referral": null,
+      "link": "https://www.ing.it/collegamenti-utili/offerte-regalo-per-te.html",
+      "fonte": "https://www.ing.it/includes/download/Termini_e_Condizioni_Incrementa_i_tuoi_risparmi_con_Conto_Arancio_e_lo_stipendio_pensione_IV_Edizione_2026.pdf",
+      "verifica": "alta",
+      "note": "Termini e condizioni ufficiali letti il 12 dicembre 2026. Controlla nell'area riservata (Offerte / Promozioni per te) che la promo ti sia proposta.",
+      "profittevole": false,
+      "profitto": "È un tasso su capitale (non vincolato, ma serve l'accredito mensile): su 10.000€ per 12 mesi sono circa 296€ netti, prima del bollo.",
       "italia": null
     }
   ],
