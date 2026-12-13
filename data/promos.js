@@ -1,6 +1,16 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-12",
+  "aggiornato": "2026-12-13",
   "changelog": [
+    {
+      "data": "2026-12-13",
+      "voci": [
+        "Nessuna variazione: tutte le 83 promo ricontrollate oggi, nessun cambio di importi, tassi, requisiti o scadenze. Nessuna promo nuova aggiunta e nessuna rimossa.",
+        "Restano nella sezione Scadute (da meno di 30 giorni, nessuna nuova edizione trovata): BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus e Webank 100€ Amazon.",
+        "In scadenza nei prossimi 10 giorni: Fideuram Direct buoni Amazon, BNL Smash, Findomestic 'L'amicizia ti premia' e vincoli del Conto Deposito CA Auto Bank (15 dicembre), ING 4% per 12 mesi e ING Codice Amico (20 dicembre), Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre).",
+        "Non inserite: Banca Ifis Rendimax 4% (risulta chiusa l'11 dicembre), Guber Banca (campagna chiusa), Crédit Agricole invita un amico (solo fonti non ufficiali e discordanti), nuovi airdrop senza date ufficiali (Variational, Extended).",
+        "Siti non raggiungibili oggi (Fineco, BBVA, Revolut, Coinbase, Banca Progetto, buddybank, Tinaba, Bybit EU, ponss.it): le schede restano invariate in base ai controlli precedenti e ai comparatori."
+      ]
+    },
     {
       "data": "2026-12-12",
       "voci": [
@@ -258,18 +268,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: BBVA, ING 4% e Codice Amico (sito ufficiale), Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba conto e deposito, Banco BPM e Webank (sito ufficiale), Buddybank, SelfyConto, Fineco 100 ordini e CashPark (sito ufficiale), BPER, Credem Link, Fideuram Direct, Satispay, XTB, BancoPosta, Findomestic Conto Smile e Conto Deposito (sito ufficiale), Deutsche Bank e CA Auto Bank (sito ufficiale), Trade Republic, IBL Banca e bunq (sito ufficiale), Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus (regolamento ufficiale), Crypto.com, Kraken e Kraken Black Friday (regolamento ufficiale), Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple (rendimenti nelle stesse fasce).",
         "Non inserite: IBL ControCorrente remunerato (Euribor 3 mesi meno 1,40%, rendimento basso), Robinhood Crypto deposit match di novembre (esclusi i residenti in Italia), Fineco Codice Amico (edizione chiusa il 16 novembre, nuova non ancora annunciata), airdrop StandX, Doppler e Midnight (solo per chi era già idoneo).",
         "Siti non raggiungibili oggi (facile.it, sostariffe.it): verifiche fatte con siti ufficiali e altri comparatori."
-      ]
-    },
-    {
-      "data": "2026-11-23",
-      "voci": [
-        "Nuova: Kraken Black Friday, fino a 100$ in BTC a traguardi (10$ con 1.000$ di deposito e 1.000$ di scambi, fino a 100$ con 10.000$ di scambi), iscrizione in app entro il 1° dicembre 2026 (regolamento ufficiale). Non profittevole.",
-        "Nuova: Tinaba Deposito Vincolato, 3% lordo a 3 mesi e fino al 4% a 12 mesi con Premium e accredito stipendio, sulle somme vincolate entro il 9 dicembre 2026 (sito ufficiale e Foglio Informativo). Non profittevole.",
-        "Morpho: rendimenti scesi, ora circa 2,5-4,5% (circa 4,3% su Base e 2,5% su Ethereum); il rialzo del 19 novembre è rientrato.",
-        "In scadenza nei prossimi 10 giorni: Tinaba (conto), BPER, Credem Link e XTB il 30 novembre (nessuna proroga annunciata); sempre il 30 novembre finisce il canone gratis del conto Crédit Agricole; Kraken Black Friday il 1° dicembre; Banco BPM e Webank (canone zero e 2%) il 3 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico (sito ufficiale), Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba, Banco BPM, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, BPER, Credem Link, Fideuram Direct, Webank 2% e 100€ Amazon, Satispay, XTB, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, CA Auto Bank, Trade Republic, IBL Banca, bunq, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Crypto.com, Kraken, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave e Maple (rendimenti nelle stesse fasce).",
-        "Nessuna promo rimossa. Non inserite: BBVA Passaparola (importi discordanti, pagina ufficiale non raggiungibile), Banca Progetto 4% (nessuna fonte affidabile), Fideuram Direct deposito 3,75% (solo forum), AideXa 3,65% (non presente sul sito ufficiale), Credem conto deposito 3% (scade il 30 novembre, legato a Credem Link), airdrop Aster, StandX e Doppler (solo per chi era già idoneo).",
-        "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, Coinbase, Bitvavo, facile.it, sostariffe.it, syrup.fi): verifiche fatte con comparatori, regolamenti e aggregatori."
       ]
     }
   ],
