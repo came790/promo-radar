@@ -1,6 +1,20 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-13",
+  "aggiornato": "2026-12-14",
   "changelog": [
+    {
+      "data": "2026-12-14",
+      "voci": [
+        "Nessuna promo nuova, cambiata o rimossa oggi: tutte le 83 promo ricontrollate, importi, tassi, requisiti e scadenze invariati.",
+        "Freedom24: precisato nelle note che il regolamento ufficiale (riletto oggi) non prevede il termine di 30 giorni per il versamento indicato da alcuni comparatori. Condizioni invariate.",
+        "Ricontrollate sui regolamenti ufficiali le novità del 12 dicembre: Widiba 4% a 6 mesi (aperture entro il 13 gennaio 2027), ING 4% per i già clienti (adesione entro il 31 gennaio 2027) e concorso Kraken da 500.000€ (fino al 7 gennaio 2027). BBVA 4,25%+4,25% e Tinaba vincolato confermati dai comparatori.",
+        "DeFi: Aave USDC (circa 3,2-3,3%), Sky sUSDS (3,8%), Maple (circa 5,1%) e Morpho (Ethereum in leggero calo, circa 2,5-2,6%) senza variazioni rilevanti.",
+        "Restano nella sezione Scadute (da meno di 30 giorni, nessuna nuova edizione trovata): BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus e Webank 100€ Amazon (chi ha già aperto il conto deve chiedere la carta entro il 18 dicembre).",
+        "In scadenza nei prossimi 10 giorni: Fideuram Direct buoni Amazon, BNL Smash, Findomestic 'L'amicizia ti premia' e vincoli del Conto Deposito CA Auto Bank (domani, 15 dicembre), ING 4% per 12 mesi e ING Codice Amico (20 dicembre), Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre), Bitpanda Calendario dell'Avvento (24 dicembre).",
+        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
+        "Non inserite: Scalable Capital 4,50% a 4 mesi (serve l'abbonamento PRIME+ a pagamento), Banca Ifis Rendimax (non confermata), Bitvavo 25€ (solo link affiliati), airdrop Teneo (fonti non ufficiali), sfida di trading Kraken di dicembre (posti limitati, validità per l'Italia non confermata), Finom (solo aziende).",
+        "Siti non raggiungibili oggi (BBVA, Banca Progetto, Revolut, Tinaba, Fineco, ponss.it, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-13",
       "voci": [
@@ -258,16 +272,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: BBVA, ING 4% e Codice Amico (sito ufficiale), Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba conto e deposito, Banco BPM, Webank 100€ Amazon, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, BPER, Credem Link, Fideuram Direct, Satispay, XTB, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, CA Auto Bank, Trade Republic, IBL Banca, bunq, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Crypto.com, Kraken e Kraken Black Friday, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky e Morpho.",
         "Nessuna promo rimossa. Non inserite: concorso Revolut Black Friday (estrazione a sorte, non premio sicuro), Robinhood deposit match (esclusa l'Italia), Fineco Codice Amico (nuova edizione non ancora annunciata), Tinaba TINABA2026 e BBVA Passaparola (fonti non confermate), Fluid USDC (perdite e incidenti nel 2026).",
         "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, Coinbase, poste.it, facile.it, sostariffe.it, syrup.fi): verifiche fatte con comparatori, regolamenti e aggregatori."
-      ]
-    },
-    {
-      "data": "2026-11-24",
-      "voci": [
-        "Nessuna variazione: nessuna promo nuova, cambiata o rimossa oggi.",
-        "In scadenza nei prossimi 10 giorni: Tinaba (codice VALOREMESE), BPER, Credem Link e XTB il 30 novembre (nessuna proroga annunciata; BPER e Tinaba ricontrollate sul sito ufficiale); Kraken Black Friday il 1° dicembre; Banco BPM e Webank (canone zero e 2%) il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico (sito ufficiale), Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba conto e deposito, Banco BPM e Webank (sito ufficiale), Buddybank, SelfyConto, Fineco 100 ordini e CashPark (sito ufficiale), BPER, Credem Link, Fideuram Direct, Satispay, XTB, BancoPosta, Findomestic Conto Smile e Conto Deposito (sito ufficiale), Deutsche Bank e CA Auto Bank (sito ufficiale), Trade Republic, IBL Banca e bunq (sito ufficiale), Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus (regolamento ufficiale), Crypto.com, Kraken e Kraken Black Friday (regolamento ufficiale), Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple (rendimenti nelle stesse fasce).",
-        "Non inserite: IBL ControCorrente remunerato (Euribor 3 mesi meno 1,40%, rendimento basso), Robinhood Crypto deposit match di novembre (esclusi i residenti in Italia), Fineco Codice Amico (edizione chiusa il 16 novembre, nuova non ancora annunciata), airdrop StandX, Doppler e Midnight (solo per chi era già idoneo).",
-        "Siti non raggiungibili oggi (facile.it, sostariffe.it): verifiche fatte con siti ufficiali e altri comparatori."
       ]
     }
   ],
@@ -2582,7 +2586,7 @@ window.PROMO_DATA = {
       "link": "https://freedom24.com",
       "fonte": "https://freedom24.com/download/documents/1338/Marketing_campaign_Welcome_2026_November_01112026_31122026",
       "verifica": "alta",
-      "note": "Regolamento ufficiale della campagna valida dal 1° novembre al 31 dicembre 2026, confermato da qualebroker.com. Freedom24 è un broker con sede a Cipro autorizzato da CySEC (licenza 275/15) e operante in Italia con passaporto UE. I codici WELCOME sono pubblici, non personali. Secondo qualebroker.com il versamento minimo va fatto entro 30 giorni dall'apertura del conto (il regolamento ufficiale non è stato raggiungibile oggi per confermarlo): meglio versare subito.",
+      "note": "Regolamento ufficiale della campagna (in vigore dal 1° novembre 2026, valida fino al 31 dicembre 2026) riletto il 14 dicembre 2026. Freedom24 è un broker con sede a Cipro autorizzato da CySEC (licenza 275/15) e operante in Italia con passaporto UE. I codici WELCOME sono pubblici, non personali. Secondo qualebroker.com il versamento minimo va fatto entro 30 giorni dall'apertura del conto, ma il regolamento ufficiale non indica questo termine: conta che il versamento e i codici siano fatti entro il 31 dicembre 2026.",
       "profittevole": false,
       "profitto": "Serve versare almeno 1.000€ per ricevere di solito una sola azione scelta a caso, spesso di valore basso: il guadagno è piccolo e incerto.",
       "italia": null
