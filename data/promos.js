@@ -1,6 +1,22 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-14",
+  "aggiornato": "2026-12-15",
   "changelog": [
+    {
+      "data": "2026-12-15",
+      "voci": [
+        "Nuova: OKX Card, +2% di cashback extra in USDG sugli acquisti fino al 26 dicembre 2026 (massimo 20€ a persona).",
+        "Nessuna promo cambiata o rimossa: ricontrollate tutte le 83 promo del catalogo, importi, tassi, requisiti e scadenze invariati.",
+        "BBVA: aggiunto nei termini il tasso dopo i primi 6 mesi (25% del tasso BCE sui depositi, aggiornato ogni trimestre), indicato da qualebanca.com.",
+        "Fineco CashPark 2%: la pagina ufficiale non è più disponibile (errore 410); i comparatori confermano l'offerta fino al 22 dicembre, verifica abbassata a media.",
+        "CA Auto Bank: i tassi promozionali dei vincoli valgono per i vincoli attivati entro oggi, 15 dicembre; i nuovi tassi non sono ancora pubblicati. Il 4% sul Conto Remunerato resta fino al 25 febbraio 2027.",
+        "Restano nella sezione Scadute (da meno di 30 giorni, nessuna nuova edizione trovata): BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus e Webank 100€ Amazon.",
+        "Scadono oggi, 15 dicembre, senza proroghe trovate: Fideuram Direct buoni Amazon, BNL Smash cashback e Findomestic 'L'amicizia ti premia'.",
+        "In scadenza nei prossimi 10 giorni: ING 4% per 12 mesi e ING Codice Amico (20 dicembre), Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre), Bitpanda Calendario dell'Avvento (24 dicembre).",
+        "Confermate senza variazioni: tutte le altre promo (conti, conti deposito, exchange, DeFi Aave, Sky, Morpho e Maple, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
+        "Non inserite: Guber Banca deposito (fonti discordanti, sito non raggiungibile, nessuna promo a tempo), N26 Invita un amico (importi non confermati), promo Coinbase di Natale (solo articoli vecchi con link affiliati), airdrop Variational ed Extended (fonti non ufficiali). Attenzione: circolano siti falsi su un airdrop MetaMask 'MASK' e su nuove stagioni Hyperliquid.",
+        "Siti non raggiungibili oggi (Fineco, BBVA, Cherry Bank, Guber, Findomestic regolamenti, Freedom24 regolamento, Bitvavo): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-14",
       "voci": [
@@ -260,19 +276,6 @@ window.PROMO_DATA = {
         "Nessuna promo nuova o rimossa. Non inserite: Vivid Money 4% (solo conti business/freelancer), UniCredit 'Un passaparola che vale' (nessun regolamento ufficiale trovato, importi discordanti), cashback Credem fino a 100€ (fonti discordanti), Fineco Codice Amico (nuova edizione non ancora annunciata).",
         "Siti non raggiungibili oggi (BBVA, Revolut, Coinbase, pagina prodotto poste.it, facile.it, sostariffe.it): verifiche fatte con comparatori, regolamenti e aggregatori."
       ]
-    },
-    {
-      "data": "2026-11-25",
-      "voci": [
-        "Nuova: Poste Italiane Buono Premium 4 anni al 4% lordo (circa 3,52% netto, tassazione al 12,5%) con nuova liquidità versata dal 13 novembre, sottoscrivibile dal 17 novembre fino al 29 dicembre 2026 salvo chiusura anticipata (fonti: comparatori, pagina ufficiale non raggiungibile). Non profittevole.",
-        "Aave: tassi USDC cambiati, Ethereum risalito a circa 2,7%, Arbitrum circa 4,1%, Base sceso a circa 4,3%.",
-        "Maple: depositi syrupUSDC scesi a circa 657 milioni di dollari (-33% in un mese) e uscita del cofondatore e del COO; rendimento stabile intorno al 5%.",
-        "Webank 2%: il tasso non compare più sul sito ufficiale, confermato solo da comparatore fino al 3 dicembre; verifica abbassata a media.",
-        "In scadenza nei prossimi 10 giorni: Tinaba (codice VALOREMESE), BPER, Credem Link e XTB il 30 novembre (nessuna proroga annunciata); Kraken Black Friday il 1° dicembre; Banco BPM e Webank (canone zero e 2%) il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico (sito ufficiale), Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba conto e deposito, Banco BPM, Webank 100€ Amazon, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, BPER, Credem Link, Fideuram Direct, Satispay, XTB, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, CA Auto Bank, Trade Republic, IBL Banca, bunq, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Crypto.com, Kraken e Kraken Black Friday, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky e Morpho.",
-        "Nessuna promo rimossa. Non inserite: concorso Revolut Black Friday (estrazione a sorte, non premio sicuro), Robinhood deposit match (esclusa l'Italia), Fineco Codice Amico (nuova edizione non ancora annunciata), Tinaba TINABA2026 e BBVA Passaparola (fonti non confermate), Fluid USDC (perdite e incidenti nel 2026).",
-        "Siti non raggiungibili oggi (BBVA, Crédit Agricole, Revolut, Coinbase, poste.it, facile.it, sostariffe.it, syrup.fi): verifiche fatte con comparatori, regolamenti e aggregatori."
-      ]
     }
   ],
   "promo": [
@@ -298,7 +301,7 @@ window.PROMO_DATA = {
         "Per gli interessi: basta tenere i soldi sul conto, nessun vincolo"
       ],
       "termini": [
-        "Interessi 4,25% lordo annuo per i primi 6 mesi fino a 200.000€ (2,25% sulla parte fino a 1 milione); il tasso dopo i 6 mesi non è indicato dai comparatori (nell'edizione precedente era il 25% del tasso BCE)",
+        "Interessi 4,25% lordo annuo per i primi 6 mesi fino a 200.000€ (2,25% sulla parte fino a 1 milione); dopo i 6 mesi il tasso scende al 25% del tasso BCE sui depositi, aggiornato ogni trimestre (dato riportato da qualebanca.com)",
         "Cashback 4,25% sugli acquisti per 6 mesi, calcolato su un massimo di 140€ di spesa al mese: al massimo 5,95€ al mese, 35,70€ in tutto",
         "Gli interessi sono tassati al 26%; imposta di bollo 34,20€/anno se la giacenza media supera 5.000€",
         "Non serve accreditare lo stipendio"
@@ -311,7 +314,7 @@ window.PROMO_DATA = {
       "link": "https://www.bbva.it/",
       "fonte": "https://www.ponss.it/codice-amico/bbva",
       "verifica": "media",
-      "note": "Nuova edizione confermata da due comparatori (ponss.it aggiornato l'11 dicembre 2026 e qualebanca.com); il sito ufficiale BBVA non era raggiungibile (errore 403). Data di inizio e tasso dopo i 6 mesi da verificare sul sito BBVA.",
+      "note": "Nuova edizione confermata da due comparatori (ponss.it aggiornato l'11 dicembre 2026 e qualebanca.com, ricontrollato il 15 dicembre); il sito ufficiale BBVA non era raggiungibile (errore 403). Data di inizio da verificare sul sito BBVA.",
       "profittevole": true,
       "profitto": "Nessuna spesa obbligatoria: 4,25% sulla giacenza, 4,25% sulle spese che faresti comunque e 20€ per ogni amico.",
       "italia": null
@@ -2194,7 +2197,7 @@ window.PROMO_DATA = {
         "Il 4% annuo lordo vale sulla giacenza, senza vincoli, fino al 25 febbraio 2027 ('Offerta valida fino al 25/02/2027')",
         "La pagina non indica un termine separato per la richiesta né il tasso dopo il 25 febbraio 2027 (rimanda ai fogli informativi)",
         "La pagina non indica un importo massimo remunerato",
-        "Chi apre il Conto Remunerato può collegarci un Conto Deposito con tassi promozionali per vincoli attivati entro il 15 dicembre 2026: vincolato 3,30% a 6 mesi, 3,60% a 12, 3,70% a 24, 3,75% da 36 a 60 mesi; svincolabile 3,00% a 6 mesi, 3,10% a 12, 3,20% a 24 e 36, 2,00% a 48 e 60 mesi (0,60% se il conto d'appoggio è in un'altra banca)",
+        "Chi apre il Conto Remunerato può collegarci un Conto Deposito con tassi promozionali per vincoli attivati entro il 15 dicembre 2026: vincolato 3,30% a 6 mesi, 3,60% a 12, 3,70% a 24, 3,75% da 36 a 60 mesi; svincolabile 3,00% a 6 mesi, 3,10% a 12, 3,20% a 24 e 36, 2,00% a 48 e 60 mesi (0,60% se il conto d'appoggio è in un'altra banca). Per i vincoli attivati dopo il 15 dicembre 2026 i nuovi tassi non risultano ancora pubblicati: controlla il sito prima di vincolare",
         "Sugli interessi si paga la ritenuta del 26%"
       ],
       "costi": "Nessuna spesa di apertura, gestione e chiusura; bonifici gratis; carta di debito virtuale gratuita (non permette prelievi di contante).",
@@ -2237,8 +2240,8 @@ window.PROMO_DATA = {
       "referral": null,
       "link": "https://it.finecobank.com/banking/conto-deposito-cashpark/",
       "fonte": "https://it.finecobank.com/banking/conto-deposito-cashpark/",
-      "verifica": "alta",
-      "note": "Il testo della pagina ufficiale indica 2%, un'immagine della stessa pagina mostra 2,25%: fa fede il testo. Valida dal 22 settembre 2026, con possibili proroghe.",
+      "verifica": "media",
+      "note": "Il testo della pagina ufficiale indica 2%, un'immagine della stessa pagina mostra 2,25%: fa fede il testo. Valida dal 22 settembre 2026, con possibili proroghe. Il 15 dicembre 2026 la pagina ufficiale risponde 'non più disponibile' (errore 410): i comparatori (promarketer.it, qualebanca.com) confermano ancora il 2% fino al 22 dicembre, salvo proroghe. Prima di aderire controlla l'offerta nell'app Fineco.",
       "profittevole": false,
       "profitto": "È un tasso basso su capitale vincolato: con 10.000€ per 12 mesi sono circa 148€ netti, meno il bollo.",
       "italia": null
@@ -3577,6 +3580,49 @@ window.PROMO_DATA = {
       "profittevole": false,
       "profitto": "È un tasso su capitale (non vincolato, ma serve l'accredito mensile): su 10.000€ per 12 mesi sono circa 296€ netti, prima del bollo.",
       "italia": null
+    },
+    {
+      "id": "okx-card-cashback-natale",
+      "nome": "OKX Card: +2% di cashback extra per le feste",
+      "provider": "OKX",
+      "categoria": "crypto",
+      "valore": "+2% in USDG (max 20€)",
+      "valoreStima": 20,
+      "sintesi": "Fino al 26 dicembre 2026 la OKX Card dà un 2% di cashback in più (in USDG) sugli acquisti pagati in USDG, oltre al cashback normale della carta, fino a 20€ a persona.",
+      "facilita": 3,
+      "tempo": "20 minuti + spese con la carta",
+      "capitale": "Circa 1.000€ di spese in USDG per il massimo di 20€",
+      "rischio": "basso",
+      "scadenza": "2026-12-26",
+      "aggiunta": "2026-12-15",
+      "aggiornata": "2026-12-15",
+      "novita": "",
+      "requisiti": [
+        "Avere un conto OKX con verifica dell'identità completata, essere maggiorenni e residenti in un paese SEE dove OKX offre la carta",
+        "Avere una OKX Card attiva",
+        "Iscriversi alla campagna con l'apposito pulsante: contano solo gli acquisti fatti dopo l'iscrizione",
+        "Pagare in USDG tra il 3 dicembre (ore 9:00) e il 26 dicembre 2026 (ore 23:59)"
+      ],
+      "termini": [
+        "2% extra in USDG sugli acquisti idonei, in aggiunta al cashback normale della carta",
+        "Massimo l'equivalente di 20€ in USDG a persona per tutta la campagna",
+        "Budget totale 120.000 USDG: OKX può chiudere prima se finisce (o aumentarlo)",
+        "Esclusi prelievi ATM, trasferimenti di denaro, pagamenti tra privati, acquisti di crypto, servizi finanziari, giochi e scommesse, tasse e multe",
+        "Cashback accreditato sul conto OKX Pay entro 14 giorni dalla fine (circa entro il 9 gennaio 2027); su acquisti rimborsati o contestati può essere ripreso",
+        "Un solo conto per persona"
+      ],
+      "costi": "Nessun costo di emissione né canone per la carta (secondo Cointribune); possibile spread di conversione",
+      "referral": null,
+      "link": "https://www.okx.com/en-eu/help/okx-card-holiday-extra-cashback-promotion",
+      "fonte": "https://www.okx.com/en-eu/help/okx-card-holiday-extra-cashback-promotion",
+      "verifica": "media",
+      "note": "Regolamento letto sulla pagina ufficiale OKX il 15 dicembre 2026. Il regolamento parla di 'paesi SEE dove OKX offre la carta' senza elencarli: la disponibilità della OKX Card in Italia è riportata da guide di terzi, non da una lista ufficiale. Controlla in app che la carta sia disponibile.",
+      "profittevole": false,
+      "profitto": "Per avere i 20€ massimi servono circa 1.000€ di spese pagate in stablecoin: guadagno piccolo rispetto alla spesa, conviene solo per acquisti che faresti comunque.",
+      "italia": {
+        "stato": "autorizzato",
+        "testo": "OKX Europe è autorizzata MiCA a Malta (MFSA) e opera in Italia; la disponibilità della carta in Italia non è indicata nel regolamento."
+      }
     }
   ],
   "esclusi": [
