@@ -1,6 +1,19 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-15",
+  "aggiornato": "2026-12-16",
   "changelog": [
+    {
+      "data": "2026-12-16",
+      "voci": [
+        "HYPE: nuova promo HYPE100 dal 15 dicembre 2026 al 15 marzo 2027, bonus di 50€ (HYPE), 75€ (Next) o 100€ (Premium) con stipendio accreditato e 1.000€ di spese con carta entro 90 giorni. Sostituisce il codice CIAOHYPER, che non compare più sul sito ufficiale.",
+        "bunq: tasso bonus del conto risparmio salito al 3,16% lordo (era 3,11%).",
+        "DeFi: Aave USDC ora circa 3,2-3,6%, Morpho fino a circa 5% sui vault USDC su Base. Sky (3,8%) e Maple (circa 5%) invariati.",
+        "Nessuna promo nuova e nessuna rimossa. Restano nella sezione Scadute (da meno di 30 giorni, nessuna nuova edizione trovata): BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus, Webank 100€ Amazon, Fideuram Direct buoni Amazon, BNL Smash cashback e Findomestic 'L'amicizia ti premia'.",
+        "In scadenza nei prossimi 10 giorni: ING 4% per 12 mesi e ING Codice Amico (20 dicembre), Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre), Bitpanda Calendario dell'Avvento (24 dicembre), OKX Card cashback di Natale (26 dicembre).",
+        "Confermate senza variazioni: tutte le altre 80 promo del catalogo (conti, conti deposito, exchange e airdrop MetaMask, Grass, Base, Hyperliquid e xStocks). CA Auto Bank: i nuovi tassi dei vincoli dopo il 15 dicembre non sono ancora pubblicati; il 4% del Conto Remunerato resta fino al 25 febbraio 2027.",
+        "Non inserite: Scalable Capital 4,50% a 4 mesi (serve l'abbonamento PRIME+ a pagamento), Fideuram Direct Cash Deposit 4% con Direct Advisory (costo del servizio non indicato), Credem Conto Deposito Più (nessuna scadenza ufficiale), illimity deposito (fonti discordanti dopo la fusione in Banca Ifis), airdrop Variational (nessuna pagina ufficiale, piattaforma di derivati non autorizzata MiCA). Attenzione ai siti falsi su un airdrop MetaMask e su una 'Stagione 3' Hyperliquid.",
+        "Siti non raggiungibili oggi (BBVA, Fineco, Revolut, Coinbase, Bitvavo, Bybit EU, buddybank, Banca Progetto, Trade Republic): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-15",
       "voci": [
@@ -263,19 +276,6 @@ window.PROMO_DATA = {
         "Nessuna promo rimossa. Non inserite: Trade Republic azione gratis Black Friday (solo fonte tedesca), Deblock (stato MiCA non verificato), codici Tinaba di partnership (TINABAVIP21, TINABASDA).",
         "Siti non raggiungibili oggi (BBVA, Revolut, Crédit Agricole, Coinbase, Bybit EU, poste.it, facile.it): verifiche fatte con comparatori e regolamenti."
       ]
-    },
-    {
-      "data": "2026-11-26",
-      "voci": [
-        "Crédit Agricole: il conto deposito ora rende il 4% lordo per 6 mesi (prima 4 mesi) sulla nuova liquidità, vincolo minimo 5.000€; buoni Amazon fino a 800€ confermati sul sito ufficiale, verifica alzata ad alta.",
-        "Banco BPM Conto You: chiarita la scadenza, il buono Amazon da 100€ vale per aperture fino al 31 dicembre 2026; il 3 dicembre scade solo il canone gratuito.",
-        "Trade Republic: corretto un requisito del bonus invito, secondo il regolamento ufficiale i piani di accumulo non contano (servono investimenti singoli, fino a 5).",
-        "Buddybank: fonte aggiornata al regolamento ufficiale UniCredit con la proroga al 20 gennaio 2027 (offerta invariata).",
-        "In scadenza nei prossimi 10 giorni: Tinaba (codice VALOREMESE), BPER, Credem Link, XTB e canone gratuito Crédit Agricole il 30 novembre (nessuna proroga annunciata); Kraken Black Friday il 1° dicembre alle 15:00; Webank 2% e canone gratuito Banco BPM il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, HYPE, Tinaba conto e deposito, SelfyConto, Fineco 100 ordini e CashPark, BPER, Credem Link, Fideuram Direct, Webank 2% e 100€ Amazon, Satispay, XTB, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, CA Auto Bank, IBL Banca, bunq, Poste Buono Premium, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Crypto.com, Kraken e Kraken Black Friday, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple.",
-        "Nessuna promo nuova o rimossa. Non inserite: Vivid Money 4% (solo conti business/freelancer), UniCredit 'Un passaparola che vale' (nessun regolamento ufficiale trovato, importi discordanti), cashback Credem fino a 100€ (fonti discordanti), Fineco Codice Amico (nuova edizione non ancora annunciata).",
-        "Siti non raggiungibili oggi (BBVA, Revolut, Coinbase, pagina prodotto poste.it, facile.it, sostariffe.it): verifiche fatte con comparatori, regolamenti e aggregatori."
-      ]
     }
   ],
   "promo": [
@@ -489,38 +489,44 @@ window.PROMO_DATA = {
     },
     {
       "id": "hype-25",
-      "nome": "HYPE: fino a 25€",
+      "nome": "HYPE: fino a 100€ con HYPE100",
       "provider": "HYPE",
       "categoria": "conto",
-      "valore": "5€ / 20€ / 25€",
-      "valoreStima": 5,
-      "sintesi": "Bonus con codice promo: 5€ sul piano gratuito, 20€ su Next, 25€ su Premium.",
-      "facilita": 4,
-      "tempo": "10 minuti",
-      "capitale": "50€ di transazioni",
+      "valore": "50€ / 75€ / 100€",
+      "valoreStima": 50,
+      "sintesi": "Nuovi clienti con il codice HYPE100: 50€ sul conto HYPE, 75€ su Next, 100€ su Premium, con accredito dello stipendio e 1.000€ di spese con carta entro 90 giorni.",
+      "facilita": 3,
+      "tempo": "10 minuti + 90 giorni per i requisiti",
+      "capitale": "Stipendio o pensione + 1.000€ di spese con carta",
       "rischio": "basso",
-      "scadenza": "2026-12-31",
+      "scadenza": "2027-03-15",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-16",
-      "novita": "Confermato sul sito HYPE il codice promo CIAOHYPER, valido fino al 31 dicembre 2026 (l'altro codice citato da alcune fonti non è indicato).",
+      "aggiornata": "2026-12-16",
+      "novita": "Nuova promo dal 15 dicembre 2026: con il codice HYPE100 il bonus sale a 50€ (HYPE), 75€ (Next) o 100€ (Premium), ma ora servono l'accredito dello stipendio o della pensione e 1.000€ di spese con carta entro 90 giorni. Valida fino al 15 marzo 2027. Il vecchio codice CIAOHYPER (5/20/25€) non compare più sul sito ufficiale.",
       "requisiti": [
-        "Registrarsi inserendo il codice promo CIAOHYPER entro il 31 dicembre 2026",
-        "Fare transazioni per almeno 50€ entro 30 giorni",
-        "Per i 20€/25€: scegliere il piano Next o Premium e pagare 2 canoni mensili entro 3 mesi"
+        "Aprire un conto corrente HYPE, HYPE Next o HYPE Premium con il codice HYPE100 tra il 15 dicembre 2026 e il 15 marzo 2027",
+        "Entro 90 giorni dall'apertura ricevere almeno un accredito di stipendio o pensione (pagato direttamente dal datore di lavoro o dall'ente)",
+        "Entro 90 giorni dall'apertura fare spese con carta (fisica o virtuale) per almeno 1.000€ in totale"
       ],
       "termini": [
-        "Sul piano gratuito il bonus è 5€",
-        "Next costa 2,90€/mese, Premium 9,90€/mese: il bonus va confrontato con i canoni pagati",
-        "Solo nuovi clienti"
+        "Bonus: 50€ con Conto corrente HYPE, 75€ con HYPE Next, 100€ con HYPE Premium",
+        "Il bonus arriva entro 14 giorni dal raggiungimento delle condizioni",
+        "Non valgono come stipendio i giroconti o altri bonifici che non sono un vero stipendio o pensione",
+        "Non contano per i 1.000€: spese per crypto, scommesse e verso servizi finanziari (conti, wallet di pagamento); esclusi bonifici e pagamenti non fatti con carta",
+        "Solo nuovi clienti: esclusi i già clienti che fanno un upgrade",
+        "Next costa 2,90€/mese, Premium 9,90€/mese: il bonus va confrontato con i canoni pagati"
       ],
       "costi": "Piano base 0€; Next 2,90€/mese; Premium 9,90€/mese",
-      "referral": null,
-      "link": "https://www.hype.it/",
-      "fonte": "https://www.hype.it/",
+      "referral": {
+        "testo": "In alternativa, chi si iscrive con il link d'invito di un amico (fino al 1° febbraio 2027) riceve 5€ (HYPE), 20€ (Next) o 25€ (Premium) dopo 50€ di spese; per Next e Premium bisogna pagare i primi 2 canoni. Non è cumulabile con altri bonus d'ingresso.",
+        "valore": "5-25€ all'invitato"
+      },
+      "link": "https://www.hype.it/promozioni",
+      "fonte": "https://www.hype.it/promozioni",
       "verifica": "alta",
-      "note": "",
+      "note": "Condizioni lette sulla pagina ufficiale Promozioni di HYPE il 16 dicembre 2026 (sezione 'Bonus di ingresso HYPE100').",
       "profittevole": false,
-      "profitto": "Sul piano gratuito muovi 50€ per riceverne 5; sui piani a pagamento i canoni assorbono buona parte del bonus.",
+      "profitto": "Sul conto gratuito servono stipendio e 1.000€ di spese in 90 giorni per 50€ (5%); con Premium i 100€ sono in parte assorbiti dal canone di 9,90€ al mese.",
       "italia": null
     },
     {
@@ -840,26 +846,26 @@ window.PROMO_DATA = {
     },
     {
       "id": "bunq-301",
-      "nome": "bunq: 3,11% sul conto risparmio",
+      "nome": "bunq: 3,16% sul conto risparmio",
       "provider": "bunq",
       "categoria": "liquidita",
-      "valore": "3,11% lordo (tasso bonus)",
+      "valore": "3,16% lordo (tasso bonus)",
       "valoreStima": 30,
-      "sintesi": "Conto risparmio al 3,11% lordo (tasso bonus) sui nuovi risparmi in euro, interessi pagati ogni settimana, anche col piano gratuito.",
+      "sintesi": "Conto risparmio al 3,16% lordo (tasso bonus) sui nuovi risparmi in euro, interessi pagati ogni settimana, anche col piano gratuito.",
       "facilita": 3,
       "tempo": "10 minuti",
       "capitale": "Nessun minimo",
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-27",
-      "novita": "Precisato dalla pagina ufficiale che gli interessi si applicano solo ai risparmi fino a 100.000€; tassi invariati (3,11% bonus, 1,61% base).",
+      "aggiornata": "2026-12-16",
+      "novita": "Tasso bonus salito al 3,16% lordo (era 3,11%); tasso base invariato all'1,61%.",
       "requisiti": [
         "Aprire un conto bunq dall'app",
         "Spostare la liquidità nel conto di risparmio"
       ],
       "termini": [
-        "Il 3,11% vale su tutti i risparmi fino al primo ricalcolo della soglia (1° gennaio o 1° luglio); dopo, solo sulla parte sopra la soglia personale",
+        "Il 3,16% vale su tutti i risparmi fino al primo ricalcolo della soglia (1° gennaio o 1° luglio); dopo, solo sulla parte sopra la soglia personale",
         "La soglia è il saldo di risparmio più alto degli ultimi 6 mesi: sotto la soglia rendi solo il tasso base (1,61%)",
         "Gli interessi si applicano solo ai risparmi fino a 100.000€",
         "Tasso variabile; depositi garantiti dal fondo olandese fino a 100.000€",
@@ -871,7 +877,7 @@ window.PROMO_DATA = {
       "link": "https://www.bunq.com/it-it",
       "fonte": "https://www.bunq.com/it-it/savings",
       "verifica": "alta",
-      "note": "Tassi confermati sulla pagina ufficiale bunq il 27 novembre 2026. La nota legale della stessa pagina indica il tasso base 1,61% sui primi 10.000€ e 1,51% oltre: la pagina non è del tutto coerente, controlla in app.",
+      "note": "Tassi confermati sulla pagina ufficiale bunq il 16 dicembre 2026. La nota legale della stessa pagina indica il tasso base 1,61% sui primi 10.000€ e 1,51% oltre: la pagina non è del tutto coerente, controlla in app.",
       "profittevole": false,
       "profitto": "Su 1.000€ sono circa 23€ netti l'anno, il tasso pieno vale solo sui nuovi risparmi e devi dichiarare il conto estero.",
       "italia": null
@@ -1214,7 +1220,7 @@ window.PROMO_DATA = {
       "nome": "Aave: prestito di USDC",
       "provider": "Aave",
       "categoria": "defi",
-      "valore": "circa 3,0-3,4% annuo variabile",
+      "valore": "circa 3,2-3,6% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Depositi USDC nel più grande protocollo di lending e ricevi interessi variabili, prelevabili quando vuoi.",
       "facilita": 3,
@@ -1223,8 +1229,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-07",
-      "novita": "Tasso su Ethereum risalito a circa 3,4% (era 2,9%); Base circa 3,1% e Arbitrum circa 3,1%.",
+      "aggiornata": "2026-12-16",
+      "novita": "Tasso su Ethereum salito a circa 3,6% (era 3,4%); Base circa 3,4%, Arbitrum circa 3,2%.",
       "requisiti": [
         "Wallet con USDC su una rete supportata (Base, Arbitrum, Ethereum)",
         "Collegare il wallet all'app Aave e fare Supply"
@@ -1239,9 +1245,9 @@ window.PROMO_DATA = {
       "link": "https://app.aave.com/",
       "fonte": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
       "verifica": "media",
-      "note": "Tasso rilevato il 7 dicembre 2026 su DefiLlama: Ethereum circa 3,4% (media 30 giorni circa 3,6%), Base circa 3,1% (media 30 giorni circa 5%), Arbitrum circa 3,1% (media 30 giorni circa 4,5%, pool piccolo). Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
+      "note": "Tasso rilevato il 16 dicembre 2026 su DefiLlama: Ethereum circa 3,6% (media 30 giorni circa 3,3%), Base circa 3,4%, Arbitrum circa 3,2%. Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-34€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 32-36€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1252,7 +1258,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 2,8-4,6% annuo variabile",
+      "valore": "circa 2,7-5% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1261,8 +1267,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-11",
-      "novita": "Rendimenti su Ethereum scesi a circa 2,8-2,9% (dal 4,2-4,3%); su Base circa 3,2-4,3%.",
+      "aggiornata": "2026-12-16",
+      "novita": "Rendimenti dei grandi vault USDC su Base saliti a circa 5% (erano 3,2-4,3%); su Ethereum stabili a circa 2,7-2,8%.",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1278,9 +1284,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati l'11 dicembre 2026 dall'API ufficiale Morpho: su Base Gauntlet USDC Prime circa 4,3%, Steakhouse Prime USDC circa 4,1%, Steakhouse USDC circa 3,2%; su Ethereum Steakhouse USDC circa 2,9% e Gauntlet USDC Prime circa 2,8% (DefiLlama indica valori un po' più alti, 3,5-4,6%). Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 16 dicembre 2026 su DefiLlama: su Base i vault USDC Steakhouse e Gauntlet circa 5% (media 30 giorni 4,6-5,1%); su Ethereum circa 2,7-2,8%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 28-46€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 27-50€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
