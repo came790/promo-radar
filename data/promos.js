@@ -1,6 +1,20 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-16",
+  "aggiornato": "2026-12-17",
   "changelog": [
+    {
+      "data": "2026-12-17",
+      "voci": [
+        "ioinBanca ioinpiù: il vincolo a 12 mesi sale al 4,50% lordo (era 2,50%); il 6 mesi resta al 4%. Offerta fino al 31 dicembre 2026 o a esaurimento plafond.",
+        "CA Auto Bank: pubblicati i nuovi tassi del Conto Deposito per vincoli attivati entro il 18 gennaio 2027 (12 mesi 3,80%, 24 e 36 mesi 3,90%, 48 e 60 mesi 3,80%). Il 4% del Conto Remunerato resta fino al 25 febbraio 2027.",
+        "Tinaba VALOREMESE: precisato dal regolamento che possono aderire anche i clienti già attivi e che i 20€ iniziali non spettano a chi ha già stipendio e addebito diretto sul conto.",
+        "DeFi: Aave USDC ora circa 3,3-3,4%, Morpho circa 3,1-5% (Ethereum in salita a 3,1-3,2%), Maple syrupUSDC circa 5,0% a 30 giorni. Sky invariato al 3,8%.",
+        "Nessuna promo nuova e nessuna rimossa. Restano nella sezione Scadute (da meno di 30 giorni, nessuna nuova edizione trovata): BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus, Webank 100€ Amazon, Fideuram Direct buoni Amazon, BNL Smash cashback e Findomestic 'L'amicizia ti premia'.",
+        "In scadenza nei prossimi 10 giorni: ING 4% per 12 mesi e ING Codice Amico (20 dicembre, nessuna proroga trovata), Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre), Bitpanda Calendario dell'Avvento (24 dicembre), OKX Card cashback di Natale (26 dicembre), Tinaba VALOREMESE (28 dicembre), Poste Buono Premium 4 anni (29 dicembre).",
+        "Confermate senza variazioni: tutte le altre 78 promo del catalogo (conti, conti deposito, exchange e airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
+        "Non inserite: Banca Ifis Rendimax vincolato 4% a 12 mesi (tabella tassi ufficiale ancora 'in attesa di approvazione', tasso di listino senza scadenza), airdrop Jumper (foto dei saldi già passata il 1° dicembre). Fineco Invita un amico: un comparatore indica una nuova edizione, altri no; mantenuti i dati letti sul sito ufficiale il 7 dicembre.",
+        "Siti non raggiungibili oggi (BBVA, Fineco, buddybank/UniCredit, Banca Progetto, Bitvavo, Revolut, ponss.it, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-16",
       "voci": [
@@ -261,20 +275,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba conto, ROSSOPROFILO e deposito, Banco BPM Conto You, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, BPER, Credem Link 200€ Amazon, Fideuram Direct, Webank 100€ Amazon, Satispay, XTB, Trade Republic, bunq, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, CA Auto Bank, AideXa, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Kraken e Kraken Black Friday, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple.",
         "Nessuna promo rimossa. Non inserite: Robinhood 5% sui depositi crypto di novembre (esclude l'Italia), Widiba Start (solo un comparatore), Bit2Me (abilitazione per l'Italia non verificata), Tinaba TINABA2026 (non confermato), N26 e Hello bank! (nessuna fonte ufficiale).",
         "Siti non raggiungibili oggi (BBVA, Coinbase, pagine poste.it, facile.it, sostariffe.it, pmi.it, widiba.it): verifiche fatte con comparatori e regolamenti."
-      ]
-    },
-    {
-      "data": "2026-11-27",
-      "voci": [
-        "Nuove: Tinaba codice ROSSOPROFILO (20€ ricaricando 50€, fino al 31 dicembre) e Banca AideXa X Risparmio Cedola (4% lordo vincolato da 6 a 24 mesi, senza svincolo anticipato).",
-        "XTB: corretti i termini (deposito entro 7 giorni, primi 1.000 partecipanti, esclusi ex clienti degli ultimi 12 mesi); scade il 30 novembre.",
-        "Maple syrupUSDC: depositi scesi a circa 614 milioni di dollari (-35% in 30 giorni), rendimento stabile intorno al 5%.",
-        "bunq: precisato che gli interessi valgono sui risparmi fino a 100.000€ (tassi invariati).",
-        "OKX Deposit Bonus: il timer di iscrizione sulla pagina ufficiale segna zero, le iscrizioni potrebbero essere già chiuse.",
-        "In scadenza nei prossimi 10 giorni: Tinaba VALOREMESE, BPER, Credem Link, XTB e canone gratuito Crédit Agricole il 30 novembre (nessuna proroga annunciata); Kraken Black Friday il 1° dicembre; Webank 2% e canone gratuito Banco BPM il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba conto e deposito, Banco BPM Conto You, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, Trade Republic, IBL Banca, BPER, Credem Link, Fideuram Direct, Webank 2% e 100€ Amazon, Satispay, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, CA Auto Bank, Poste Buono Premium, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto, Crypto.com, Kraken e Kraken Black Friday, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave e Morpho.",
-        "Nessuna promo rimossa. Non inserite: Trade Republic azione gratis Black Friday (solo fonte tedesca), Deblock (stato MiCA non verificato), codici Tinaba di partnership (TINABAVIP21, TINABASDA).",
-        "Siti non raggiungibili oggi (BBVA, Revolut, Crédit Agricole, Coinbase, Bybit EU, poste.it, facile.it): verifiche fatte con comparatori e regolamenti."
       ]
     }
   ],
@@ -543,8 +543,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2026-12-28",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-01",
-      "novita": "Promo prorogata: adesione con codice VALOREMESE fino al 28 dicembre 2026 (prima era il 30 novembre). Condizioni invariate.",
+      "aggiornata": "2026-12-17",
+      "novita": "Precisazioni dal regolamento: possono aderire anche i clienti già attivi; i 20€ iniziali non spettano a chi ha già stipendio e addebito diretto sul conto. Scadenza invariata (28 dicembre).",
       "requisiti": [
         "Registrarsi su Tinaba inserendo il codice VALOREMESE entro il 28 dicembre 2026",
         "Accreditare uno stipendio o pensione di almeno 800€ al mese (non valgono più accrediti piccoli sommati)",
@@ -552,12 +552,12 @@ window.PROMO_DATA = {
         "Attivare un Conto Deposito vincolato a 12 mesi entro 60 giorni dall'adesione e tenerlo attivo"
       ],
       "termini": [
-        "20€ di cashback iniziale una tantum",
+        "20€ di cashback iniziale una tantum solo a chi, al momento dell'adesione, non ha già sia lo stipendio sia un SDD sul conto (chi li ha già entrambi riceve solo il 5%)",
         "5% sugli SDD validi, fino a 20€ al mese e 240€ in 12 mesi: matura solo nei mesi con stipendio e almeno un SDD",
         "Non valgono gli addebiti di PayPal e Satispay",
         "Importo minimo e tasso del deposito vincolato non indicati nella pagina letta: controllali in app",
         "Plafond complessivo della promo 20.000€: può finire prima della scadenza",
-        "Solo nuovi clienti"
+        "Possono aderire sia i clienti Tinaba con conto attivo sia chi si registra con il codice VALOREMESE dal 2 novembre 2026"
       ],
       "costi": "Piano Start 0€",
       "referral": {
@@ -567,7 +567,7 @@ window.PROMO_DATA = {
       "link": "https://www.tinaba.bancaprofilo.it/",
       "fonte": "https://tinaba.bancaprofilo.it/promozioni-e-regolamenti-valore",
       "verifica": "alta",
-      "note": "Regolamento sulla pagina ufficiale Tinaba (letto il 1° dicembre 2026): periodo dal 12 ottobre al 28 dicembre 2026, dopo una prima proroga al 31 ottobre e una seconda al 30 novembre. Alcuni comparatori indicano ancora il 30 novembre. Il valore stimato (80€) è un esempio con 100€ di bollette al mese.",
+      "note": "Regolamento sulla pagina ufficiale Tinaba (riletto il 17 dicembre 2026): periodo dal 12 ottobre al 28 dicembre 2026, dopo una prima proroga al 31 ottobre e una seconda al 30 novembre. Alcuni comparatori indicano ancora il 30 novembre. Il valore stimato (80€) è un esempio con 100€ di bollette al mese.",
       "profittevole": true,
       "profitto": "Nessuna spesa extra: 20€ subito e il 5% di bollette che paghi comunque (es. 100€/mese = 5€/mese). Devi però spostare stipendio e domiciliazioni e vincolare una somma per 12 mesi.",
       "italia": null
@@ -1220,7 +1220,7 @@ window.PROMO_DATA = {
       "nome": "Aave: prestito di USDC",
       "provider": "Aave",
       "categoria": "defi",
-      "valore": "circa 3,2-3,6% annuo variabile",
+      "valore": "circa 3,3-3,4% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Depositi USDC nel più grande protocollo di lending e ricevi interessi variabili, prelevabili quando vuoi.",
       "facilita": 3,
@@ -1229,8 +1229,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-16",
-      "novita": "Tasso su Ethereum salito a circa 3,6% (era 3,4%); Base circa 3,4%, Arbitrum circa 3,2%.",
+      "aggiornata": "2026-12-17",
+      "novita": "Tasso su Ethereum sceso a circa 3,3% (era 3,6%); Base circa 3,4%, Arbitrum circa 3,3%.",
       "requisiti": [
         "Wallet con USDC su una rete supportata (Base, Arbitrum, Ethereum)",
         "Collegare il wallet all'app Aave e fare Supply"
@@ -1245,9 +1245,9 @@ window.PROMO_DATA = {
       "link": "https://app.aave.com/",
       "fonte": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
       "verifica": "media",
-      "note": "Tasso rilevato il 16 dicembre 2026 su DefiLlama: Ethereum circa 3,6% (media 30 giorni circa 3,3%), Base circa 3,4%, Arbitrum circa 3,2%. Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
+      "note": "Tasso rilevato il 17 dicembre 2026 su DefiLlama: Ethereum circa 3,3% (media 30 giorni circa 3,3%), Base circa 3,4%, Arbitrum circa 3,3%. Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 32-36€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 33-34€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1258,7 +1258,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 2,7-5% annuo variabile",
+      "valore": "circa 3,1-5% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1267,8 +1267,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-16",
-      "novita": "Rendimenti dei grandi vault USDC su Base saliti a circa 5% (erano 3,2-4,3%); su Ethereum stabili a circa 2,7-2,8%.",
+      "aggiornata": "2026-12-17",
+      "novita": "Rendimenti dei vault USDC su Ethereum saliti a circa 3,1-3,2% (erano 2,7-2,8%); su Base stabili a circa 5%.",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1284,9 +1284,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 16 dicembre 2026 su DefiLlama: su Base i vault USDC Steakhouse e Gauntlet circa 5% (media 30 giorni 4,6-5,1%); su Ethereum circa 2,7-2,8%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 17 dicembre 2026 su DefiLlama: su Base i vault USDC Steakhouse e Gauntlet circa 5% (media 30 giorni circa 4,6-4,7%); su Ethereum circa 3,1-3,2%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 27-50€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 31-50€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1961,16 +1961,16 @@ window.PROMO_DATA = {
       "rischio": "alto",
       "scadenza": null,
       "aggiunta": "2026-11-16",
-      "aggiornata": "2026-12-05",
-      "novita": "Rendimento a 30 giorni risalito a circa 5,1% (era circa 4,9%); depositi intorno a 613 milioni di dollari.",
+      "aggiornata": "2026-12-17",
+      "novita": "Rendimento a 30 giorni sceso a circa 5,0% (era circa 5,1%); depositi intorno a 611 milioni di dollari.",
       "requisiti": [
         "Wallet self-custody con USDC",
         "Collegare il wallet all'app Maple (app.maple.finance) e depositare"
       ],
       "termini": [
-        "Rendimento variabile: al 5 dicembre 2026 circa 5,1% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
+        "Rendimento variabile: al 17 dicembre 2026 circa 5,0% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
         "Rischio di credito: se i prestiti a istituzioni non vengono restituiti si può perdere capitale",
-        "Nel 2026 i depositi totali in syrupUSDC sono calati molto: circa 613 milioni di dollari al 5 dicembre, -34% in 30 giorni secondo RWA.xyz",
+        "Nel 2026 i depositi totali in syrupUSDC sono calati molto: circa 611 milioni di dollari al 17 dicembre, circa -30% in 30 giorni secondo RWA.xyz",
         "A novembre 2026 il cofondatore e presidente Joe Flanagan ha lasciato Maple per divergenze sulla strategia; anche il COO lascia dal 27 novembre (Cointelegraph, post ufficiale Maple)",
         "Rischio smart contract, di ancoraggio della stablecoin e di cambio euro/dollaro",
         "Il prelievo può richiedere tempo se la liquidità è scarsa"
@@ -1980,7 +1980,7 @@ window.PROMO_DATA = {
       "link": "https://app.maple.finance/",
       "fonte": "https://app.rwa.xyz/assets/syrupUSDC",
       "verifica": "media",
-      "note": "Rendimento da aggregatore (RWA.xyz, 5 dicembre 2026): 30 giorni 5,12%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
+      "note": "Rendimento da aggregatore (RWA.xyz, 17 dicembre 2026): 30 giorni 5,02%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
       "profittevole": false,
       "profitto": "Rende in proporzione al capitale (su 1.000€ circa 45-60€ l'anno) con rischio di credito e tecnico.",
       "italia": {
@@ -2192,8 +2192,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2027-02-25",
       "aggiunta": "2026-11-21",
-      "aggiornata": "2026-12-11",
-      "novita": "Nuova edizione: tasso salito dal 3,75% al 4% lordo, valido fino al 25 febbraio 2027, con il nuovo codice XMAS2026 (prima AUTUMN26).",
+      "aggiornata": "2026-12-17",
+      "novita": "Pubblicati i nuovi tassi del Conto Deposito collegato, per vincoli attivati entro il 18 gennaio 2027: 12 mesi 3,80% (era 3,60%), 24 e 36 mesi 3,90%, 48 e 60 mesi 3,80%. Il 4% del Conto Remunerato resta invariato fino al 25 febbraio 2027.",
       "requisiti": [
         "Essere un nuovo cliente: nessun altro conto corrente CA Auto Bank attivato prima del 15 ottobre 2026",
         "Richiedere il Conto Remunerato online inserendo il codice promo XMAS2026",
@@ -2203,7 +2203,7 @@ window.PROMO_DATA = {
         "Il 4% annuo lordo vale sulla giacenza, senza vincoli, fino al 25 febbraio 2027 ('Offerta valida fino al 25/02/2027')",
         "La pagina non indica un termine separato per la richiesta né il tasso dopo il 25 febbraio 2027 (rimanda ai fogli informativi)",
         "La pagina non indica un importo massimo remunerato",
-        "Chi apre il Conto Remunerato può collegarci un Conto Deposito con tassi promozionali per vincoli attivati entro il 15 dicembre 2026: vincolato 3,30% a 6 mesi, 3,60% a 12, 3,70% a 24, 3,75% da 36 a 60 mesi; svincolabile 3,00% a 6 mesi, 3,10% a 12, 3,20% a 24 e 36, 2,00% a 48 e 60 mesi (0,60% se il conto d'appoggio è in un'altra banca). Per i vincoli attivati dopo il 15 dicembre 2026 i nuovi tassi non risultano ancora pubblicati: controlla il sito prima di vincolare",
+        "Chi apre il Conto Remunerato può collegarci un Conto Deposito con nuovi tassi promozionali per vincoli attivati entro il 18 gennaio 2027: vincolato 3,30% a 6 mesi, 3,80% a 12, 3,90% a 24 e 36, 3,80% a 48 e 60 mesi; svincolabile 3,00% a 6 mesi, 3,10% a 12, 3,20% da 24 a 60 mesi. Se il conto d'appoggio è in un'altra banca: vincolato 3,10% a 6 mesi, 3,20% a 12, 3,30% da 24 a 60 mesi; svincolabile 0,60%",
         "Sugli interessi si paga la ritenuta del 26%"
       ],
       "costi": "Nessuna spesa di apertura, gestione e chiusura; bonifici gratis; carta di debito virtuale gratuita (non permette prelievi di contante).",
@@ -2211,7 +2211,7 @@ window.PROMO_DATA = {
       "link": "https://www.ca-autobank.it/conto-remunerato",
       "fonte": "https://www.ca-autobank.it/conto-remunerato",
       "verifica": "alta",
-      "note": "Nuova edizione letta sul sito ufficiale l'11 dicembre 2026. Attenzione: la nota 1 della pagina cita ancora il 3,75% fino al 9 dicembre 2026 per le richieste ricevute dal 15 ottobre; non è chiaro se il 4% valga anche per chi ha aperto con la promo precedente. Controlla il tasso nel foglio informativo prima di aprire.",
+      "note": "Nuova edizione letta sul sito ufficiale l'11 dicembre 2026. Attenzione: la nota 1 della pagina cita ancora il 3,75% fino al 9 dicembre 2026 per le richieste ricevute dal 15 ottobre; non è chiaro se il 4% valga anche per chi ha aperto con la promo precedente. Controlla il tasso nel foglio informativo prima di aprire. Nuovi tassi del Conto Deposito letti su ca-autobank.it/conto-deposito il 17 dicembre 2026.",
       "profittevole": false,
       "profitto": "È un tasso sul capitale per circa due mesi e mezzo: con 10.000€ sono circa 80€ lordi (circa 60€ netti).",
       "italia": null
@@ -3043,27 +3043,27 @@ window.PROMO_DATA = {
     },
     {
       "id": "ioinbanca-ioinpiu-4",
-      "nome": "ioinBanca ioinpiù: 4% lordo a 6 mesi",
+      "nome": "ioinBanca ioinpiù: 4% a 6 mesi, 4,50% a 12 mesi",
       "provider": "ioinBanca (Banca Popolare del Cassinate)",
       "categoria": "liquidita",
-      "valore": "4% lordo annuo con vincolo a 6 mesi",
+      "valore": "4% lordo a 6 mesi, 4,50% lordo a 12 mesi",
       "valoreStima": 74,
-      "sintesi": "Conto deposito online che dà il 4% lordo annuo sulle somme vincolate per 6 mesi, solo su nuova liquidità. Offerta fino al 31 dicembre 2026 o fino a esaurimento del plafond.",
+      "sintesi": "Conto deposito online che dà il 4% lordo annuo sulle somme vincolate per 6 mesi e il 4,50% su quelle vincolate per 12 mesi, solo su nuova liquidità. Offerta fino al 31 dicembre 2026 o fino a esaurimento del plafond.",
       "facilita": 3,
       "tempo": "30 minuti online con SPID o CIE",
-      "capitale": "Da 5.000€ a 500.000€ per vincolo, bloccati per 6 mesi",
+      "capitale": "Da 5.000€ a 500.000€ per vincolo, bloccati per 6 o 12 mesi",
       "rischio": "basso",
       "scadenza": "2026-12-31",
       "aggiunta": "2026-12-04",
-      "aggiornata": "2026-12-04",
-      "novita": "",
+      "aggiornata": "2026-12-17",
+      "novita": "Il tasso del vincolo a 12 mesi è salito al 4,50% lordo (era 2,50%). Il 6 mesi resta al 4%.",
       "requisiti": [
         "Essere nuovo cliente, oppure già cliente consumatore residente in Italia che porta soldi nuovi da un'altra banca (accreditati nei 30 giorni prima del versamento sul deposito)",
         "Aprire il conto deposito ioinpiù online (SPID o CIE) entro il 31 dicembre 2026",
         "Vincolare almeno 5.000€ per 6 mesi"
       ],
       "termini": [
-        "4% lordo annuo solo sul vincolo a 6 mesi; 12 mesi 2,50%, 24 e 36 mesi 2,00%",
+        "4% lordo annuo sul vincolo a 6 mesi e 4,50% sul vincolo a 12 mesi; 24 e 36 mesi 2,00%",
         "Interessi pagati alla scadenza, con il 26% di tasse",
         "Lo svincolo anticipato è previsto solo dal 13° mese (con penale del 50% degli interessi): sul vincolo a 6 mesi i soldi restano bloccati",
         "Offerta valida fino a esaurimento del plafond disponibile",
@@ -3074,9 +3074,9 @@ window.PROMO_DATA = {
       "link": "https://www.ioinbanca.it/conto-deposito",
       "fonte": "https://www.ioinbanca.it/conto-deposito",
       "verifica": "alta",
-      "note": "Tasso letto sulla pagina ufficiale il 4 dicembre 2026 e confermato da Altroconsumo (16 ottobre 2026); foglio informativo non letto. È una banca diversa da MeglioBanca (Banca Popolare del Frusinate), già in catalogo.",
+      "note": "Tassi letti sulla pagina ufficiale il 17 dicembre 2026 (pagina aggiornata il 16 dicembre); i comparatori riportano ancora il vecchio tasso a 12 mesi. Foglio informativo non letto. È una banca diversa da MeglioBanca (Banca Popolare del Frusinate), già in catalogo.",
       "profittevole": false,
-      "profitto": "È un tasso su capitale vincolato: 10.000€ per 6 mesi rendono circa 148€ netti (prima del bollo); il guadagno dipende dal capitale.",
+      "profitto": "È un tasso su capitale vincolato: 10.000€ rendono circa 148€ netti in 6 mesi o circa 333€ netti in 12 mesi (prima del bollo); il guadagno dipende dal capitale.",
       "italia": null
     },
     {
