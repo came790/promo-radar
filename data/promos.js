@@ -1,6 +1,19 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-17",
+  "aggiornato": "2026-12-18",
   "changelog": [
+    {
+      "data": "2026-12-18",
+      "voci": [
+        "DeFi: Morpho ora circa 4-5% (vault USDC su Ethereum saliti a circa 4,2%, su Base stabili intorno al 5%); Aave USDC su Ethereum sceso a circa 3,2%. Sky (3,8%) e Maple (circa 5%) invariati.",
+        "Fineco porta titoli: la pagina ufficiale della promo non è più online; verifica abbassata a 'media', controlla con Fineco prima di aderire.",
+        "Nessuna promo nuova e nessuna rimossa. Restano nella sezione Scadute (da meno di 30 giorni, nessuna nuova edizione trovata): BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus, Webank 100€ Amazon, Fideuram Direct buoni Amazon, BNL Smash cashback e Findomestic 'L'amicizia ti premia'.",
+        "In scadenza nei prossimi 10 giorni: ING 4% per 12 mesi e ING Codice Amico (20 dicembre, nessuna proroga trovata), Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre), Bitpanda Calendario dell'Avvento (24 dicembre), OKX Card cashback di Natale (26 dicembre), Tinaba VALOREMESE (28 dicembre).",
+        "A fine anno (29-31 dicembre) scadono anche: Poste Buono Premium 4 anni, Findomestic Conto Deposito 3%, Fideuram Direct PAC e Presenta un amico, Revolut 20€, Tinaba ROSSOPROFILO, Banco BPM Conto You, Fineco 100 ordini, IBL vincolato e Porta un amico, Deutsche Bank db Conto Promo e Time Deposit, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo e Bitpanda BYAPANDA26.",
+        "Confermate senza variazioni: tutte le altre 81 promo del catalogo (conti, conti deposito, exchange e airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
+        "Non inserite: Revolut x Como 1907 (20€ con 1€ di spesa, pagina non verificata), Fideuram Direct Cash Deposit 3,75% (legato a un servizio di investimento, durata discordante tra le fonti), airdrop Teneo (data del token incerta), Lightyear (non risulta utilizzabile dall'Italia).",
+        "Siti non raggiungibili oggi (BBVA, Revolut, buddybank/UniCredit, Banca Progetto, Cherry Bank, Bitvavo, Coinbase, Freedom24): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-17",
       "voci": [
@@ -262,19 +275,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba conto, ROSSOPROFILO e deposito, Banco BPM Conto You, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, BPER, Credem Link 200€ Amazon e cashback, Fideuram Direct, Webank 100€ Amazon, Satispay, XTB, Trade Republic, IBL vincolato, ControCorrente e Porta un amico, bunq, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, CA Auto Bank, AideXa, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Kraken e Kraken Black Friday, Bitpanda, Crypto.com, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave e Maple.",
         "Nessuna promo rimossa. Non inserite: Robinhood 5% sui depositi crypto (esclude l'Italia), Banca Ifis Rendimax e Credem Deposito Più (nessuna promo ufficiale con scadenza), Scalable Capital PRIME+ e UniCredit 500€ (nessun regolamento ufficiale), Bitget (non autorizzato MiCA).",
         "Siti non raggiungibili oggi (BBVA, Revolut, Coinbase, Bitvavo, Bybit EU, pagine poste.it, facile.it, sostariffe.it): verifiche fatte con comparatori, regolamenti e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-11-28",
-      "voci": [
-        "Nuove: IBL Banca ControCorrente (3,25% lordo per 12 mesi sulla liquidità libera, aperture fino al 1° marzo 2027), IBL Banca Porta un amico (100€ + 100€ in gift card con stipendio, fino al 31 dicembre), MeglioBanca Turbo Cash 2.0 (4% per 6 mesi fino a 300.000€, fino al 31 dicembre) e Credem Link cashback (4% fino a 100€, aperture entro il 30 novembre).",
-        "IBL Banca vincolato: chiarito che il 3,50% a 12 mesi vale anche per chi è già cliente.",
-        "Webank 2%: il tasso non compare più sul sito ufficiale e le fonti non concordano sulla fine (31 dicembre 2026 o 31 marzo 2027): verifica abbassata a bassa.",
-        "Crypto.com confermato sulla pagina ufficiale (Italia ammessa), verifica alzata ad alta. Poste Buono Premium: la data di fine del 29 dicembre resta non confermata da Poste.",
-        "In scadenza nei prossimi 10 giorni: Tinaba VALOREMESE, BPER, Credem Link (buono Amazon e cashback), XTB e canone gratuito Crédit Agricole il 30 novembre (nessuna proroga trovata); Kraken Black Friday il 1° dicembre; Webank 2% e canone gratuito Banco BPM il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; concorso Amazon Revolut il 9 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba conto, ROSSOPROFILO e deposito, Banco BPM Conto You, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, BPER, Credem Link 200€ Amazon, Fideuram Direct, Webank 100€ Amazon, Satispay, XTB, Trade Republic, bunq, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, CA Auto Bank, AideXa, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Kraken e Kraken Black Friday, Bitpanda, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple.",
-        "Nessuna promo rimossa. Non inserite: Robinhood 5% sui depositi crypto di novembre (esclude l'Italia), Widiba Start (solo un comparatore), Bit2Me (abilitazione per l'Italia non verificata), Tinaba TINABA2026 (non confermato), N26 e Hello bank! (nessuna fonte ufficiale).",
-        "Siti non raggiungibili oggi (BBVA, Coinbase, pagine poste.it, facile.it, sostariffe.it, pmi.it, widiba.it): verifiche fatte con comparatori e regolamenti."
       ]
     }
   ],
@@ -1220,7 +1220,7 @@ window.PROMO_DATA = {
       "nome": "Aave: prestito di USDC",
       "provider": "Aave",
       "categoria": "defi",
-      "valore": "circa 3,3-3,4% annuo variabile",
+      "valore": "circa 3,2-3,4% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Depositi USDC nel più grande protocollo di lending e ricevi interessi variabili, prelevabili quando vuoi.",
       "facilita": 3,
@@ -1229,8 +1229,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-17",
-      "novita": "Tasso su Ethereum sceso a circa 3,3% (era 3,6%); Base circa 3,4%, Arbitrum circa 3,3%.",
+      "aggiornata": "2026-12-18",
+      "novita": "Tasso su Ethereum sceso a circa 3,2% (era 3,3%).",
       "requisiti": [
         "Wallet con USDC su una rete supportata (Base, Arbitrum, Ethereum)",
         "Collegare il wallet all'app Aave e fare Supply"
@@ -1245,9 +1245,9 @@ window.PROMO_DATA = {
       "link": "https://app.aave.com/",
       "fonte": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
       "verifica": "media",
-      "note": "Tasso rilevato il 17 dicembre 2026 su DefiLlama: Ethereum circa 3,3% (media 30 giorni circa 3,3%), Base circa 3,4%, Arbitrum circa 3,3%. Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
+      "note": "Tasso rilevato il 18 dicembre 2026 su DefiLlama: Ethereum circa 3,2% (media 30 giorni circa 3,2%). Il 17 dicembre Base era circa 3,4% e Arbitrum circa 3,3%. Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 33-34€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 32-34€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1258,7 +1258,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 3,1-5% annuo variabile",
+      "valore": "circa 4-5% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1267,8 +1267,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-17",
-      "novita": "Rendimenti dei vault USDC su Ethereum saliti a circa 3,1-3,2% (erano 2,7-2,8%); su Base stabili a circa 5%.",
+      "aggiornata": "2026-12-18",
+      "novita": "I vault USDC su Ethereum sono saliti a circa 4,2% (erano 3,1-3,2%); su Base stabili intorno al 5%.",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1284,9 +1284,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 17 dicembre 2026 su DefiLlama: su Base i vault USDC Steakhouse e Gauntlet circa 5% (media 30 giorni circa 4,6-4,7%); su Ethereum circa 3,1-3,2%. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 18 dicembre 2026 su DefiLlama: su Base i vault USDC Steakhouse e Gauntlet circa 5% (media 30 giorni circa 4,6-4,7%); su Ethereum circa 4,2%, ma la media a 30 giorni è ancora circa 3,1%, quindi il rialzo è recente e può rientrare. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 31-50€ l'anno, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 40-50€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -3093,8 +3093,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2026-12-31",
       "aggiunta": "2026-12-04",
-      "aggiornata": "2026-12-04",
-      "novita": "",
+      "aggiornata": "2026-12-18",
+      "novita": "La pagina ufficiale della promo non è più online (errore 410): non è chiaro se l'iniziativa sia ancora attiva fino al 31 dicembre.",
       "requisiti": [
         "Avere o aprire un conto corrente Fineco con deposito titoli",
         "Attivare il servizio gratuito Portafoglio Remunerato",
@@ -3110,8 +3110,8 @@ window.PROMO_DATA = {
       "referral": null,
       "link": "https://it.finecobank.com/porta-titoli/",
       "fonte": "https://it.finecobank.com/porta-titoli/",
-      "verifica": "alta",
-      "note": "Il link al regolamento sulla pagina ufficiale porta alla homepage: il testo completo (vincoli di permanenza, tempi di consegna del buono, se è solo per nuovi clienti) non è reperibile online.",
+      "verifica": "media",
+      "note": "Dal 18 dicembre 2026 la pagina ufficiale della promo risponde 'pagina rimossa': controlla con Fineco che l'iniziativa sia ancora attiva prima di trasferire i titoli. Il testo completo del regolamento (vincoli di permanenza, tempi di consegna del buono, se è solo per nuovi clienti) non era comunque reperibile online.",
       "profittevole": false,
       "profitto": "Serve un portafoglio da almeno 100.000€ per ricevere 150€ (lo 0,15%): interessante solo per chi ha già molti titoli da spostare.",
       "italia": null
