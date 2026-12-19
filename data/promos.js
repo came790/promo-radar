@@ -1,6 +1,21 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-18",
+  "aggiornato": "2026-12-19",
   "changelog": [
+    {
+      "data": "2026-12-19",
+      "voci": [
+        "Nuova: Kraken 'EEA Bitcoin Deposit Reward' (da 20$ a 150$ in BTC estratti a sorte depositando almeno 1.000€, iscrizione nel Rewards Hub, fino al 17 gennaio 2027).",
+        "IBL Banca vincolato: nuova edizione fino al 28 febbraio 2027, 12 mesi al 3,75% (era 3,50%); non è più indicato se vale anche per i già clienti.",
+        "Banca Sistema: vincolo a 12 mesi al 4,15% (era 4%) dal 18 dicembre; deposito flessibile al 3,50% da gennaio a marzo 2027.",
+        "CA Auto Bank: il 4% ora è per chi non aveva un conto CA Auto Bank prima del 10 dicembre 2026 (prima: 15 ottobre).",
+        "Fineco porta titoli: la pagina ufficiale risulta rimossa, verifica abbassata a 'bassa'. Maple: corretto il dato sui depositi (circa 645 milioni di dollari), rendimento stabile al 5%.",
+        "Nessuna promo rimossa. Restano nella sezione Scadute (nessuna nuova edizione trovata): BPER cashback, Credem Link cashback, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus, Webank 100€ Amazon, Fideuram Direct buoni Amazon, BNL Smash cashback e Findomestic 'L'amicizia ti premia'.",
+        "In scadenza nei prossimi 10 giorni: ING 4% per 12 mesi e ING Codice Amico (domani 20 dicembre, nessuna proroga trovata), Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre), Bitpanda Calendario dell'Avvento (24 dicembre), OKX Card cashback di Natale (26 dicembre), Tinaba VALOREMESE (28 dicembre), Poste Buono Premium 4 anni (29 dicembre).",
+        "Confermate senza variazioni: tutte le altre 78 promo del catalogo.",
+        "Non inserite: Scalable Capital 4,50% (serve PRIME+ a pagamento), Guber Banca deposito (non è una promo a tempo), Credem Deposito Più e UniCredit passaparola (fonti non ufficiali o discordanti).",
+        "Siti non raggiungibili oggi (Fineco, Revolut, buddybank/UniCredit, Banca Progetto, Cherry Bank, Bitvavo, Freedom24): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-18",
       "voci": [
@@ -261,20 +276,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple, con rendimenti nei range indicati).",
         "Nessuna promo rimossa. Non inserite: Rendimax 4% (la pagina ufficiale indica i tassi 'in attesa di approvazione'), Banca Progetto 4% (una sola fonte), Fideuram Direct 3,75% (solo un forum), Scalable 2,60%, Mediolanum Time Deposit e Credem Deposito Più (in scadenza oggi).",
         "Siti non raggiungibili oggi (Revolut, bancamediolanum.it, findomestic.it, regolamento Freedom24, facile.it, sostariffe.it, pagina partner Bitvavo): verifiche fatte con comparatori e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-11-29",
-      "voci": [
-        "Nuova: Freedom24 Welcome (da 1 a 20 azioni gratis versando da 1.000€, registrazione entro il 31 dicembre 2026, regolamento ufficiale).",
-        "Webank 2%: confermato sul sito ufficiale che il tasso vale fino al 31 marzo 2027 (le date diverse dei comparatori erano di edizioni passate), verifica alzata ad alta.",
-        "Poste Buono Premium 4 anni: scadenza del 29 dicembre 2026 confermata da documento ufficiale Poste; in caso di rimborso anticipato si riceve solo il capitale. Verifica alta.",
-        "MeglioBanca Turbo Cash: dal foglio informativo il 4% è lordo, dopo 6 mesi il tasso scende allo 0,001% e c'è il bollo sopra i 5.000€. Verifica alta.",
-        "Morpho: rendimenti su Ethereum risaliti a circa 3,1-3,2%, su Base circa 4,2%.",
-        "In scadenza nei prossimi 10 giorni: Tinaba VALOREMESE, BPER, Credem Link (buono Amazon e cashback), XTB e canone gratuito Crédit Agricole il 30 novembre (nessuna proroga trovata); Kraken Black Friday il 1° dicembre; Webank 2% e canone gratuito Banco BPM il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; CA Auto Bank 3,75%, Tinaba deposito e concorso Amazon Revolut il 9 dicembre.",
-        "Confermate senza variazioni: BBVA, ING 4% e Codice Amico, Revolut 20€ e risparmio 3,5%, Crédit Agricole, HYPE, Tinaba conto, ROSSOPROFILO e deposito, Banco BPM Conto You, Buddybank, SelfyConto, Fineco 100 ordini e CashPark, BPER, Credem Link 200€ Amazon e cashback, Fideuram Direct, Webank 100€ Amazon, Satispay, XTB, Trade Republic, IBL vincolato, ControCorrente e Porta un amico, bunq, BancoPosta, Findomestic Conto Smile e Conto Deposito, Deutsche Bank, CA Auto Bank, AideXa, Coinbase, Young Platform, Bitvavo, Robinhood, Bybit EU, OKX benvenuto e Deposit Bonus, Kraken e Kraken Black Friday, Bitpanda, Crypto.com, eToro, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave e Maple.",
-        "Nessuna promo rimossa. Non inserite: Robinhood 5% sui depositi crypto (esclude l'Italia), Banca Ifis Rendimax e Credem Deposito Più (nessuna promo ufficiale con scadenza), Scalable Capital PRIME+ e UniCredit 500€ (nessun regolamento ufficiale), Bitget (non autorizzato MiCA).",
-        "Siti non raggiungibili oggi (BBVA, Revolut, Coinbase, Bitvavo, Bybit EU, pagine poste.it, facile.it, sostariffe.it): verifiche fatte con comparatori, regolamenti e documenti ufficiali."
       ]
     }
   ],
@@ -808,30 +809,30 @@ window.PROMO_DATA = {
     },
     {
       "id": "ibl-350-vincolato",
-      "nome": "IBL Banca: 3,50% vincolato 12 mesi",
+      "nome": "IBL Banca: 3,75% vincolato 12 mesi",
       "provider": "IBL Banca",
       "categoria": "liquidita",
-      "valore": "3,50% lordo (2,59% netto)",
-      "valoreStima": 90,
-      "sintesi": "Time Deposit IBL a 12 mesi al 3,50% lordo per attivazioni entro il 31 dicembre 2026. Ci sono anche durate da 3 a 48 mesi (fino al 3,75%).",
+      "valore": "3,75% lordo (2,78% netto)",
+      "valoreStima": 95,
+      "sintesi": "Nuova edizione: Time Deposit IBL a 12 mesi al 3,75% lordo per attivazioni dal 18 dicembre 2026 al 28 febbraio 2027. Ci sono anche durate da 3 a 48 mesi (fino al 3,85%).",
       "facilita": 3,
       "tempo": "20 minuti",
       "capitale": "Somma da vincolare 12 mesi",
       "rischio": "basso",
-      "scadenza": "2026-12-31",
+      "scadenza": "2027-02-28",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-28",
-      "novita": "Chiarito che il tasso vale anche per chi è già cliente IBL, non solo per i nuovi.",
+      "aggiornata": "2026-12-19",
+      "novita": "Nuova edizione fino al 28 febbraio 2027 con tassi più alti: 12 mesi al 3,75% (era 3,50%), 6 mesi 3,50%, 48 mesi 3,85%.",
       "requisiti": [
         "Avere o aprire il conto corrente IBL collegato",
-        "Attivare il Time Deposit a 12 mesi entro il 31 dicembre 2026 (l'offerta può chiudere prima)"
+        "Attivare il Time Deposit entro il 28 febbraio 2027 (l'offerta può chiudere prima)"
       ],
       "termini": [
-        "Tassi lordi del Time Deposit: 3 mesi 2%, 6 mesi 3,10%, 12 mesi 3,50%, 18 mesi 3,45%, 24 e 36 mesi 3,60%, 48 mesi 3,75%",
-        "Versione svincolabile (soldi ritirabili, ma con tasso più basso in caso di svincolo): 6 mesi 2,70%, 12 mesi 2,95%, 24 mesi 3,20%",
+        "Tassi lordi del Time Deposit per attivazioni dal 18 dicembre 2026 al 28 febbraio 2027: 3 mesi 2,25%, 6 mesi 3,50%, 12-18-24-36 mesi 3,75%, 48 mesi 3,85%",
+        "Versione svincolabile (soldi ritirabili, ma con tasso più basso in caso di svincolo): 6 mesi 3,10%, 12 mesi 3,20%, 24 mesi 3,35%",
         "Importo fino a 1 milione di euro; i soldi del Time Deposit restano bloccati fino alla scadenza scelta",
-        "3,50% lordo equivale a 2,59% netto dopo la ritenuta del 26%",
-        "Gli stessi tassi valgono sia per i nuovi clienti sia per chi è già cliente IBL (attivazioni dal 1° ottobre al 31 dicembre 2026)",
+        "3,75% lordo equivale a circa 2,78% netto dopo la ritenuta del 26%",
+        "La pagina della nuova edizione non dice più se i tassi valgono anche per chi è già cliente IBL (nell'edizione precedente sì): chiedi conferma alla banca",
         "Depositi protetti dal Fondo Interbancario fino a 100.000€"
       ],
       "costi": "Verifica canone del conto corrente collegato e imposta di bollo",
@@ -839,9 +840,9 @@ window.PROMO_DATA = {
       "link": "https://www.iblbanca.it/conto_vincolato.html",
       "fonte": "https://www.iblbanca.it/conto_vincolato.html",
       "verifica": "alta",
-      "note": "Tassi e scadenza confermati sul sito IBL il 28 novembre 2026; aziendabanca (26 novembre 2026) precisa che valgono anche per chi è già cliente.",
+      "note": "Nuova edizione letta sul sito IBL il 19 dicembre 2026.",
       "profittevole": false,
-      "profitto": "Capitale bloccato 12 mesi: 1.000€ rendono circa 26€ netti.",
+      "profitto": "Capitale bloccato 12 mesi: 1.000€ rendono circa 28€ netti.",
       "italia": null
     },
     {
@@ -1961,16 +1962,16 @@ window.PROMO_DATA = {
       "rischio": "alto",
       "scadenza": null,
       "aggiunta": "2026-11-16",
-      "aggiornata": "2026-12-17",
-      "novita": "Rendimento a 30 giorni sceso a circa 5,0% (era circa 5,1%); depositi intorno a 611 milioni di dollari.",
+      "aggiornata": "2026-12-19",
+      "novita": "Corretto il dato sui depositi: circa 645 milioni di dollari, -15% in 30 giorni (non 611 milioni e -30%). Rendimento a 30 giorni stabile a circa 5,0%.",
       "requisiti": [
         "Wallet self-custody con USDC",
         "Collegare il wallet all'app Maple (app.maple.finance) e depositare"
       ],
       "termini": [
-        "Rendimento variabile: al 17 dicembre 2026 circa 5,0% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
+        "Rendimento variabile: al 19 dicembre 2026 circa 5,0% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
         "Rischio di credito: se i prestiti a istituzioni non vengono restituiti si può perdere capitale",
-        "Nel 2026 i depositi totali in syrupUSDC sono calati molto: circa 611 milioni di dollari al 17 dicembre, circa -30% in 30 giorni secondo RWA.xyz",
+        "Nel 2026 i depositi totali in syrupUSDC sono calati: circa 645 milioni di dollari al 19 dicembre, circa -15% in 30 giorni secondo RWA.xyz",
         "A novembre 2026 il cofondatore e presidente Joe Flanagan ha lasciato Maple per divergenze sulla strategia; anche il COO lascia dal 27 novembre (Cointelegraph, post ufficiale Maple)",
         "Rischio smart contract, di ancoraggio della stablecoin e di cambio euro/dollaro",
         "Il prelievo può richiedere tempo se la liquidità è scarsa"
@@ -1980,7 +1981,7 @@ window.PROMO_DATA = {
       "link": "https://app.maple.finance/",
       "fonte": "https://app.rwa.xyz/assets/syrupUSDC",
       "verifica": "media",
-      "note": "Rendimento da aggregatore (RWA.xyz, 17 dicembre 2026): 30 giorni 5,02%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
+      "note": "Rendimento da aggregatore (RWA.xyz, 19 dicembre 2026): 30 giorni 5,00%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
       "profittevole": false,
       "profitto": "Rende in proporzione al capitale (su 1.000€ circa 45-60€ l'anno) con rischio di credito e tecnico.",
       "italia": {
@@ -2192,10 +2193,10 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2027-02-25",
       "aggiunta": "2026-11-21",
-      "aggiornata": "2026-12-17",
-      "novita": "Pubblicati i nuovi tassi del Conto Deposito collegato, per vincoli attivati entro il 18 gennaio 2027: 12 mesi 3,80% (era 3,60%), 24 e 36 mesi 3,90%, 48 e 60 mesi 3,80%. Il 4% del Conto Remunerato resta invariato fino al 25 febbraio 2027.",
+      "aggiornata": "2026-12-19",
+      "novita": "La banca ha riscritto le condizioni: il 4% è per chi non aveva un altro conto CA Auto Bank aperto prima del 10 dicembre 2026 (prima era indicato il 15 ottobre) e vale per le richieste ricevute dal 10 dicembre.",
       "requisiti": [
-        "Essere un nuovo cliente: nessun altro conto corrente CA Auto Bank attivato prima del 15 ottobre 2026",
+        "Essere un nuovo cliente: nessun altro conto corrente CA Auto Bank aperto prima del 10 dicembre 2026",
         "Richiedere il Conto Remunerato online inserendo il codice promo XMAS2026",
         "L'apertura è soggetta ad approvazione della banca; non serve accreditare lo stipendio"
       ],
@@ -2211,7 +2212,7 @@ window.PROMO_DATA = {
       "link": "https://www.ca-autobank.it/conto-remunerato",
       "fonte": "https://www.ca-autobank.it/conto-remunerato",
       "verifica": "alta",
-      "note": "Nuova edizione letta sul sito ufficiale l'11 dicembre 2026. Attenzione: la nota 1 della pagina cita ancora il 3,75% fino al 9 dicembre 2026 per le richieste ricevute dal 15 ottobre; non è chiaro se il 4% valga anche per chi ha aperto con la promo precedente. Controlla il tasso nel foglio informativo prima di aprire. Nuovi tassi del Conto Deposito letti su ca-autobank.it/conto-deposito il 17 dicembre 2026.",
+      "note": "Condizioni lette sul sito ufficiale il 19 dicembre 2026: la nota 1 ora indica il 4% fino al 25 febbraio 2027 per le richieste ricevute dal 10 dicembre 2026 da chi non aveva già un conto CA Auto Bank; il vecchio testo sul 3,75% è stato tolto. Nuovi tassi del Conto Deposito letti su ca-autobank.it/conto-deposito il 17 dicembre 2026.",
       "profittevole": false,
       "profitto": "È un tasso sul capitale per circa due mesi e mezzo: con 10.000€ sono circa 80€ lordi (circa 60€ netti).",
       "italia": null
@@ -2641,29 +2642,29 @@ window.PROMO_DATA = {
     },
     {
       "id": "banca-sistema-vincolato-4",
-      "nome": "Banca Sistema Conto Deposito: 4% vincolato 12 mesi",
+      "nome": "Banca Sistema Conto Deposito: 4,15% vincolato 12 mesi",
       "provider": "Banca Sistema",
       "categoria": "liquidita",
-      "valore": "4% lordo a 12 mesi (2,96% netto)",
+      "valore": "4,15% lordo a 12 mesi (3,07% netto)",
       "valoreStima": 0,
-      "sintesi": "Conto deposito senza costi: vincolo a 12 mesi al 4% lordo per i vincoli attivati dal 9 novembre 2026. In più, chi apre il conto entro il 31 dicembre 2026 ha il 3% sul deposito flessibile (soldi ritirabili con 32 giorni di preavviso).",
+      "sintesi": "Conto deposito senza costi: vincolo a 12, 18 o 24 mesi al 4,15% lordo per i vincoli attivati dal 18 dicembre 2026. In più, chi apre il conto entro il 31 dicembre 2026 ha il 3% sul deposito flessibile, che sale al 3,50% da gennaio a marzo 2027.",
       "facilita": 3,
       "tempo": "20 minuti online",
       "capitale": "Da 1.000€ (multipli di 1.000€) da vincolare 12 mesi",
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-11-30",
-      "aggiornata": "2026-11-30",
-      "novita": "",
+      "aggiornata": "2026-12-19",
+      "novita": "Nuovi tassi dal 18 dicembre 2026: vincolo a 12 mesi al 4,15% (era 4%); deposito flessibile al 3,50% dal 1° gennaio al 31 marzo 2027 (prima era indicato 'almeno 2,50%').",
       "requisiti": [
         "Persona fisica consumatrice maggiorenne, residente in Italia",
         "Aprire il Conto Deposito Banca Sistema (online o in filiale) indicando un conto corrente di appoggio a tuo nome",
         "Attivare un vincolo da almeno 1.000€ (multipli di 1.000€)"
       ],
       "termini": [
-        "Vincolo non svincolabile: 3 mesi 3%, 6 mesi 3,25%, 12 mesi 4%, da 18 a 60 mesi 3,75% (tassi per vincoli attivati dal 9 novembre 2026, finché il foglio informativo non cambia)",
-        "Vincolo svincolabile (32 giorni di preavviso, ma sulle somme ritirate non si prendono interessi): fino al 3,80%",
-        "Deposito Flessibile: 3% lordo fino al 31 dicembre 2026 per chi apre il conto entro quella data, poi almeno 2,50% fino al 31 marzo 2027; tasso base 1%, preavviso 32 giorni",
+        "Vincolo non svincolabile (vincoli attivati dal 18 dicembre 2026, finché il foglio informativo non cambia): 3 mesi 3,50%, 6 mesi 3,75%, 12-18-24 mesi 4,15%, 36-48-60 mesi 4%",
+        "Vincolo svincolabile (32 giorni di preavviso, ma sulle somme ritirate non si prendono interessi): 12-18-24 mesi 3,95%, 36-48-60 mesi 3,80%",
+        "Deposito Flessibile: 3% lordo fino al 31 dicembre 2026 per chi apre il conto entro quella data, poi 3,50% dal 1° gennaio al 31 marzo 2027 e almeno 2,50% fino al 30 giugno 2027; preavviso 32 giorni",
         "Tasso del vincolo fisso per tutta la durata; i soldi del vincolo non svincolabile restano bloccati fino alla scadenza",
         "Interessi tassati al 26%; imposta di bollo addebitata sul conto deposito ogni anno al 31 dicembre",
         "Nessun canone, bonifici gratuiti; deposito tutelato dal Fondo Interbancario fino a 100.000€"
@@ -2671,11 +2672,11 @@ window.PROMO_DATA = {
       "costi": "Canone 0€, apertura e chiusura 0€; imposta di bollo 0,20% annuo",
       "referral": null,
       "link": "https://www.bancasistema.it/",
-      "fonte": "https://www.bancasistema.it/uploads/FI_Conto_Deposito_Consumatori_2026_10_26_29faa1441c.pdf",
+      "fonte": "https://www.bancasistema.it/uploads/FI_Conto_Deposito_Consumatori_2026_10_26_29faa1441c_3d31f2d723.pdf",
       "verifica": "alta",
-      "note": "Tassi letti nel foglio informativo ufficiale (condizioni in vigore dal 9 novembre 2026). Non è una promo a scadenza fissa: i tassi dei nuovi vincoli possono cambiare in qualsiasi momento.",
+      "note": "Tassi letti sul sito ufficiale e nel nuovo foglio informativo (in vigore dal 18 dicembre 2026), controllati il 19 dicembre 2026. Non è una promo a scadenza fissa: i tassi dei nuovi vincoli possono cambiare in qualsiasi momento.",
       "profittevole": false,
-      "profitto": "Capitale bloccato 12 mesi: 10.000€ rendono circa 296€ netti, meno il bollo.",
+      "profitto": "Capitale bloccato 12 mesi: 10.000€ rendono circa 307€ netti, meno il bollo.",
       "italia": null
     },
     {
@@ -3093,8 +3094,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2026-12-31",
       "aggiunta": "2026-12-04",
-      "aggiornata": "2026-12-18",
-      "novita": "La pagina ufficiale della promo non è più online (errore 410): non è chiaro se l'iniziativa sia ancora attiva fino al 31 dicembre.",
+      "aggiornata": "2026-12-19",
+      "novita": "La pagina della promo sul sito Fineco risulta rimossa definitivamente (errore 410): la scadenza del 31 dicembre non è più confermabile, verifica abbassata a 'bassa'.",
       "requisiti": [
         "Avere o aprire un conto corrente Fineco con deposito titoli",
         "Attivare il servizio gratuito Portafoglio Remunerato",
@@ -3110,8 +3111,8 @@ window.PROMO_DATA = {
       "referral": null,
       "link": "https://it.finecobank.com/porta-titoli/",
       "fonte": "https://it.finecobank.com/porta-titoli/",
-      "verifica": "media",
-      "note": "Dal 18 dicembre 2026 la pagina ufficiale della promo risponde 'pagina rimossa': controlla con Fineco che l'iniziativa sia ancora attiva prima di trasferire i titoli. Il testo completo del regolamento (vincoli di permanenza, tempi di consegna del buono, se è solo per nuovi clienti) non era comunque reperibile online.",
+      "verifica": "bassa",
+      "note": "Dal 18 dicembre 2026 la pagina ufficiale della promo risponde 'pagina rimossa': controlla con Fineco che l'iniziativa sia ancora attiva prima di trasferire i titoli. Il testo completo del regolamento (vincoli di permanenza, tempi di consegna del buono, se è solo per nuovi clienti) non era comunque reperibile online. Il 19 dicembre 2026 la pagina ufficiale porta-titoli risponde 'rimossa definitivamente' (410); un vecchio estratto mostra un'edizione 27 giugno-30 settembre 2026. Chiedi conferma a Fineco prima di trasferire i titoli.",
       "profittevole": false,
       "profitto": "Serve un portafoglio da almeno 100.000€ per ricevere 150€ (lo 0,15%): interessante solo per chi ha già molti titoli da spostare.",
       "italia": null
@@ -3628,6 +3629,48 @@ window.PROMO_DATA = {
       "italia": {
         "stato": "autorizzato",
         "testo": "OKX Europe è autorizzata MiCA a Malta (MFSA) e opera in Italia; la disponibilità della carta in Italia non è indicata nel regolamento."
+      }
+    },
+    {
+      "id": "kraken-eea-deposit-btc-150",
+      "nome": "Kraken: deposita 1.000€ e ricevi da 20$ a 150$ in Bitcoin",
+      "provider": "Kraken",
+      "categoria": "crypto",
+      "valore": "da 20$ a 150$ in BTC (estratto a sorte)",
+      "valoreStima": 38,
+      "sintesi": "Iscriviti alla promo nel Rewards Hub di Kraken e deposita almeno 1.000€ entro il 17 gennaio 2027: ricevi un premio in Bitcoin estratto a sorte tra 20$ e 150$. Non serve fare scambi; vale anche per chi è già cliente.",
+      "facilita": 3,
+      "tempo": "20 minuti (con account già verificato)",
+      "capitale": "Deposito di almeno 1.000€ (da tenere sul conto)",
+      "rischio": "medio",
+      "scadenza": "2027-01-17",
+      "aggiunta": "2026-12-19",
+      "aggiornata": "2026-12-19",
+      "novita": "",
+      "requisiti": [
+        "Avere un account Kraken (app Kraken o Kraken Pro) con verifica d'identità almeno livello Intermediate",
+        "Iscriversi alla promo 'EEA Bitcoin Deposit Reward' nel Rewards Hub PRIMA di depositare",
+        "Depositare in totale almeno 1.000€ dopo l'iscrizione, tra il 17 dicembre 2026 e il 17 gennaio 2027, con bonifico, PayPal, Apple Pay o Google Pay (le altre carte non valgono)"
+      ],
+      "termini": [
+        "Premio in BTC estratto a sorte: 20$ (40%), 35$ (25%), 50$ (18%), 75$ (10%), 100$ (5%), 150$ (2%)",
+        "Non serve comprare o scambiare crypto; si partecipa una sola volta",
+        "Accredito entro 14 giorni; per 30 giorni non puoi prelevare se il saldo scenderebbe sotto il valore del premio",
+        "Budget totale 50.000$ assegnato in ordine di arrivo: la promo può finire prima",
+        "Esclusi Paesi Bassi, Polonia e Norvegia: l'Italia è ammessa",
+        "Il premio in BTC segue il prezzo del Bitcoin (rischio di mercato)"
+      ],
+      "costi": "Nessun canone; bonifico SEPA di solito gratuito, verifica le commissioni di prelievo",
+      "referral": null,
+      "link": "https://www.kraken.com/it",
+      "fonte": "https://www.kraken.com/legal/deposit-get-random-btc-upto150-12-26",
+      "verifica": "alta",
+      "note": "Regolamento ufficiale letto il 19 dicembre 2026. Il testo non riserva la promo ai nuovi clienti.",
+      "profittevole": true,
+      "profitto": "Premio minimo 20$ (media circa 41$) solo per depositare 1.000€ che poi puoi riprendere, senza scambi obbligatori.",
+      "italia": {
+        "stato": "autorizzato",
+        "testo": "Autorizzato MiCA in Irlanda (Central Bank of Ireland), opera in Italia; il regolamento esclude solo Paesi Bassi, Polonia e Norvegia nel SEE."
       }
     }
   ],
