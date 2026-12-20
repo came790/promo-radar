@@ -1,6 +1,21 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-19",
+  "aggiornato": "2026-12-20",
   "changelog": [
+    {
+      "data": "2026-12-20",
+      "voci": [
+        "Nuove: TF Bank 'Presenta un amico' (15€ a te e 15€ a chi ti invita chiedendo la carta di credito TF Mastercard Gold a canone 0€ e spendendo 100€ in 4 settimane) e Banca Ifis Rendimax vincolato 12 mesi al 4% lordo.",
+        "SelfyConto Mediolanum: precisato che la richiesta di apertura va fatta entro il 31 dicembre 2026 (contratto e carta entro l'8 gennaio 2027).",
+        "OKX Card cashback di Natale: confermato sulla pagina ufficiale, verifica alzata ad 'alta'. Fineco CashPark: la pagina ufficiale risulta rimossa, controlla in app.",
+        "Scadono oggi 20 dicembre, nessuna nuova edizione trovata: ING 4% per 12 mesi e ING Codice Amico (da domani nella sezione Scadute).",
+        "Nessuna promo rimossa. Restano nella sezione Scadute (nessuna nuova edizione trovata): BPER cashback, Credem Link cashback, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus, Webank 100€ Amazon, Fideuram Direct buoni Amazon, BNL Smash cashback e Findomestic 'L'amicizia ti premia'.",
+        "In scadenza nei prossimi 10 giorni: Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre), Bitpanda Calendario dell'Avvento (24 dicembre), OKX Card cashback (26 dicembre), Tinaba VALOREMESE (28 dicembre), Poste Buono Premium 4 anni (29 dicembre), Findomestic Conto Deposito 3% e Fideuram Direct PAC e Presenta un amico (30 dicembre).",
+        "A fine anno (31 dicembre) scadono anche: Revolut 20€, Tinaba ROSSOPROFILO, Banco BPM Conto You, Fineco 100 ordini, IBL Porta un amico, Deutsche Bank db Conto Promo e Time Deposit, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo e Bitpanda BYAPANDA26.",
+        "Confermate senza variazioni: tutte le altre 80 promo del catalogo.",
+        "In arrivo: Kraken Pro bonus di 10$ in BTC dal 1° gennaio 2027 (verrà valutato quando parte). Non inserite: Credem 'Presentaci un amico' (date discordanti), BPER cashback su Conto Light (nessuna conferma ufficiale), Crédit Agricole: nessuna differenza reale tra le fonti.",
+        "Siti non raggiungibili oggi (Revolut, buddybank/UniCredit, Banca Progetto, Cherry Bank, Bitvavo, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-19",
       "voci": [
@@ -264,18 +279,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave e Morpho, con rendimenti nei range indicati).",
         "Nessuna promo rimossa. Non inserite: Widiba Classic 3,5% (data non confermata, sito non raggiungibile), Banca Ifis Rendimax (tassi ancora 'in attesa di approvazione'), codice Tinaba TINABA2026 (solo un comparatore), CEX.IO (autorizzazione MiCA non verificata).",
         "Siti non raggiungibili oggi (BBVA, Revolut, UniCredit/buddy, Freedom24, Coinbase, Bitvavo, Banca Progetto, Widiba, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-11-30",
-      "voci": [
-        "Nuove: Banca AideXa X Risparmio Libero (3,65% lordo senza vincoli fino al 31 dicembre 2027, foglio informativo ufficiale), Banca Sistema Conto Deposito (4% lordo vincolato 12 mesi e 3% sul deposito flessibile per chi apre entro il 31 dicembre), Bit2Me (15€ in Bitcoin con link invito e acquisto da 100€, exchange autorizzato MiCA, verifica media) e buddy UniCredit Genius Pay (30€ sulla carta di un figlio di 11-17 anni che spende 30€, richieste entro il 20 gennaio 2027).",
-        "Ultimo giorno oggi, 30 novembre, nessuna proroga o nuova edizione trovata: Tinaba VALOREMESE, BPER cashback, Credem Link (buono Amazon 200€ e cashback 4%), XTB azione Enel e canone gratuito Crédit Agricole (i buoni Amazon Crédit Agricole restano fino al 12 gennaio 2027). Da domani compariranno tra le Scadute.",
-        "In scadenza nei prossimi 10 giorni: Kraken Black Friday il 1° dicembre (ore 15 italiane); Webank 2% e canone gratuito Banco BPM il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; CA Auto Bank 3,75% e Tinaba deposito il 9 dicembre; OKX Deposit Bonus il 10 dicembre. BBVA 4%+4% scade l'11 dicembre.",
-        "Freedom24: aggiunta nelle note l'indicazione (da comparatore) di fare il versamento minimo entro 30 giorni dall'apertura.",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave, Morpho e Maple, con rendimenti nei range indicati).",
-        "Nessuna promo rimossa. Non inserite: Rendimax 4% (la pagina ufficiale indica i tassi 'in attesa di approvazione'), Banca Progetto 4% (una sola fonte), Fideuram Direct 3,75% (solo un forum), Scalable 2,60%, Mediolanum Time Deposit e Credem Deposito Più (in scadenza oggi).",
-        "Siti non raggiungibili oggi (Revolut, bancamediolanum.it, findomestic.it, regolamento Freedom24, facile.it, sostariffe.it, pagina partner Bitvavo): verifiche fatte con comparatori e documenti ufficiali."
       ]
     }
   ],
@@ -704,10 +707,10 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2027-01-08",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-17",
-      "novita": "Precisata la data: il prodotto per i 200€ va sottoscritto entro il 30 aprile 2027 e perfezionato entro il 31 maggio 2027.",
+      "aggiornata": "2026-12-20",
+      "novita": "Precisato: la richiesta di apertura va fatta entro il 31 dicembre 2026; contratto e carta vanno completati entro l'8 gennaio 2027.",
       "requisiti": [
-        "Essere nuovo cliente e aprire SelfyConto su bancamediolanum.it entro l'8 gennaio 2027",
+        "Essere nuovo cliente e chiedere l'apertura di SelfyConto su bancamediolanum.it entro il 31 dicembre 2026, completando contratto e carta di debito entro l'8 gennaio 2027",
         "50€: emettere la Mediolanum Card e spendere almeno 50€ entro il 30 aprile 2027",
         "200€: sottoscrivere entro il 30 aprile 2027 (e perfezionare entro il 31 maggio 2027) un prodotto di protezione (premio annuo almeno 150€) o di risparmio gestito (versamento iniziale almeno 1.800€)"
       ],
@@ -2248,7 +2251,7 @@ window.PROMO_DATA = {
       "link": "https://it.finecobank.com/banking/conto-deposito-cashpark/",
       "fonte": "https://it.finecobank.com/banking/conto-deposito-cashpark/",
       "verifica": "media",
-      "note": "Il testo della pagina ufficiale indica 2%, un'immagine della stessa pagina mostra 2,25%: fa fede il testo. Valida dal 22 settembre 2026, con possibili proroghe. Il 15 dicembre 2026 la pagina ufficiale risponde 'non più disponibile' (errore 410): i comparatori (promarketer.it, qualebanca.com) confermano ancora il 2% fino al 22 dicembre, salvo proroghe. Prima di aderire controlla l'offerta nell'app Fineco.",
+      "note": "Il testo della pagina ufficiale indica 2%, un'immagine della stessa pagina mostra 2,25%: fa fede il testo. Valida dal 22 settembre 2026, con possibili proroghe. Il 15 dicembre 2026 la pagina ufficiale risponde 'non più disponibile' (errore 410): i comparatori (promarketer.it, qualebanca.com) confermano ancora il 2% fino al 22 dicembre, salvo proroghe. Prima di aderire controlla l'offerta nell'app Fineco. Il 20 dicembre 2026 la pagina ufficiale CashPark risulta rimossa (errore 410): controlla in app Fineco prima di aderire.",
       "profittevole": false,
       "profitto": "È un tasso basso su capitale vincolato: con 10.000€ per 12 mesi sono circa 148€ netti, meno il bollo.",
       "italia": null
@@ -3622,7 +3625,7 @@ window.PROMO_DATA = {
       "referral": null,
       "link": "https://www.okx.com/en-eu/help/okx-card-holiday-extra-cashback-promotion",
       "fonte": "https://www.okx.com/en-eu/help/okx-card-holiday-extra-cashback-promotion",
-      "verifica": "media",
+      "verifica": "alta",
       "note": "Regolamento letto sulla pagina ufficiale OKX il 15 dicembre 2026. Il regolamento parla di 'paesi SEE dove OKX offre la carta' senza elencarli: la disponibilità della OKX Card in Italia è riportata da guide di terzi, non da una lista ufficiale. Controlla in app che la carta sia disponibile.",
       "profittevole": false,
       "profitto": "Per avere i 20€ massimi servono circa 1.000€ di spese pagate in stablecoin: guadagno piccolo rispetto alla spesa, conviene solo per acquisti che faresti comunque.",
@@ -3672,6 +3675,88 @@ window.PROMO_DATA = {
         "stato": "autorizzato",
         "testo": "Autorizzato MiCA in Irlanda (Central Bank of Ireland), opera in Italia; il regolamento esclude solo Paesi Bassi, Polonia e Norvegia nel SEE."
       }
+    },
+    {
+      "id": "tf-bank-presenta-amico-15",
+      "nome": "TF Bank: 15€ con l'invito di un amico (carta di credito TF Mastercard Gold)",
+      "provider": "TF Bank",
+      "categoria": "conto",
+      "valore": "15€ a te + 15€ a chi ti invita",
+      "valoreStima": 15,
+      "sintesi": "Chiedi la carta di credito TF Mastercard Gold (canone 0€) dal link di invito di un titolare e spendi almeno 100€ entro 4 settimane: ricevi 15€ sulla carta, e altri 15€ vanno a chi ti ha invitato.",
+      "facilita": 3,
+      "tempo": "15 minuti online più l'attesa della carta",
+      "capitale": "100€ di spese con la carta (soldi che spenderesti comunque)",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-12-20",
+      "aggiornata": "2026-12-20",
+      "novita": "",
+      "requisiti": [
+        "Avere almeno 18 anni",
+        "Richiedere la TF Mastercard Gold dal link personale di un titolare della carta (cookie attivi)",
+        "Non avere già una TF Mastercard Gold e non aver mai avuto un contratto di carta di credito con TF Bank",
+        "Spendere almeno 100€ con la carta entro 4 settimane (la pagina indica a volte dall'attivazione, a volte dall'emissione: conta prima possibile)"
+      ],
+      "termini": [
+        "È una carta di credito: la banca valuta la richiesta e può rifiutarla",
+        "Rimborsi e trasferimenti di denaro (ad esempio PayPal) non contano per i 100€",
+        "Il bonus arriva sulla carta 4-6 settimane dopo aver soddisfatto i requisiti",
+        "Niente bonus se il contratto viene annullato o se non passi dal link personale",
+        "TF Bank può modificare, sospendere o chiudere il programma in qualsiasi momento senza preavviso; non c'è una scadenza",
+        "Se non paghi tutto il saldo nei 55 giorni senza interessi, paghi TAN 21% (TAEG 23,14%)"
+      ],
+      "costi": "Canone 0€; TAN 21% e TAEG 23,14% sul saldo non pagato entro 55 giorni, sui prelievi di contanti e sulle operazioni quasi-cash",
+      "referral": {
+        "testo": "Se hai la TF Mastercard Gold puoi invitare amici dal tuo link personale: 15€ a te per ogni amico che spende almeno 100€ entro 4 settimane (la pagina non indica un numero massimo di amici).",
+        "valore": "15€ ad amico"
+      },
+      "link": "https://www.tfbank.it/",
+      "fonte": "https://www.tfbank.it/blog/presenta-un-amico-come-ottenere-fino-a-30-con-la-carta-di-credito",
+      "verifica": "alta",
+      "note": "Condizioni lette sulla pagina ufficiale TF Bank il 20 dicembre 2026. Il titolo dice 'fino a 100€', ma i termini indicano 15€ + 15€: i 100€ sono la spesa minima. Per non pagare interessi scegli il rimborso a saldo pieno.",
+      "profittevole": true,
+      "profitto": "15€ di bonus spendendo 100€ che spenderesti comunque, con canone 0€, se paghi tutto il saldo per evitare gli interessi.",
+      "italia": null
+    },
+    {
+      "id": "rendimax-vincolato-4",
+      "nome": "Banca Ifis Rendimax: 4% vincolato 12 mesi",
+      "provider": "Banca Ifis (Rendimax, ora sul sito illimity)",
+      "categoria": "liquidita",
+      "valore": "4% lordo a 12 mesi (2,96% netto)",
+      "valoreStima": 0,
+      "sintesi": "Conto deposito senza costi di apertura: il vincolo a 12 mesi rende il 4% lordo con interessi pagati ogni trimestre (3,85% se li vuoi subito all'apertura). Non è una promo a tempo ma il listino attuale.",
+      "facilita": 3,
+      "tempo": "20 minuti online",
+      "capitale": "Da 1.000€ da vincolare 12 mesi",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-12-20",
+      "aggiornata": "2026-12-20",
+      "novita": "",
+      "requisiti": [
+        "Aprire online il Conto Deposito Rendimax con documento d'identità e tessera sanitaria",
+        "Indicare un conto corrente a tuo nome, anche di un'altra banca, come conto di appoggio",
+        "Attivare una linea Vincolato da almeno 1.000€ a 12 mesi"
+      ],
+      "termini": [
+        "Tassi Vincolato con interessi posticipati: 6 mesi 2,75%, 9 mesi 3%, 12 mesi 4%, 18 mesi 3,25%, 24 e 36 mesi 3,50%, 48 e 60 mesi 3,75%",
+        "Con interessi anticipati (pagati all'apertura) il 12 mesi rende il 3,85%",
+        "Vale il tasso del foglio informativo in vigore il giorno in cui apri la linea: può cambiare in qualsiasi momento",
+        "Se sei già cliente controlla nell'Area Riservata i tassi a te riservati",
+        "Interessi tassati al 26%; imposta di bollo a carico del cliente",
+        "Depositi protetti dal Fondo Interbancario fino a 100.000€"
+      ],
+      "costi": "Apertura e chiusura 0€; imposta di bollo 0,20% annuo a carico del cliente",
+      "referral": null,
+      "link": "https://www.illimity.bancaifis.it/conto-deposito-rendimax/",
+      "fonte": "https://www.illimity.bancaifis.it/conto-deposito-rendimax/",
+      "verifica": "alta",
+      "note": "Tassi letti sulla pagina ufficiale il 20 dicembre 2026 (rendimax.it e bancaifis.it ora rimandano al sito illimity.bancaifis.it). La pagina non indica una scadenza.",
+      "profittevole": false,
+      "profitto": "Capitale bloccato 12 mesi: 10.000€ rendono circa 296€ netti, meno circa 20€ di bollo.",
+      "italia": null
     }
   ],
   "esclusi": [
