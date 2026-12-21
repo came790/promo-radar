@@ -1,6 +1,22 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-20",
+  "aggiornato": "2026-12-21",
   "changelog": [
+    {
+      "data": "2026-12-21",
+      "voci": [
+        "Nessuna promo nuova oggi.",
+        "ING Codice Amico: è partita l'Edizione VII (dal 21 dicembre 2026): il bonus sale da 50€ a 75€ a te e all'amico (fino a 750€ per chi invita), adesioni fino al 28 febbraio 2027 e 150€ di spesa con carta entro il 30 aprile 2027.",
+        "Satispay: il codice ALBA35 da 35€ finisce oggi 21 dicembre; la scheda ora indica il codice ufficiale CONTO20 da 20€ (programma Welcome valido fino al 31 dicembre 2026).",
+        "ING 4% per 12 mesi: chiusa il 20 dicembre, nessuna nuova edizione con date ufficiali trovata (la home ING mostra ancora il banner senza date): resta nella sezione Scadute.",
+        "Nessuna promo rimossa. Restano nella sezione Scadute (nessuna nuova edizione trovata): ING 4% per 12 mesi, BPER cashback, Credem Link cashback, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus, Webank 100€ Amazon, Fideuram Direct buoni Amazon, BNL Smash cashback e Findomestic 'L'amicizia ti premia'.",
+        "In scadenza nei prossimi 10 giorni: BancoPosta PROMOCONTO (oggi 21 dicembre), Fineco CashPark (22 dicembre), Bitpanda Calendario dell'Avvento (24 dicembre), OKX Card cashback (26 dicembre), Tinaba VALOREMESE (28 dicembre), Poste Buono Premium 4 anni (29 dicembre), Findomestic Conto Deposito 3% e Fideuram Direct PAC e Presenta un amico (30 dicembre).",
+        "A fine anno (31 dicembre) scadono anche: Satispay CONTO20, Revolut 20€, Tinaba ROSSOPROFILO, Banco BPM Conto You, Fineco 100 ordini, IBL Porta un amico, Deutsche Bank db Conto Promo e Time Deposit, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo, Bitpanda BYAPANDA26 e Fineco porta titoli.",
+        "Confermate senza variazioni: tutte le altre 85 promo del catalogo.",
+        "Da ricontrollare: Crédit Agricole (un articolo dice canone zero solo fino al 30 novembre, la scheda segue il sito ufficiale letto il 10 dicembre); AideXa Cedola (un articolo parla del 4%, il sito ufficiale dice fino al 3,7%).",
+        "Non inserite: Hello bank! 3% (fonte unica e confusa), Mediolanum gift card 10€ (nessuna conferma ufficiale), Bitvavo 25€ (solo siti affiliati), Deblock (valore troppo basso), Scalable Capital (dal 1° gennaio 2,85%, non è una promo). Nessun nuovo airdrop con date ufficiali.",
+        "Siti non raggiungibili oggi (Revolut, Fineco, buddybank, Banca Progetto, Cherry Bank, facile.it, DefiLlama in parte): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-20",
       "voci": [
@@ -266,20 +282,6 @@ window.PROMO_DATA = {
         "Nessuna promo rimossa.",
         "Siti non raggiungibili oggi (BBVA, Revolut, UniCredit/buddy, Freedom24, Coinbase, Bitvavo, Banca Progetto, Trade Republic, Widiba, facile.it): verifiche fatte con comparatori e documenti ufficiali."
       ]
-    },
-    {
-      "data": "2026-12-01",
-      "voci": [
-        "Nuove: Kraken New Customer Bitcoin Reward (da 5$ a 100$ in BTC estratti a sorte con 100$ di deposito e scambi, link partner, fino al 30 aprile 2027), Deutsche Bank db Time Deposit (3,5% lordo vincolato 6 mesi sulla nuova liquidità, entro il 31 dicembre) e Banca Progetto Conto Progetto (4% lordo dal 1° dicembre 2026 al 30 giugno 2027, verifica media).",
-        "Tinaba VALOREMESE: prorogata al 28 dicembre 2026 secondo il regolamento ufficiale, condizioni invariate.",
-        "Crédit Agricole: il canone gratuito è finito con le richieste del 30 novembre, nessuna proroga trovata; i buoni Amazon restano fino al 12 gennaio 2027.",
-        "Maple syrupUSDC: link aggiornato ad app.maple.finance (syrup.fi dismesso), rendimento circa 5,25%.",
-        "Scadute, nessuna proroga o nuova edizione trovata: BPER cashback, Credem Link (buono Amazon 200€ e cashback 4%, chi ha aperto deve registrarsi al cashback entro il 18 dicembre), XTB azione Enel e Kraken Black Friday (finita oggi alle 15). Restano nella sezione Scadute.",
-        "In scadenza nei prossimi 10 giorni: Webank 2% il 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; CA Auto Bank 3,75% e Tinaba deposito il 9 dicembre; OKX Deposit Bonus il 10 dicembre; BBVA 4%+4% e Webank 100€ Amazon l'11 dicembre.",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Aave e Morpho, con rendimenti nei range indicati).",
-        "Nessuna promo rimossa. Non inserite: Widiba Classic 3,5% (data non confermata, sito non raggiungibile), Banca Ifis Rendimax (tassi ancora 'in attesa di approvazione'), codice Tinaba TINABA2026 (solo un comparatore), CEX.IO (autorizzazione MiCA non verificata).",
-        "Siti non raggiungibili oggi (BBVA, Revolut, UniCredit/buddy, Freedom24, Coinbase, Bitvavo, Banca Progetto, Widiba, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
     }
   ],
   "promo": [
@@ -368,44 +370,44 @@ window.PROMO_DATA = {
     },
     {
       "id": "ing-codice-amico",
-      "nome": "ING Codice Amico: 50€ + 50€",
+      "nome": "ING Codice Amico: 75€ + 75€",
       "provider": "ING",
       "categoria": "conto",
-      "valore": "50€ cashback",
-      "valoreStima": 50,
-      "sintesi": "50€ di cashback a chi apre Conto Corrente Arancio Più con un codice amico entro il 20 dicembre e spende 150€ con carta. 50€ anche a chi invita.",
+      "valore": "75€ cashback",
+      "valoreStima": 75,
+      "sintesi": "75€ di cashback a chi apre Conto Corrente Arancio Più con un codice amico entro il 28 febbraio 2027 e spende 150€ con carta entro il 30 aprile. 75€ anche a chi invita.",
       "facilita": 4,
       "tempo": "15 minuti + 150€ di spese normali",
       "capitale": "150€ di spesa con carta",
       "rischio": "basso",
-      "scadenza": "2026-12-20",
+      "scadenza": "2027-02-28",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-10",
-      "novita": "Corretti i termini dal regolamento ufficiale: possono partecipare anche gli ex clienti (se non hanno chiuso un conto ING dal 1° novembre 2023) e anche chi invita deve spendere 150€ con carta ING entro il 28 febbraio 2027. Importi invariati.",
+      "aggiornata": "2026-12-21",
+      "novita": "Nuova edizione dal 21 dicembre 2026: il bonus sale da 50€ a 75€ (a te e all'amico, fino a 750€ per chi invita), con adesioni fino al 28 febbraio 2027 e spesa di 150€ entro il 30 aprile 2027.",
       "requisiti": [
-        "Aprire il primo Conto Corrente Arancio Più inserendo un Codice Amico entro il 20 dicembre 2026",
-        "Richiedere la carta di debito Mastercard ING e/o la carta di credito Mastercard Gold ING (se di credito va attivata entro il 28 febbraio 2027)",
-        "Spendere almeno 150€ con la carta entro il 28 febbraio 2027"
+        "Richiedere il primo Conto Corrente Arancio (Più o Light) inserendo un Codice Amico tra il 21 dicembre 2026 e il 28 febbraio 2027, e risultare titolare di un Conto Corrente Arancio Più entro il 30 aprile 2027",
+        "Richiedere entro il 28 febbraio 2027 la carta di debito Mastercard ING e/o la carta di credito Mastercard Gold ING (se di credito va attivata entro il 30 aprile 2027); la prepagata non vale",
+        "Spendere almeno 150€ con la carta entro il 30 aprile 2027 (prelievi, giochi e trasferimenti di denaro non contano)"
       ],
       "termini": [
-        "Possono partecipare anche gli ex clienti, purché non abbiano chiuso un conto corrente ING dal 1° novembre 2023 in poi",
-        "Chi invita riceve 50€ per ogni amico idoneo, fino a 10 amici (massimo 500€)",
-        "Anche chi invita deve avere una carta ING e spendere almeno 150€ entro il 28 febbraio 2027 per ricevere il premio",
-        "Il sito ING indica l'iniziativa valida fino al 28 febbraio 2027 (termine per spese e accrediti)",
-        "Il cashback viene accreditato sul conto dopo la verifica dei requisiti",
-        "Valgono solo le aperture da sito o app (non telefono, Hub Arancio o consulenti); bonus accreditato entro il 31 marzo 2027"
+        "Possono partecipare anche gli ex clienti, purché non abbiano chiuso un conto corrente ING dal 1° dicembre 2023 in poi",
+        "Chi invita riceve 75€ per ogni amico idoneo, fino a 10 amici (massimo 750€)",
+        "Anche chi invita deve avere una carta ING e spendere almeno 150€ per ogni amico idoneo entro il 30 aprile 2027 (es. 2 amici = 300€ di spese)",
+        "Valgono solo le aperture da sito, app o agenti in attività finanziaria (non telefono, Hub Arancio o consulenti finanziari)",
+        "Bonus accreditato entro il 30 maggio 2027 come 'Bonus Promozione', dopo la verifica dei requisiti; il conto deve essere ancora attivo",
+        "Cumulabile con altre promo ING in corso, salvo diversa indicazione"
       ],
       "costi": "Canone azzerabile con accredito stipendio o entrate mensili; verifica il canone di Arancio Più nel foglio informativo",
       "referral": {
-        "testo": "50€ a te e 50€ a ogni persona che inviti, fino a 10 amici (500€ in totale).",
-        "valore": "50€ ad amico, max 10"
+        "testo": "75€ a te e 75€ a ogni persona che inviti, fino a 10 amici (750€ in totale).",
+        "valore": "75€ ad amico, max 10"
       },
       "link": "https://www.ing.it/",
-      "fonte": "https://www.ponss.it/codice-amico/banca-ing-italia",
+      "fonte": "https://www.ing.it/includes/download/Invita_i_tuoi_amici_in_ING_2026_Edizione_VII.pdf",
       "verifica": "alta",
-      "note": "Confermato sul regolamento ufficiale 'Invita i tuoi amici in ING – 2026 Edizione VI' (letto il 10 dicembre 2026).",
+      "note": "Confermato sul regolamento ufficiale 'Invita i tuoi amici in ING – 2026 Edizione VII' (validità 21 dicembre 2026 – 30 aprile 2027), letto il 21 dicembre 2026. Sostituisce l'Edizione VI scaduta il 20 dicembre.",
       "profittevole": true,
-      "profitto": "Spendi 150€ in acquisti normali e ricevi 50€ (33%).",
+      "profitto": "Spendi 150€ in acquisti normali e ricevi 75€ (50%).",
       "italia": null
     },
     {
@@ -1873,40 +1875,40 @@ window.PROMO_DATA = {
     },
     {
       "id": "satispay-35",
-      "nome": "Satispay: 35€ di benvenuto con codice",
+      "nome": "Satispay: 20€ di benvenuto con codice CONTO20",
       "provider": "Satispay",
       "categoria": "conto",
-      "valore": "35€ di credito in app",
-      "valoreStima": 35,
-      "sintesi": "35€ di credito Satispay ai nuovi utenti che si registrano con il codice ALBA35 entro il 21 dicembre, impostano il Budget e spendono almeno 5€ in un negozio convenzionato.",
+      "valore": "20€ di credito in app",
+      "valoreStima": 20,
+      "sintesi": "20€ di credito Satispay ai nuovi utenti che si registrano con il codice CONTO20 (indicato sul sito ufficiale), impostano il Budget e fanno la spesa minima richiesta in un negozio convenzionato.",
       "facilita": 5,
       "tempo": "10 minuti",
-      "capitale": "5€ di spesa",
+      "capitale": "piccola spesa (importo minimo indicato in app)",
       "rischio": "basso",
-      "scadenza": "2026-12-21",
+      "scadenza": "2026-12-31",
       "aggiunta": "2026-11-17",
-      "aggiornata": "2026-12-07",
-      "novita": "Sul sito ufficiale Satispay ora compare il codice CONTO20 (20€ di benvenuto); il codice ALBA35 da 35€ risulta solo da comparatori.",
+      "aggiornata": "2026-12-21",
+      "novita": "Il codice ALBA35 da 35€ è scaduto il 21 dicembre: ora vale il codice ufficiale CONTO20, che dà 20€ di benvenuto (programma Welcome valido fino al 31 dicembre 2026).",
       "requisiti": [
         "Non essere mai stato registrato su Satispay",
-        "Inserire il codice ALBA35 durante la registrazione (dopo non si può aggiungere) e completarla entro 2 giorni",
-        "Impostare il Budget nell'app e spendere almeno 5€ in negozi convenzionati (fisici o online) entro 30 giorni"
+        "Inserire il codice CONTO20 durante la registrazione (dopo non si può aggiungere) e completarla entro 2 giorni",
+        "Impostare il Budget nell'app e spendere l'importo minimo indicato in app in negozi convenzionati (fisici o online) entro 30 giorni"
       ],
       "termini": [
         "Il bonus è credito da spendere nei negozi Satispay: non si trasferisce sul conto né si invia ad altri utenti",
-        "Non contano ricariche telefoniche, bollettini, PagoPA, gift card, invii ad amici e investimenti",
-        "Codice valido fino al 21 dicembre 2026 secondo le fonti; il programma Welcome ufficiale vale fino al 31 dicembre 2026",
-        "Importo e codice non sono riportati sulla pagina ufficiale: controlla in app prima di registrarti",
-        "Il sito ufficiale (7 dicembre 2026) pubblicizza il codice CONTO20 con 20€ di benvenuto, senza scadenza indicata: se ALBA35 non funziona in app, usa CONTO20"
+        "Non contano ricariche telefoniche, bollettini, PagoPA, gift card, bollo auto, donazioni, invii ad amici, salvadanai e investimenti",
+        "Il codice ALBA35 da 35€ valeva fino al 21 dicembre 2026 ed è terminato",
+        "Il programma Welcome ufficiale vale fino al 31 dicembre 2026: dopo, il codice può smettere di funzionare (Satispay può anche cambiarlo prima)",
+        "Il sito ufficiale non indica la spesa minima per CONTO20 (con ALBA35 erano 5€): controlla in app prima di registrarti"
       ],
       "costi": "App e conto gratuiti nel piano base",
       "referral": null,
       "link": "https://satispay.com/it-it/",
-      "fonte": "https://www.tuttoandroid.net/news/2026/09/23/satispay-bonus-35-euro-autunno-2026-1173455/",
-      "verifica": "media",
-      "note": "Codice e importo da articoli di siti tecnologici e comparatori (settembre-ottobre 2026), concordi; regolamento ufficiale del programma Welcome: https://satispay.com/en-it/legal-hub/programs/welcome-bonus/ Il 7 dicembre 2026 la home ufficiale satispay.com/it-it mostra 'CONTO20' da 20€; ALBA35 non compare sul sito ufficiale.",
+      "fonte": "https://satispay.com/it-it/",
+      "verifica": "alta",
+      "note": "Il 21 dicembre 2026 la home ufficiale satispay.com/it-it mostra 'Accedi con il codice CONTO20 e ottieni 20€ di benvenuto', senza data di fine; regolamento del programma Welcome (valido fino al 31/12/2026): https://satispay.com/en-it/legal-hub/programs/welcome-bonus/ Nessun nuovo codice da 35€ trovato dopo ALBA35.",
       "profittevole": true,
-      "profitto": "Spendi 5€ e ricevi 35€ di credito da usare nei negozi che accettano Satispay.",
+      "profitto": "Con una piccola spesa ricevi 20€ di credito da usare nei negozi che accettano Satispay.",
       "italia": null
     },
     {
