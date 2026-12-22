@@ -1,6 +1,22 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-21",
+  "aggiornato": "2026-12-22",
   "changelog": [
+    {
+      "data": "2026-12-22",
+      "voci": [
+        "Nuova: Tinaba codice TINABAVIP21 (20€ a chi si registra per la prima volta e ricarica almeno 50€ entro 30 giorni; valido fino al 31 luglio 2027, bonus da usare nei canali indicati dall'app).",
+        "ioinBanca ioinpiù: tassi in calo, il 6 mesi scende dal 4% al 3% lordo e il 12 mesi dal 4,50% al 2,50%.",
+        "BNL Smash cashback 10%: promo prorogata, si può aprire il conto online fino al 31 marzo 2027 (prima era il 15 dicembre 2026). Torna tra le promo attive.",
+        "Morpho: su Ethereum i vault USDC sono tornati intorno al 3,1% (su Base circa 4,8%); valore aggiornato a 'circa 3-5%'.",
+        "Nessuna promo rimossa. Restano nella sezione Scadute (nessuna nuova edizione trovata): BancoPosta PROMOCONTO (finita il 21 dicembre), ING 4% per 12 mesi, BPER cashback, Credem Link cashback, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus, Webank 100€ Amazon, Fideuram Direct buoni Amazon e Findomestic 'L'amicizia ti premia'.",
+        "In scadenza nei prossimi 10 giorni: Fineco CashPark (oggi 22 dicembre, nessuna proroga trovata), Bitpanda Calendario dell'Avvento (24 dicembre), OKX Card cashback (26 dicembre), Tinaba VALOREMESE (28 dicembre), Poste Buono Premium 4 anni (29 dicembre), Findomestic Conto Deposito 3% e Fideuram Direct PAC e Presenta un amico (30 dicembre).",
+        "A fine anno (31 dicembre) scadono anche: Satispay CONTO20, Revolut 20€ e Risparmio 3,5%, Tinaba ROSSOPROFILO, Banco BPM Conto You, Fineco 100 ordini, IBL Porta un amico, Deutsche Bank db Conto Promo e Time Deposit, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo, Bitpanda BYAPANDA26 e Fineco porta titoli.",
+        "Confermate senza variazioni: tutte le altre 84 promo del catalogo.",
+        "Da ricontrollare: HYPE100 (un articolo parla di 60 giorni e di stipendio OPPURE 1.000€ di spese; la scheda segue la pagina ufficiale letta il 16 dicembre, oggi non leggibile); Fineco porta titoli (pagina ufficiale rimossa).",
+        "Non inserite: Guber Banca D102 Social (offerta fissa senza scadenza, non è una promo a tempo), UniCredit 'Un passaparola che vale' (nessun regolamento ufficiale trovato), Scalable Capital 25€, ING cashback su Arancio Più e BPER On Demand (solo un comparatore), Ondo Perps (airdrop solo per chi era già nello snapshot). Nessun nuovo airdrop con date ufficiali.",
+        "Siti non raggiungibili oggi (Revolut, Fineco, BPER, buddybank/UniCredit, Freedom24, Banca Progetto, Cherry Bank, Rendimax, facile.it): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-21",
       "voci": [
@@ -268,19 +284,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky).",
         "Nessuna promo rimossa. Non inserite: Banca Ifis Rendimax (tassi 'in attesa di approvazione'), Bitvavo 25€ (fonti discordanti), illimity Premium 2% (canone 7€ al mese dal 2027), Tyche Bank (fonti discordanti), Robinhood deposit match di novembre (esclude l'Italia).",
         "Siti non raggiungibili oggi (BBVA, Revolut, Findomestic, Bitvavo, Trade Republic, DefiLlama, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-12-02",
-      "voci": [
-        "Crédit Agricole Conto Online: da dicembre il canone è gratis per i primi 9 mesi, poi 2€ al mese azzerabili (under 35, stipendio o pensione, patrimonio da 5.000€ o dossier titoli). Buoni Amazon invariati fino al 12 gennaio 2027.",
-        "Aave USDC: tasso su Ethereum salito a circa 3,8% (Base circa 4,5%, Arbitrum circa 6,2%), sempre nel range indicato.",
-        "Nessuna nuova promo aggiunta: non trovate nuove promo bancarie o di exchange MiCA ben documentate. Non inseriti: Bitvavo 25€ con 100€ di scambi (solo estratti di ricerca, sito non leggibile, possibile conflitto con la promo 'trading gratis fino a 10.000€'), Gate Europe (voucher a posti limitati), airdrop Extended XTEN (solo per chi aveva già punti) e Variational VAR (derivati con leva su piattaforma non autorizzata MiCA), Banca Ifis Rendimax e Widiba (fonti discordanti o assenti).",
-        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link (buono Amazon 200€ e cashback 4%: chi ha aperto deve registrarsi al cashback entro il 18 dicembre), XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute.",
-        "In scadenza nei prossimi 10 giorni: Webank 2% (canone zero) domani 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; CA Auto Bank 3,75%, Tinaba deposito e concorso Revolut buoni Amazon il 9 dicembre; OKX Deposit Bonus il 10 dicembre; BBVA 4%+4% e Webank 100€ Amazon l'11 dicembre.",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky, Morpho e Maple, con rendimenti nei range indicati). Banca Progetto 4% resta a verifica media (sito ufficiale non raggiungibile).",
-        "Nessuna promo rimossa.",
-        "Siti non raggiungibili oggi (BBVA, Revolut, UniCredit/buddy, Freedom24, Coinbase, Bitvavo, Banca Progetto, Trade Republic, Widiba, facile.it): verifiche fatte con comparatori e documenti ufficiali."
       ]
     }
   ],
@@ -615,6 +618,45 @@ window.PROMO_DATA = {
       "note": "Regolamento letto sulla pagina ufficiale Tinaba 'promozioni e regolamenti' (ricontrollato il 10 dicembre 2026). Il regolamento dice che la promo è pensata per i nuovi clienti che arrivano dal Rosso Reward Program, ma tra le condizioni non chiede di farne parte. Banca Profilo può prorogare l'iniziativa.",
       "profittevole": true,
       "profitto": "Ricarichi 50€ che restano tuoi e ricevi 20€, senza spese né stipendio.",
+      "italia": null
+    },
+    {
+      "id": "tinaba-vip21-20",
+      "nome": "Tinaba: 20€ con il codice TINABAVIP21",
+      "provider": "Tinaba (Banca Profilo)",
+      "categoria": "conto",
+      "valore": "20€",
+      "valoreStima": 20,
+      "sintesi": "Registrati per la prima volta su Tinaba con il codice TINABAVIP21, apri il conto Banca Profilo e ricarica almeno 50€ entro 30 giorni: ricevi 20€ di bonus. Valido fino al 31 luglio 2027.",
+      "facilita": 4,
+      "tempo": "15 minuti",
+      "capitale": "50€ di ricarica (restano tuoi)",
+      "rischio": "basso",
+      "scadenza": "2027-07-31",
+      "aggiunta": "2026-12-22",
+      "aggiornata": "2026-12-22",
+      "novita": "",
+      "requisiti": [
+        "Scaricare l'app Tinaba e aprire per la prima volta un conto Banca Profilo",
+        "Inserire il codice TINABAVIP21 durante la prima registrazione",
+        "Ricaricare almeno 50€ entro 30 giorni dall'attivazione del conto",
+        "Tenere il conto attivo fino all'accredito del bonus"
+      ],
+      "termini": [
+        "Bonus fisso di 20€, una sola volta per persona, accreditato nella sezione 'Bonus' dell'app",
+        "Il bonus si usa presso gli esercenti convenzionati indicati nell'app e per le funzioni della sezione 'Operazioni', entro i limiti di tempo indicati nell'app (non è denaro liberamente prelevabile)",
+        "Plafond complessivo 75.000€: la promo può chiudere prima della scadenza",
+        "Esclusi chi ha già chiuso un conto Banca Profilo aperto tramite l'app",
+        "Il codice va inserito in registrazione, quindi in pratica è alternativo agli altri codici di benvenuto (es. ROSSOPROFILO)"
+      ],
+      "costi": "Piano Start 0€",
+      "referral": null,
+      "link": "https://www.tinaba.bancaprofilo.it/",
+      "fonte": "https://tinaba.bancaprofilo.it/promozioni-e-regolamenti-altro",
+      "verifica": "alta",
+      "note": "Regolamento 'Vipdistrict' letto sulla pagina ufficiale Tinaba 'promozioni e regolamenti' il 22 dicembre 2026 (iniziativa partita nel 2022, prorogata più volte, ora fino al 31 luglio 2027). Sulla stessa pagina c'è anche il codice TINABASDA da 10€ con le stesse regole: TINABAVIP21 vale di più.",
+      "profittevole": true,
+      "profitto": "Ricarichi 50€ che restano tuoi e ricevi 20€ senza stipendio né spese; il bonus però va speso nei canali indicati dall'app.",
       "italia": null
     },
     {
@@ -1264,7 +1306,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 4-5% annuo variabile",
+      "valore": "circa 3-5% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1273,8 +1315,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-18",
-      "novita": "I vault USDC su Ethereum sono saliti a circa 4,2% (erano 3,1-3,2%); su Base stabili intorno al 5%.",
+      "aggiornata": "2026-12-22",
+      "novita": "Su Ethereum i vault USDC sono tornati intorno al 3,1% (erano saliti al 4,2%); su Base circa 4,8%.",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1290,9 +1332,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 18 dicembre 2026 su DefiLlama: su Base i vault USDC Steakhouse e Gauntlet circa 5% (media 30 giorni circa 4,6-4,7%); su Ethereum circa 4,2%, ma la media a 30 giorni è ancora circa 3,1%, quindi il rialzo è recente e può rientrare. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 22 dicembre 2026 sui dati DefiLlama: su Ethereum i vault USDC Steakhouse e Gauntlet circa 3,1% (media 30 giorni circa 3%); su Base circa 4,8% (media 30 giorni circa 4,5%). Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 40-50€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-50€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -3017,17 +3059,17 @@ window.PROMO_DATA = {
       "categoria": "conto",
       "valore": "20€/mese per 3 mesi (max 60€)",
       "valoreStima": 60,
-      "sintesi": "Nuovo conto digitale BNL: nei primi 3 mesi ricevi il 10% delle spese con la carta di debito, massimo 20€ ogni 30 giorni se spendi almeno 200€. Adesione entro il 15 dicembre 2026.",
+      "sintesi": "Nuovo conto digitale BNL: nei primi 3 mesi ricevi il 10% delle spese con la carta di debito, massimo 20€ ogni 30 giorni se spendi almeno 200€. Apertura online entro il 31 marzo 2027.",
       "facilita": 3,
       "tempo": "20 minuti online + 3 mesi di spese",
       "capitale": "200€ di spese con carta ogni 30 giorni per 3 periodi (600€ in tutto)",
       "rischio": "basso",
-      "scadenza": "2026-12-15",
+      "scadenza": "2027-03-31",
       "aggiunta": "2026-12-04",
-      "aggiornata": "2026-12-04",
-      "novita": "",
+      "aggiornata": "2026-12-22",
+      "novita": "Promo prorogata: ora si può aprire il conto online fino al 31 marzo 2027 (prima era il 15 dicembre 2026), con sottoscrizione entro il 30 aprile 2027. Cashback invariato.",
       "requisiti": [
-        "Aprire online il Conto BNL Smash con la carta di debito tra il 26 ottobre e il 15 dicembre 2026 (sottoscrizione da completare entro il 15 gennaio 2027)",
+        "Aprire online il Conto BNL Smash con la carta di debito tra il 29 ottobre 2026 e il 31 marzo 2027 (sottoscrizione da completare entro il 30 aprile 2027)",
         "Fare un primo pagamento con la carta entro 30 giorni dall'attivazione del conto",
         "Spendere almeno 200€ con la carta nei 30 giorni dopo il primo pagamento, e così per altri due periodi di 30 giorni"
       ],
@@ -3042,34 +3084,34 @@ window.PROMO_DATA = {
       "link": "https://bnl.it/it/per-te/conti/conto-bnl-smash-promozione-cashback",
       "fonte": "https://bnl.it/bin/plabintegration/pdfdownloadservlet.239741.Z00154.Z00154.051.pdf",
       "verifica": "alta",
-      "note": "Pagina e termini ufficiali BNL 'Cashback 10%', confermati anche da Facile.it (1° dicembre 2026). Nell'esempio del regolamento è scritto 04/01/2026 ma si intende 04/01/2027.",
+      "note": "Termini ufficiali BNL 'Cashback 10%' (versione del 15 dicembre 2026) letti il 22 dicembre 2026. Nell'esempio del regolamento è scritto 04/01/2026 ma si intende 04/01/2027.",
       "profittevole": false,
       "profitto": "Servono 600€ di spese con carta in 3 mesi per ricevere 60€ (10%): conviene solo se sono spese che faresti comunque.",
       "italia": null
     },
     {
       "id": "ioinbanca-ioinpiu-4",
-      "nome": "ioinBanca ioinpiù: 4% a 6 mesi, 4,50% a 12 mesi",
+      "nome": "ioinBanca ioinpiù: 3% a 6 mesi, 2,50% a 12 mesi",
       "provider": "ioinBanca (Banca Popolare del Cassinate)",
       "categoria": "liquidita",
-      "valore": "4% lordo a 6 mesi, 4,50% lordo a 12 mesi",
-      "valoreStima": 74,
-      "sintesi": "Conto deposito online che dà il 4% lordo annuo sulle somme vincolate per 6 mesi e il 4,50% su quelle vincolate per 12 mesi, solo su nuova liquidità. Offerta fino al 31 dicembre 2026 o fino a esaurimento del plafond.",
+      "valore": "3% lordo a 6 mesi, 2,50% lordo a 12 mesi",
+      "valoreStima": 56,
+      "sintesi": "Conto deposito online che dà il 3% lordo annuo sulle somme vincolate per 6 mesi e il 2,50% su quelle vincolate per 12 mesi, solo su nuova liquidità. Offerta fino al 31 dicembre 2026 o fino a esaurimento del plafond.",
       "facilita": 3,
       "tempo": "30 minuti online con SPID o CIE",
       "capitale": "Da 5.000€ a 500.000€ per vincolo, bloccati per 6 o 12 mesi",
       "rischio": "basso",
       "scadenza": "2026-12-31",
       "aggiunta": "2026-12-04",
-      "aggiornata": "2026-12-17",
-      "novita": "Il tasso del vincolo a 12 mesi è salito al 4,50% lordo (era 2,50%). Il 6 mesi resta al 4%.",
+      "aggiornata": "2026-12-22",
+      "novita": "Tassi in calo: il vincolo a 6 mesi scende dal 4% al 3% lordo e quello a 12 mesi dal 4,50% al 2,50%.",
       "requisiti": [
         "Essere nuovo cliente, oppure già cliente consumatore residente in Italia che porta soldi nuovi da un'altra banca (accreditati nei 30 giorni prima del versamento sul deposito)",
         "Aprire il conto deposito ioinpiù online (SPID o CIE) entro il 31 dicembre 2026",
         "Vincolare almeno 5.000€ per 6 mesi"
       ],
       "termini": [
-        "4% lordo annuo sul vincolo a 6 mesi e 4,50% sul vincolo a 12 mesi; 24 e 36 mesi 2,00%",
+        "3% lordo annuo sul vincolo a 6 mesi e 2,50% sul vincolo a 12 mesi; 24 e 36 mesi 2,00%",
         "Interessi pagati alla scadenza, con il 26% di tasse",
         "Lo svincolo anticipato è previsto solo dal 13° mese (con penale del 50% degli interessi): sul vincolo a 6 mesi i soldi restano bloccati",
         "Offerta valida fino a esaurimento del plafond disponibile",
@@ -3080,9 +3122,9 @@ window.PROMO_DATA = {
       "link": "https://www.ioinbanca.it/conto-deposito",
       "fonte": "https://www.ioinbanca.it/conto-deposito",
       "verifica": "alta",
-      "note": "Tassi letti sulla pagina ufficiale il 17 dicembre 2026 (pagina aggiornata il 16 dicembre); i comparatori riportano ancora il vecchio tasso a 12 mesi. Foglio informativo non letto. È una banca diversa da MeglioBanca (Banca Popolare del Frusinate), già in catalogo.",
+      "note": "Tassi letti sulla pagina ufficiale il 22 dicembre 2026 (pagina aggiornata il 21 dicembre): il 4% e il 4,50% non compaiono più. La stessa pagina in un punto parla di tassi 'dal 2,00% fino al 2,50%', in contrasto con la tabella (6 mesi al 3%): controlla il tasso in fase di apertura. Foglio informativo non letto. È una banca diversa da MeglioBanca (Banca Popolare del Frusinate), già in catalogo.",
       "profittevole": false,
-      "profitto": "È un tasso su capitale vincolato: 10.000€ rendono circa 148€ netti in 6 mesi o circa 333€ netti in 12 mesi (prima del bollo); il guadagno dipende dal capitale.",
+      "profitto": "È un tasso su capitale vincolato e ormai nella media: 10.000€ rendono circa 111€ netti in 6 mesi o circa 185€ netti in 12 mesi (prima del bollo).",
       "italia": null
     },
     {
