@@ -1,6 +1,22 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-22",
+  "aggiornato": "2026-12-23",
   "changelog": [
+    {
+      "data": "2026-12-23",
+      "voci": [
+        "Nuova: Trading 212 'Invita un amico' (un'azione da 8€ a 100€, estratta a sorte, a te e a chi ti invita; apri un Conto Invest con il link di un amico entro il 14 gennaio 2027 e versa il minimo entro 10 giorni).",
+        "Aave: il tasso su Ethereum è risalito a circa 3,6% (era circa 3,2%); valore aggiornato a 'circa 3-3,6%'.",
+        "Maple syrupUSDC: depositi a circa 645 milioni di dollari, calo in 30 giorni ora circa -12% (era -15%); rendimento stabile a circa 5%.",
+        "Fineco CashPark 2%: chiusa il 22 dicembre, nessuna proroga trovata: passa nella sezione Scadute.",
+        "Nessuna promo rimossa. Restano nella sezione Scadute (nessuna nuova edizione trovata): Fineco CashPark, BancoPosta PROMOCONTO, ING 4% per 12 mesi, BPER cashback, Credem Link cashback, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus, Webank 100€ Amazon, Fideuram Direct buoni Amazon e Findomestic 'L'amicizia ti premia'.",
+        "In scadenza nei prossimi 10 giorni: Bitpanda Calendario dell'Avvento (24 dicembre), OKX Card cashback (26 dicembre), Tinaba VALOREMESE (28 dicembre), Poste Buono Premium 4 anni (29 dicembre), Findomestic Conto Deposito 3% e Fideuram Direct PAC e Presenta un amico (30 dicembre).",
+        "A fine anno (31 dicembre) scadono anche: Satispay CONTO20, Revolut 20€, SelfyConto (richiesta di apertura), Tinaba ROSSOPROFILO, Banco BPM Conto You, Fineco 100 ordini, IBL Porta un amico, Deutsche Bank db Conto Promo e Time Deposit, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo, Bitpanda BYAPANDA26 e Fineco porta titoli.",
+        "Confermate senza variazioni: tutte le altre 85 promo del catalogo.",
+        "Non inserite: Lightyear (non risulta utilizzabile dall'Italia), airdrop Variational (solo per chi ha già punti Omni, piattaforma di derivati non autorizzata MiCA), Extended e StandX (solo per chi era già nello snapshot), N26 (importi non pubblicati), isybank (buono Amazon non presente sul sito ufficiale).",
+        "Da ricontrollare: Crédit Agricole (il sito ufficiale oggi non mostra i dettagli su canone gratuito e 4% del deposito); Fineco porta titoli (pagina ufficiale rimossa).",
+        "Siti non raggiungibili oggi (BBVA, Revolut, Fineco, Widiba, buddybank/UniCredit, Banca Progetto, Cherry Bank, Rendimax, Coinbase, Freedom24, facile.it; pagine Tinaba vuote): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-22",
       "voci": [
@@ -271,20 +287,6 @@ window.PROMO_DATA = {
         "Non inserite: Kraken Holiday Sweepstakes (estrazione di un solo premio da 500.000€ in BTC), OKX bonus deposito USDT di dicembre (nessun regolamento ufficiale), isybank isyPrime cointestato (solo sconto sul canone), Credem Conto Deposito Più e illimity (fonti discordanti), ViViBanca (regolamento del 2025).",
         "Siti non raggiungibili oggi (BBVA, Revolut, Findomestic, buddybank, Freedom24, Banca Progetto, Bitvavo, facile.it): verifiche fatte con comparatori e documenti ufficiali."
       ]
-    },
-    {
-      "data": "2026-12-03",
-      "voci": [
-        "Nuove: Bitpanda codice BYAPANDA26 (3% del primo trasferimento di crypto da un altro exchange, massimo 1.000€ in EURCV, solo nuovi clienti, primi 1.000 partecipanti, fino al 31 dicembre) e Banca AideXa X Risparmio ProntoSmart (fino al 3,9% lordo a 12 mesi, verifica media per un dato netto che non torna).",
-        "Credem Link: partita la nuova edizione 'Dicembre 2026' con codice INVERNO. Buono Amazon da 200€ aprendo il conto dal 3 dicembre 2026 al 28 gennaio 2027 e facendo almeno 2 cose su 3 entro il 31 marzo 2027 (1.000€ di spese con carta, stipendio, PAC da 50€ al mese).",
-        "Banca Progetto 4%: confermato sul sito ufficiale, vale anche per i già clienti; verifica alzata ad alta.",
-        "DeFi: Aave USDC su Arbitrum sceso a circa 4,1% (Ethereum circa 3,6%, Base circa 4,5%); Morpho salito a circa 3,5% su Ethereum e fino a 4,35% su Base; Maple syrupUSDC sceso a circa 4,9%.",
-        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4% (chi ha aperto deve registrarsi al cashback entro il 18 dicembre), XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute.",
-        "In scadenza nei prossimi 10 giorni: Webank 2% (canone zero) e canone gratis online di Banco BPM Conto You oggi 3 dicembre; punti extra xStocks con Solflare il 4 dicembre; CA Auto Bank 3,75%, Tinaba deposito e concorso Revolut buoni Amazon il 9 dicembre; OKX Deposit Bonus il 10 dicembre; BBVA 4%+4% e Webank 100€ Amazon l'11 dicembre.",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e DeFi Sky).",
-        "Nessuna promo rimossa. Non inserite: Banca Ifis Rendimax (tassi 'in attesa di approvazione'), Bitvavo 25€ (fonti discordanti), illimity Premium 2% (canone 7€ al mese dal 2027), Tyche Bank (fonti discordanti), Robinhood deposit match di novembre (esclude l'Italia).",
-        "Siti non raggiungibili oggi (BBVA, Revolut, Findomestic, Bitvavo, Trade Republic, DefiLlama, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
     }
   ],
   "promo": [
@@ -323,7 +325,7 @@ window.PROMO_DATA = {
       "link": "https://www.bbva.it/",
       "fonte": "https://www.ponss.it/codice-amico/bbva",
       "verifica": "media",
-      "note": "Nuova edizione confermata da due comparatori (ponss.it aggiornato l'11 dicembre 2026 e qualebanca.com, ricontrollato il 15 dicembre); il sito ufficiale BBVA non era raggiungibile (errore 403). Data di inizio da verificare sul sito BBVA.",
+      "note": "Nuova edizione confermata da comparatori (ponss.it aggiornato l'11 dicembre 2026, qualebanca.com e risparmioggi.it del 16 dicembre); il sito ufficiale BBVA non era raggiungibile (errore 403). Secondo risparmioggi.it la promo è partita l'11 dicembre 2026.",
       "profittevole": true,
       "profitto": "Nessuna spesa obbligatoria: 4,25% sulla giacenza, 4,25% sulle spese che faresti comunque e 20€ per ogni amico.",
       "italia": null
@@ -1268,7 +1270,7 @@ window.PROMO_DATA = {
       "nome": "Aave: prestito di USDC",
       "provider": "Aave",
       "categoria": "defi",
-      "valore": "circa 3,2-3,4% annuo variabile",
+      "valore": "circa 3-3,6% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Depositi USDC nel più grande protocollo di lending e ricevi interessi variabili, prelevabili quando vuoi.",
       "facilita": 3,
@@ -1277,8 +1279,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-18",
-      "novita": "Tasso su Ethereum sceso a circa 3,2% (era 3,3%).",
+      "aggiornata": "2026-12-23",
+      "novita": "Tasso su Ethereum risalito a circa 3,6% (era circa 3,2%); su Base circa 3,5%, su Arbitrum circa 3,1%.",
       "requisiti": [
         "Wallet con USDC su una rete supportata (Base, Arbitrum, Ethereum)",
         "Collegare il wallet all'app Aave e fare Supply"
@@ -1293,9 +1295,9 @@ window.PROMO_DATA = {
       "link": "https://app.aave.com/",
       "fonte": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
       "verifica": "media",
-      "note": "Tasso rilevato il 18 dicembre 2026 su DefiLlama: Ethereum circa 3,2% (media 30 giorni circa 3,2%). Il 17 dicembre Base era circa 3,4% e Arbitrum circa 3,3%. Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
+      "note": "Tassi rilevati il 23 dicembre 2026 tramite DefiLlama: Ethereum circa 3,6% (media 30 giorni circa 3,2%), Base circa 3,5%, Arbitrum circa 3,1%. Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 32-34€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-36€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -2009,16 +2011,16 @@ window.PROMO_DATA = {
       "rischio": "alto",
       "scadenza": null,
       "aggiunta": "2026-11-16",
-      "aggiornata": "2026-12-19",
-      "novita": "Corretto il dato sui depositi: circa 645 milioni di dollari, -15% in 30 giorni (non 611 milioni e -30%). Rendimento a 30 giorni stabile a circa 5,0%.",
+      "aggiornata": "2026-12-23",
+      "novita": "Depositi stabili a circa 645 milioni di dollari: il calo in 30 giorni ora è circa -12% (era -15%). Rendimento a 30 giorni circa 5,0%.",
       "requisiti": [
         "Wallet self-custody con USDC",
         "Collegare il wallet all'app Maple (app.maple.finance) e depositare"
       ],
       "termini": [
-        "Rendimento variabile: al 19 dicembre 2026 circa 5,0% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
+        "Rendimento variabile: al 23 dicembre 2026 circa 5,0% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
         "Rischio di credito: se i prestiti a istituzioni non vengono restituiti si può perdere capitale",
-        "Nel 2026 i depositi totali in syrupUSDC sono calati: circa 645 milioni di dollari al 19 dicembre, circa -15% in 30 giorni secondo RWA.xyz",
+        "Nel 2026 i depositi totali in syrupUSDC sono calati: circa 645 milioni di dollari al 23 dicembre, circa -12% in 30 giorni secondo RWA.xyz",
         "A novembre 2026 il cofondatore e presidente Joe Flanagan ha lasciato Maple per divergenze sulla strategia; anche il COO lascia dal 27 novembre (Cointelegraph, post ufficiale Maple)",
         "Rischio smart contract, di ancoraggio della stablecoin e di cambio euro/dollaro",
         "Il prelievo può richiedere tempo se la liquidità è scarsa"
@@ -2028,7 +2030,7 @@ window.PROMO_DATA = {
       "link": "https://app.maple.finance/",
       "fonte": "https://app.rwa.xyz/assets/syrupUSDC",
       "verifica": "media",
-      "note": "Rendimento da aggregatore (RWA.xyz, 19 dicembre 2026): 30 giorni 5,00%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
+      "note": "Rendimento da aggregatore (RWA.xyz, 23 dicembre 2026): 30 giorni 4,96%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
       "profittevole": false,
       "profitto": "Rende in proporzione al capitale (su 1.000€ circa 45-60€ l'anno) con rischio di credito e tecnico.",
       "italia": {
@@ -3800,6 +3802,48 @@ window.PROMO_DATA = {
       "note": "Tassi letti sulla pagina ufficiale il 20 dicembre 2026 (rendimax.it e bancaifis.it ora rimandano al sito illimity.bancaifis.it). La pagina non indica una scadenza.",
       "profittevole": false,
       "profitto": "Capitale bloccato 12 mesi: 10.000€ rendono circa 296€ netti, meno circa 20€ di bollo.",
+      "italia": null
+    },
+    {
+      "id": "trading212-invita-amico-azione",
+      "nome": "Trading 212: un'azione da 8€ a 100€ con l'invito di un amico",
+      "provider": "Trading 212 (Trading 212 Markets Ltd / Trading 212 EU GmbH)",
+      "categoria": "conto",
+      "valore": "1 azione da 8€ a 100€ (a sorte)",
+      "valoreStima": 10,
+      "sintesi": "Chi apre un Conto Invest Trading 212 con il link o l'ID di un amico entro il 14 gennaio 2027 e versa l'importo minimo riceve un'azione (anche frazionaria) di valore tra 8€ e 100€; la riceve anche chi invita.",
+      "facilita": 4,
+      "tempo": "20 minuti più il versamento",
+      "capitale": "L'importo minimo di versamento (circa 10€ secondo i comparatori)",
+      "rischio": "medio",
+      "scadenza": "2027-01-14",
+      "aggiunta": "2026-12-23",
+      "aggiornata": "2026-12-23",
+      "novita": "",
+      "requisiti": [
+        "Essere nuovo cliente: mai avuto un conto Trading 212 né ricevuto premi da altre promo Trading 212",
+        "Aprire un Conto Invest (non CFD né Crypto) con il link o l'ID affiliato di un cliente, tra il 15 dicembre 2026 e il 14 gennaio 2027",
+        "Versare almeno l'importo minimo indicato nella pagina 'Termini e commissioni' entro 10 giorni dall'apertura"
+      ],
+      "termini": [
+        "Il valore dell'azione è estratto a sorte tra 8€ e 100€: quelle di valore alto escono più di rado",
+        "Il premio arriva entro 3 giorni lavorativi ed è bloccato per 30 giorni (non si può prelevare il suo valore)",
+        "Trading 212 può revocare il premio in caso di abusi e può modificare o chiudere la promo in qualsiasi momento",
+        "Chi invita riceve il premio per al massimo 5 amici; i link affiliati sono dati solo ad alcuni clienti",
+        "L'Italia è espressamente tra i Paesi ammessi; il regolamento ufficiale vale in inglese, la versione italiana è indicativa",
+        "L'azione può perdere valore (rischio di mercato)"
+      ],
+      "costi": "Apertura e Conto Invest senza canone; eventuali costi di cambio valuta e tasse sulle azioni",
+      "referral": {
+        "testo": "Dopo l'apertura, se Trading 212 ti assegna un link affiliato, ricevi un'azione per ogni amico che apre e versa (massimo 5).",
+        "valore": "1 azione ad amico, max 5"
+      },
+      "link": "https://www.trading212.com/",
+      "fonte": "https://www.trading212.com/legal-documentation/invite-a-friend/First-Deposit_IT.pdf",
+      "verifica": "alta",
+      "note": "Regolamento ufficiale 'Termini di Invita un amico' letto il 23 dicembre 2026 (periodo 15/12/2026 - 14/01/2027). L'importo minimo di versamento non è scritto nel regolamento: i comparatori qualebroker.com e investingintheweb.com indicano 10€. Serve un link o ID di un cliente esistente: il sito non ne pubblica di propri.",
+      "profittevole": true,
+      "profitto": "Versi pochi euro che restano tuoi e ricevi un'azione da almeno 8€: guadagno piccolo ma quasi certo.",
       "italia": null
     }
   ],
