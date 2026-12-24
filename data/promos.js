@@ -1,6 +1,24 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-23",
+  "aggiornato": "2026-12-24",
   "changelog": [
+    {
+      "data": "2026-12-24",
+      "voci": [
+        "Nuova: Scalable Capital deposito vincolato 4,50% lordo per 4 mesi fino a 100.000€ (serve l'abbonamento PRIME+ da 4,99€ al mese).",
+        "Deutsche Bank db Conto Promo 3,5%: prorogata, il conto si può aprire fino al 28 febbraio 2027 (prima 31 dicembre 2026).",
+        "Deutsche Bank db Time Deposit 3,5% a 6 mesi: prorogato, si può attivare fino al 28 febbraio 2027 (prima 31 dicembre 2026).",
+        "Maple syrupUSDC: depositi stabili a circa 643 milioni di dollari, calo in 30 giorni ora circa -2% (era -12%); rendimento circa 4,9%.",
+        "Tyche Bank ContoTe: nuovo foglio informativo del 23 dicembre 2026 con tassi invariati (4% da 6 a 24 mesi); aggiornato il link alla fonte.",
+        "Esclusi: Bitget EU ha ottenuto l'autorizzazione MiCA in Austria (18 dicembre 2026), ma in Italia non è ancora operativo: resta tra gli esclusi per ora.",
+        "Nessuna promo rimossa. Restano nella sezione Scadute (nessuna nuova edizione trovata): ING 4% per 12 mesi, Fineco CashPark, BancoPosta PROMOCONTO, BPER cashback, Credem Link cashback, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus, Webank 100€ Amazon, Fideuram Direct buoni Amazon e Findomestic 'L'amicizia ti premia'. XTB e Credem Link cashback verranno rimosse dal 31 dicembre.",
+        "In scadenza nei prossimi 10 giorni: Bitpanda Calendario dell'Avvento (oggi 24 dicembre), OKX Card cashback (26 dicembre), Tinaba VALOREMESE (28 dicembre), Poste Buono Premium 4 anni (29 dicembre), Findomestic Conto Deposito 3% e Fideuram Direct PAC e Presenta un amico (30 dicembre).",
+        "A fine anno (31 dicembre) scadono anche: Satispay CONTO20, Revolut 20€, SelfyConto (richiesta di apertura), Tinaba ROSSOPROFILO, Banco BPM Conto You, Fineco 100 ordini, IBL Porta un amico, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo, Bitpanda BYAPANDA26 e Fineco porta titoli.",
+        "Confermate senza variazioni: tutte le altre 85 promo del catalogo. Crédit Agricole: la pagina ufficiale oggi conferma di nuovo tutte le condizioni (codice VISA, richiesta entro il 12 gennaio 2027, canone zero 9 mesi, deposito al 4% per 6 mesi).",
+        "Da ricontrollare: Bit2Me (un sito di codici indica come scadenza il 25 dicembre, il sito ufficiale non mette date); HYPE100 (un articolo parla di 60 giorni invece di 90); Fineco porta titoli (pagina ufficiale rimossa); Airdrop Grass: il ritiro della fase 2 risulta aperto fino al 22 gennaio 2027 (solo fonti non ufficiali).",
+        "Non inserite: Guber Banca D102 Social (offerta fissa senza scadenza), UniCredit 'Un passaparola che vale' (solo un forum, regolamento non leggibile), voucher commissioni Kraken (nessun valore in denaro), nuovo cashback BPER Light (solo un comparatore confuso). Nessun nuovo bonus exchange MiCA o airdrop con date ufficiali.",
+        "Siti non raggiungibili oggi (Revolut, Fineco, Freedom24, buddybank/UniCredit, Banca Progetto, Cherry Bank, Rendimax, Bitvavo, facile.it, aziendabanca): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-23",
       "voci": [
@@ -271,21 +289,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e Sky sUSDS).",
         "Non inserite: Scalable Capital 2,60% (tasso ordinario variabile, non una promo), BBVA 'Doppio 3%' (edizione di Natale 2025), ING cashback fino a 500€ (edizione 2025), airdrop già chiusi a snapshot passati (Zest, StandX, Midnight e altri).",
         "Siti non raggiungibili oggi (Banca Progetto, buddybank, Revolut, Bitvavo, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-12-04",
-      "voci": [
-        "Nuove: BNL Smash (10% di cashback sulle spese con carta, fino a 60€ in 3 mesi, apertura entro il 15 dicembre), ioinBanca ioinpiù (4% lordo con vincolo a 6 mesi, solo nuova liquidità, entro il 31 dicembre) e Fineco 'Porta titoli' (buono Amazon da 150€ in su trasferendo almeno 100.000€ di titoli entro il 31 dicembre).",
-        "Webank 2%: promo rinnovata. Conto a canone zero per chi lo richiede entro il 3 febbraio 2027 e 2% lordo fino al 30 aprile 2027 (prima 31 marzo). Aggiornata anche la scheda Webank 100€ Amazon (canone zero prorogato).",
-        "AideXa ha abbassato i tassi dal 3 dicembre: Cedola 3,70% (era 4%), Libero 3,55% ma fino al 31 marzo 2028 (era 3,65% fino a fine 2027), ProntoSmart fino al 3,6% (era 3,9%, ora verifica alta e segnalato il rinnovo automatico a tasso basso).",
-        "Banco BPM Conto You: finita il 3 dicembre la finestra del canone gratis online; il buono Amazon da 100€ resta valido fino al 31 dicembre.",
-        "xStocks: terminato il 4 dicembre il bonus punti con Solflare, nessuna proroga. DeFi: Morpho su Ethereum sceso a circa 2,7-3,4% (range ora 2,7-4,5%); Aave USDC su Arbitrum risalito a circa 6,1%, Ethereum 3,5%, Base 4%.",
-        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute. Nessuna promo rimossa.",
-        "In scadenza nei prossimi 10 giorni: CA Auto Bank 3,75% (il conto deposito collegato fino al 15 dicembre), Tinaba deposito e concorso Revolut buoni Amazon il 9 dicembre; OKX Deposit Bonus il 10 dicembre; BBVA 4%+4% e Webank 100€ Amazon l'11 dicembre.",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e DeFi Sky e Maple).",
-        "Non inserite: Kraken Holiday Sweepstakes (estrazione di un solo premio da 500.000€ in BTC), OKX bonus deposito USDT di dicembre (nessun regolamento ufficiale), isybank isyPrime cointestato (solo sconto sul canone), Credem Conto Deposito Più e illimity (fonti discordanti), ViViBanca (regolamento del 2025).",
-        "Siti non raggiungibili oggi (BBVA, Revolut, Findomestic, buddybank, Freedom24, Banca Progetto, Bitvavo, facile.it): verifiche fatte con comparatori e documenti ufficiali."
       ]
     }
   ],
@@ -2011,16 +2014,16 @@ window.PROMO_DATA = {
       "rischio": "alto",
       "scadenza": null,
       "aggiunta": "2026-11-16",
-      "aggiornata": "2026-12-23",
-      "novita": "Depositi stabili a circa 645 milioni di dollari: il calo in 30 giorni ora è circa -12% (era -15%). Rendimento a 30 giorni circa 5,0%.",
+      "aggiornata": "2026-12-24",
+      "novita": "Depositi stabili a circa 643 milioni di dollari: il calo in 30 giorni ora è solo circa -2% (era -12%). Rendimento a 30 giorni circa 4,9%.",
       "requisiti": [
         "Wallet self-custody con USDC",
         "Collegare il wallet all'app Maple (app.maple.finance) e depositare"
       ],
       "termini": [
-        "Rendimento variabile: al 23 dicembre 2026 circa 5,0% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
+        "Rendimento variabile: al 24 dicembre 2026 circa 4,9% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
         "Rischio di credito: se i prestiti a istituzioni non vengono restituiti si può perdere capitale",
-        "Nel 2026 i depositi totali in syrupUSDC sono calati: circa 645 milioni di dollari al 23 dicembre, circa -12% in 30 giorni secondo RWA.xyz",
+        "Nel 2026 i depositi totali in syrupUSDC sono calati: circa 643 milioni di dollari al 24 dicembre, circa -2% in 30 giorni secondo RWA.xyz (il calo più forte è avvenuto nei mesi precedenti)",
         "A novembre 2026 il cofondatore e presidente Joe Flanagan ha lasciato Maple per divergenze sulla strategia; anche il COO lascia dal 27 novembre (Cointelegraph, post ufficiale Maple)",
         "Rischio smart contract, di ancoraggio della stablecoin e di cambio euro/dollaro",
         "Il prelievo può richiedere tempo se la liquidità è scarsa"
@@ -2030,7 +2033,7 @@ window.PROMO_DATA = {
       "link": "https://app.maple.finance/",
       "fonte": "https://app.rwa.xyz/assets/syrupUSDC",
       "verifica": "media",
-      "note": "Rendimento da aggregatore (RWA.xyz, 23 dicembre 2026): 30 giorni 4,96%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
+      "note": "Rendimento da aggregatore (RWA.xyz, 24 dicembre 2026): 30 giorni 4,94%, 1 anno 4,91%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
       "profittevole": false,
       "profitto": "Rende in proporzione al capitale (su 1.000€ circa 45-60€ l'anno) con rischio di credito e tecnico.",
       "italia": {
@@ -2198,18 +2201,18 @@ window.PROMO_DATA = {
       "categoria": "liquidita",
       "valore": "3,5% lordo fino al 31 maggio 2027",
       "valoreStima": 0,
-      "sintesi": "Conto corrente per nuovi clienti che paga il 3,5% lordo sui soldi lasciati sul conto fino al 31 maggio 2027, senza vincoli e senza obbligo di stipendio. Il conto va aperto entro il 31 dicembre 2026.",
+      "sintesi": "Conto corrente per nuovi clienti che paga il 3,5% lordo sui soldi lasciati sul conto fino al 31 maggio 2027, senza vincoli e senza obbligo di stipendio. Il conto va aperto entro il 28 febbraio 2027.",
       "facilita": 3,
       "tempo": "20 minuti (apertura online, versione Digital)",
       "capitale": "Nessun minimo; interessi promozionali fino a 500.000€",
       "rischio": "basso",
-      "scadenza": "2026-12-31",
+      "scadenza": "2027-02-28",
       "aggiunta": "2026-11-20",
-      "aggiornata": "2026-11-20",
-      "novita": "",
+      "aggiornata": "2026-12-24",
+      "novita": "Promo prorogata: il conto si può aprire fino al 28 febbraio 2027 (prima era il 31 dicembre 2026). Tasso invariato: 3,5% fino al 31 maggio 2027.",
       "requisiti": [
         "Essere un nuovo cliente consumatore: non avere già, nemmeno cointestati, un conto corrente, db contocarta o db Conto Deposito in Deutsche Bank",
-        "Aprire db Conto Promo (Digital online oppure Classic in filiale) entro il 31 dicembre 2026"
+        "Aprire db Conto Promo (Digital online oppure Classic in filiale) entro il 28 febbraio 2027"
       ],
       "termini": [
         "Il 3,5% annuo lordo vale sulla giacenza fino a 500.000€ e fino al 31 maggio 2027; la parte oltre i 500.000€ prende lo 0%",
@@ -2223,7 +2226,7 @@ window.PROMO_DATA = {
       "link": "https://www.gruppodb.com/db-conto-promo/",
       "fonte": "https://www.gruppodb.com/db-conto-promo/",
       "verifica": "alta",
-      "note": "Alcuni comparatori riportano ancora una versione precedente (3% fino al 31 gennaio 2027): fa fede la pagina ufficiale. Per il canone dopo il 6° mese conviene controllare anche il foglio informativo.",
+      "note": "Proroga letta sulla pagina ufficiale Deutsche Bank il 24 dicembre 2026. Alcuni comparatori riportano ancora una versione precedente (3% fino al 31 gennaio 2027): fa fede la pagina ufficiale. Per il canone dopo il 6° mese conviene controllare anche il foglio informativo.",
       "profittevole": false,
       "profitto": "È un tasso sul capitale: con 10.000€ fino a fine maggio 2027 sono circa 190€ netti, ma bisogna lasciare i soldi sul conto.",
       "italia": null
@@ -2861,19 +2864,19 @@ window.PROMO_DATA = {
       "categoria": "liquidita",
       "valore": "3,5% lordo fisso per 6 mesi",
       "valoreStima": 0,
-      "sintesi": "Vincolo promozionale di 6 mesi al 3,5% lordo sulla nuova liquidità versata nel db Conto Deposito, da 3.000€ a 500.000€, attivabile fino al 31 dicembre 2026.",
+      "sintesi": "Vincolo promozionale di 6 mesi al 3,5% lordo sulla nuova liquidità versata nel db Conto Deposito, da 3.000€ a 500.000€, attivabile fino al 28 febbraio 2027.",
       "facilita": 3,
       "tempo": "20 minuti + bonifico",
       "capitale": "Da 3.000€ a 500.000€ per vincolo, bloccati 6 mesi",
       "rischio": "basso",
-      "scadenza": "2026-12-31",
+      "scadenza": "2027-02-28",
       "aggiunta": "2026-12-01",
-      "aggiornata": "2026-12-01",
-      "novita": "",
+      "aggiornata": "2026-12-24",
+      "novita": "Promo prorogata: il vincolo al 3,5% per 6 mesi si può attivare fino al 28 febbraio 2027 (prima era il 31 dicembre 2026). Condizioni invariate.",
       "requisiti": [
         "Essere cliente consumatore titolare di un db Conto Deposito",
         "Portare nuova liquidità con bonifico da altre banche (o da conti Deutsche Bank non intestati a te) direttamente sull'IBAN del Conto Deposito",
-        "Attivare il db Time Deposit promozionale entro il 31 dicembre 2026"
+        "Attivare il db Time Deposit promozionale entro il 28 febbraio 2027"
       ],
       "termini": [
         "3,5% annuo lordo fisso per 6 mesi; sugli interessi si paga la ritenuta del 26%",
@@ -2887,7 +2890,7 @@ window.PROMO_DATA = {
       "link": "https://www.gruppodb.com/db-conto-deposito/",
       "fonte": "https://www.gruppodb.com/db-conto-deposito/",
       "verifica": "alta",
-      "note": "Condizioni lette sulla pagina ufficiale Deutsche Bank il 1° dicembre 2026. La campagna sembra attiva da alcuni mesi.",
+      "note": "Condizioni lette sulla pagina ufficiale Deutsche Bank il 1° dicembre 2026; proroga al 28 febbraio 2027 letta sulla stessa pagina il 24 dicembre 2026. I comparatori non riportano ancora la proroga.",
       "profittevole": false,
       "profitto": "È un tasso su capitale vincolato: con 10.000€ per 6 mesi sono circa 130€ netti.",
       "italia": null
@@ -3432,9 +3435,9 @@ window.PROMO_DATA = {
       "costi": "Nessuna spesa di apertura o gestione; imposta di bollo 0,20% a carico della banca",
       "referral": null,
       "link": "https://www.contote.it/",
-      "fonte": "https://cdn.prod.website-files.com/673b2a61a2cf856a2b669368/6afb0bd4fe7b3160f21b420a_Foglio%20Informativo%20ContoTe_17.11.2026.pdf",
+      "fonte": "https://cdn.prod.website-files.com/673b2a61a2cf856a2b669368/6b28e94fe602d94d3e4b86bf_Foglio%20Informativo%20ContoTe_23.12.2026.pdf",
       "verifica": "alta",
-      "note": "Tassi letti sul foglio informativo ufficiale ContoTe del 17 novembre 2026. Alcuni comparatori riportano ancora il vecchio 3,50% a 12 mesi. Nessuna data di fine indicata.",
+      "note": "Tassi confermati sul nuovo foglio informativo ufficiale ContoTe del 23 dicembre 2026 (uguali al precedente del 17 novembre). Importo massimo vincolabile 1.000.000€; imposta di bollo a carico della banca. Nessuna data di fine indicata.",
       "profittevole": false,
       "profitto": "Tasso su capitale vincolato: su 10.000€ per 12 mesi circa 296€ netti, ma i soldi restano bloccati fino a scadenza.",
       "italia": null
@@ -3845,6 +3848,45 @@ window.PROMO_DATA = {
       "profittevole": true,
       "profitto": "Versi pochi euro che restano tuoi e ricevi un'azione da almeno 8€: guadagno piccolo ma quasi certo.",
       "italia": null
+    },
+    {
+      "id": "scalable-vincolato-4-mesi-4-5",
+      "nome": "Scalable Capital: deposito vincolato 4,50% per 4 mesi (con PRIME+)",
+      "provider": "Scalable Capital",
+      "categoria": "liquidita",
+      "valore": "4,50% lordo per 4 mesi (fino a 100.000€)",
+      "valoreStima": 0,
+      "sintesi": "Deposito vincolato di Scalable Capital: 4,50% annuo lordo fisso per 4 mesi fino a 100.000€, ma solo con l'abbonamento PRIME+ da 4,99€ al mese.",
+      "facilita": 3,
+      "tempo": "20 minuti + riconoscimento online",
+      "capitale": "Da 1€ a 100.000€ vincolati per 4 mesi",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-12-24",
+      "aggiornata": "2026-12-24",
+      "novita": "",
+      "requisiti": [
+        "Avere un conto Scalable Capital",
+        "Attivare l'abbonamento PRIME+ (4,99€ al mese)",
+        "Scegliere il vincolo a 4 mesi e versare da 1€ fino a 100.000€"
+      ],
+      "termini": [
+        "Il 4,50% vale solo per il vincolo a 4 mesi con PRIME+; sopra i 100.000€ quel vincolo non si applica",
+        "Senza PRIME+ i vincoli rendono meno: 2,75% a 6 mesi, 3% a 12 mesi, 3,25% a 24 mesi (lordi)",
+        "Una volta iniziato il vincolo non si può prelevare prima della scadenza (si può annullare solo prima che inizi)",
+        "La liquidità è depositata presso una o più banche partner, con garanzia legale fino a 100.000€ per banca",
+        "Il costo di PRIME+ riduce il guadagno: con importi piccoli non conviene",
+        "La pagina non indica una data di fine dell'offerta: Scalable può cambiarla. Controlla nel foglio informativo tasse e imposta di bollo"
+      ],
+      "costi": "PRIME+ 4,99€ al mese; vincoli a 6, 12 e 24 mesi senza costi",
+      "referral": null,
+      "link": "https://it.scalable.capital/conto-deposito-vincolato",
+      "fonte": "https://it.scalable.capital/conto-deposito-vincolato",
+      "verifica": "alta",
+      "note": "Condizioni lette sulla pagina ufficiale il 24 dicembre 2026. La pagina non dice se l'offerta è riservata ai nuovi clienti né quali sono le banche partner.",
+      "profittevole": false,
+      "profitto": "È un tasso su capitale vincolato: su 10.000€ per 4 mesi sono circa 150€ lordi (circa 111€ netti), meno circa 20€ di PRIME+.",
+      "italia": null
     }
   ],
   "esclusi": [
@@ -3870,7 +3912,7 @@ window.PROMO_DATA = {
     },
     {
       "nome": "Bitget, MEXC",
-      "motivo": "Non risultano tra i fornitori autorizzati nelle fonti consultate: da evitare finché non compaiono nel registro ESMA."
+      "motivo": "Bitget: il 18 dicembre 2026 Bitget EU GmbH ha ottenuto l'autorizzazione MiCA in Austria (FMA) e ha notificato anche l'Italia, ma secondo il registro ESMA il servizio non è ancora operativo e non c'è una data di lancio: da riconsiderare quando parte. MEXC: non risulta tra i fornitori autorizzati MiCA."
     }
   ]
 };
