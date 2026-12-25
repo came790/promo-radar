@@ -1,6 +1,25 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-24",
+  "aggiornato": "2026-12-25",
   "changelog": [
+    {
+      "data": "2026-12-25",
+      "voci": [
+        "Nuova: ViViBanca ViViconto, conto a canone zero con 3,25% lordo sul saldo libero secondo il sito ufficiale (verifica bassa: i comparatori riportano tassi diversi, controlla il foglio informativo).",
+        "BCE: dal 23 dicembre 2026 il tasso sui depositi sale al 2,75% (era 2,5%). Trade Republic: il tasso base (oltre i 20.000€ e per i vecchi clienti) sale quindi al 2,75%; il 4% promozionale resta.",
+        "Satispay CONTO20: il regolamento del programma Welcome è prorogato al 30 giugno 2027 (prima 31 dicembre 2026).",
+        "OKX bonus di benvenuto: l'offerta principale ora è fino a 150€ in voucher per contratti perpetui (50€ con 100€ di deposito, 100€ con 200€ di scambi); gli scaglioni fino a 400€ erano di agosto 2026.",
+        "Coinbase: un comparatore indica anche 15€ in BTC dopo il primo scambio fino al 31 dicembre 2026 (non confermato sul sito ufficiale).",
+        "Young Platform: chiarito il limite dell'Invita amici, massimo 10 amici (100€ di crediti).",
+        "Morpho: su Base i vault USDC scendono a circa 4,3% (erano 4,8%). Maple syrupUSDC: depositi a circa 641 milioni di dollari, ora in crescita (+4,5% in 30 giorni), rendimento circa 4,9%.",
+        "Scadute ieri o in questi giorni, senza nuova edizione: Bitpanda Calendario dell'Avvento (24 dicembre). Restano nella sezione Scadute anche ING 4% per 12 mesi, Fineco CashPark, BancoPosta PROMOCONTO, BPER cashback, Credem Link cashback, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus, Webank 100€ Amazon, Fideuram Direct buoni Amazon e Findomestic 'L'amicizia ti premia'. Nessuna promo rimossa oggi; XTB, BPER e Credem Link cashback verranno rimosse dal 31 dicembre.",
+        "In scadenza nei prossimi 10 giorni: OKX Card cashback (26 dicembre), Tinaba VALOREMESE (28 dicembre), Poste Buono Premium 4 anni (29 dicembre), Findomestic Conto Deposito 3% e Fideuram Direct PAC e Presenta un amico (30 dicembre), Kraken Holiday Sweepstakes (7 gennaio), SelfyConto (adesione entro il 31 dicembre, attivazione entro l'8 gennaio), Findomestic 150€ Amazon (11 gennaio).",
+        "A fine anno (31 dicembre) scadono: Revolut 20€, Tinaba ROSSOPROFILO, Banco BPM Conto You, Fineco 100 ordini, IBL Porta un amico, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo, Bitpanda BYAPANDA26 e Fineco porta titoli. Nessuna proroga trovata.",
+        "Confermate senza variazioni: tutte le altre 83 promo del catalogo.",
+        "Da ricontrollare: Bit2Me (un comparatore indica la fine il 25 dicembre, il sito ufficiale mostra ancora i 15€); Revolut Risparmio 3,5% (un comparatore indica fine al 31 dicembre); Banca Progetto (qualebanca dice solo nuovi clienti); TF Bank (sito ufficiale non funzionante oggi); Crédit Agricole (un articolo parla di deposito al 4% per 4 mesi invece di 6).",
+        "Non inserite: Revolut Business 200€ (solo aziende, solo da link di affiliati, scade il 31 dicembre), Vivid Business 5,5% e Qonto 5% (solo partite IVA, rendimento in fondi o con canoni alti), illimity 4% (ora fusa in Banca Ifis come Rendimax), Directa (codice non attivo), airdrop Teneo (senza date ufficiali).",
+        "Siti non raggiungibili oggi (Revolut, Fineco, buddybank/UniCredit, Banca Progetto, Cherry Bank, illimity/Rendimax, Coinbase, Bitvavo, aziendabanca, sostariffe, facile.it, TF Bank): verifiche fatte con comparatori e documenti ufficiali."
+      ]
+    },
     {
       "data": "2026-12-24",
       "voci": [
@@ -274,21 +293,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks, Sky sUSDS e Maple).",
         "Da ricontrollare: un comparatore cita un nuovo cashback fino a 100€ su Conto BPER Light, ma non risulta sul sito ufficiale BPER; non inserito.",
         "Siti non raggiungibili oggi (Revolut, Findomestic, buddybank, Banca Progetto, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-12-05",
-      "voci": [
-        "Nuove: Raisin Sprint (3,10% lordo per 3 mesi senza vincolo, fino a 50.000€) e Raisin 'Invita un amico' (50€ + 50€ vincolando almeno 5.000€ per 6 mesi).",
-        "Banco BPM Conto You: prorogato il canone gratuito per chi apre online entro il 3 febbraio 2027; il buono Amazon da 100€ resta per aperture entro il 31 dicembre.",
-        "eToro: trovato un regolamento più recente (febbraio 2026, solo azioni) con scaglioni diversi (10/30/200/500$ da 200$): fonti discordanti, verifica abbassata a bassa.",
-        "AideXa: corretti i nomi delle schede Cedola (3,70%), Libero (3,55% fino a marzo 2028) e ProntoSmart (fino al 3,6%) per allinearli ai tassi in vigore dal 3 dicembre.",
-        "DeFi: Aave USDC in calo (Ethereum circa 2,9%, Base 3,5%, Arbitrum 3,6%); Morpho in calo (range ora 2,2-3,8%); Maple syrupUSDC risalito a circa 5,1% a 30 giorni.",
-        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute. Nessuna promo rimossa.",
-        "In scadenza nei prossimi 10 giorni: CA Auto Bank 3,75% e Tinaba deposito (9 dicembre), OKX Deposit Bonus (10 dicembre), BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct e BNL Smash (15 dicembre).",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks e Sky sUSDS).",
-        "Non inserite: Scalable Capital 2,60% (tasso ordinario variabile, non una promo), BBVA 'Doppio 3%' (edizione di Natale 2025), ING cashback fino a 500€ (edizione 2025), airdrop già chiusi a snapshot passati (Zest, StandX, Midnight e altri).",
-        "Siti non raggiungibili oggi (Banca Progetto, buddybank, Revolut, Bitvavo, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
       ]
     }
   ],
@@ -832,16 +836,16 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-26",
-      "novita": "Corretto un requisito: secondo il regolamento ufficiale i piani di accumulo non contano per il bonus invito, servono investimenti singoli (fino a 5, numero esatto in app).",
+      "aggiornata": "2026-12-25",
+      "novita": "La BCE ha alzato i tassi: dal 23 dicembre 2026 il tasso base di Trade Republic (oltre i 20.000€ e per i vecchi clienti) sale al 2,75% (era 2,5%). Il 4% sui primi 20.000€ resta invariato.",
       "requisiti": [
         "Registrarsi da link o codice invito",
         "Depositare almeno 100€ (il regolamento prevede fino a un massimo di 3.000€: l'importo esatto è indicato in app)",
         "Fare gli investimenti richiesti entro 21 giorni dalla registrazione (fino a un massimo di 5 a pagamento; i piani di accumulo NON contano; numero esatto in app)"
       ],
       "termini": [
-        "4% lordo sui primi 20.000€ per chi apre il conto dal 12 novembre 2026, fino al 1° marzo 2027 (salvo proroghe); oltre i 20.000€ e dopo quella data tasso BCE (oggi 2,5%), senza limite di importo",
-        "Chi ha aperto il conto prima del 12 novembre riceve il 2,5%; può avere il 4% per 2 mesi per ogni amico invitato (massimo 4)",
+        "4% lordo sui primi 20.000€ per chi apre il conto dal 12 novembre 2026, fino al 1° marzo 2027 (salvo proroghe); oltre i 20.000€ e dopo quella data tasso BCE (dal 23 dicembre 2026 è 2,75%), senza limite di importo",
+        "Chi ha aperto il conto prima del 12 novembre riceve il tasso BCE (ora 2,75%); può avere il 4% per 2 mesi per ogni amico invitato (massimo 4)",
         "Il premio è in azioni: il valore può salire o scendere",
         "Trade Republic fa da sostituto d'imposta in Italia",
         "Gli investimenti richiesti comportano rischio di mercato, anche se minimo su importi piccoli"
@@ -949,8 +953,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-16",
-      "novita": "Il centro assistenza Coinbase indica che chi si registra con un invito non può girare la ruota premi. Le fonti italiane non concordano sull'importo (ruota fino a 150€, 50€ con primo acquisto da 50€, 10€ con invito e acquisto da 100$).",
+      "aggiornata": "2026-12-25",
+      "novita": "Un comparatore aggiornato al 22 dicembre indica anche 15€ in BTC dopo il primo scambio, fino al 31 dicembre 2026; dalle pagine Coinbase la ruota in Europa dà per lo più 3-10€.",
       "requisiti": [
         "Registrarsi da un link promozionale Coinbase (non da un invito: secondo il centro assistenza Coinbase chi si iscrive con un invito non può girare la ruota)",
         "Completare la verifica dell'identità (documento + selfie)",
@@ -961,7 +965,8 @@ window.PROMO_DATA = {
         "Il premio è casuale: 150€ è il massimo, la maggior parte delle vincite è più bassa",
         "Il bonus arriva in Bitcoin entro 24 ore: il valore oscilla",
         "Solo nuovi clienti",
-        "Le plusvalenze crypto sono tassate e vanno dichiarate"
+        "Le plusvalenze crypto sono tassate e vanno dichiarate",
+        "Un comparatore (cryptoticker.io, verificato il 22 dicembre 2026) indica un'offerta diversa: 15€ in BTC dopo il primo scambio, senza codice, valida fino al 31 dicembre 2026 e non cumulabile con l'invito (non confermata su fonte ufficiale)"
       ],
       "costi": "Nessun canone; commissioni su acquisto e vendita",
       "referral": {
@@ -971,7 +976,7 @@ window.PROMO_DATA = {
       "link": "https://www.coinbase.com/it",
       "fonte": "https://www.finanza.com/finanza-personale/criptovalute/coinbase-bonus-150-euro-bitcoin",
       "verifica": "bassa",
-      "note": "Fonti discordanti: una fonte italiana (18 ottobre 2026) indica la ruota fino a 150€, un altro articolo dello stesso sito 50€ in BTC con primo acquisto da almeno 50€, un comparatore (9 novembre) 10€ con invito e acquisto da 100$. Controlla l'offerta nella pagina Coinbase da cui ti registri. Inoltre, secondo una risposta dell'assistenza Coinbase riportata nei risultati di ricerca (data non nota), la ruota premi sarebbe disponibile solo negli USA: in Italia potrebbe non comparire.",
+      "note": "Fonti discordanti: una fonte italiana (18 ottobre 2026) indica la ruota fino a 150€, un altro articolo dello stesso sito 50€ in BTC con primo acquisto da almeno 50€, un comparatore (9 novembre) 10€ con invito e acquisto da 100$. Controlla l'offerta nella pagina Coinbase da cui ti registri. Inoltre, secondo una risposta dell'assistenza Coinbase riportata nei risultati di ricerca (data non nota), la ruota premi sarebbe disponibile solo negli USA: in Italia potrebbe non comparire. Dal centro assistenza Coinbase (risultati di ricerca) per l'area SEE i premi della ruota sono per lo più 3-10€ in BTC, con circa l'1% di probabilità per 100-200€.",
       "profittevole": true,
       "profitto": "Basta un piccolo acquisto per ricevere un premio in Bitcoin; l'importo è casuale (minimo non dichiarato).",
       "italia": {
@@ -993,8 +998,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-17",
-      "novita": "Il vecchio bonus di benvenuto (5€ o 10€) è finito: oggi vale il programma Invita amici, con 10€ in crediti commissioni a chi si iscrive con un codice e acquista almeno 50€.",
+      "aggiornata": "2026-12-25",
+      "novita": "Chiarito il limite del programma Invita amici: il regolamento ufficiale prevede al massimo 10 amici (100€ di crediti in tutto), salvo campagne speciali.",
       "requisiti": [
         "Registrarsi con il codice di un amico e completare la verifica dell'identità",
         "Acquistare almeno 50€ di criptovalute (anche in più volte)",
@@ -1009,7 +1014,7 @@ window.PROMO_DATA = {
       ],
       "costi": "Nessun canone; commissioni sulle operazioni",
       "referral": {
-        "testo": "10€ in crediti commissioni a te per ogni amico che si registra con il tuo codice e acquista almeno 50€ di crypto, massimo 10 amici (il regolamento non è del tutto chiaro sul limite).",
+        "testo": "10€ in crediti commissioni a te per ogni amico che si registra con il tuo codice e acquista almeno 50€ di crypto, massimo 10 amici (100€ in tutto), salvo campagne diverse.",
         "valore": "10€ in crediti ad amico"
       },
       "link": "https://youngplatform.com/",
@@ -1320,8 +1325,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-22",
-      "novita": "Su Ethereum i vault USDC sono tornati intorno al 3,1% (erano saliti al 4,2%); su Base circa 4,8%.",
+      "aggiornata": "2026-12-25",
+      "novita": "Su Base i vault USDC Steakhouse e Gauntlet sono scesi a circa 4,3% (erano circa 4,8%); su Ethereum stabili a circa 3,1%.",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1337,7 +1342,7 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 22 dicembre 2026 sui dati DefiLlama: su Ethereum i vault USDC Steakhouse e Gauntlet circa 3,1% (media 30 giorni circa 3%); su Base circa 4,8% (media 30 giorni circa 4,5%). Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 25 dicembre 2026 sui dati DefiLlama: su Ethereum i vault USDC Steakhouse e Gauntlet circa 3,1% (media 30 giorni circa 3,1%); su Base circa 4,3% (media 30 giorni circa 4,5%). Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
       "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-50€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
@@ -1437,40 +1442,39 @@ window.PROMO_DATA = {
     {
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-09",
-      "novita": "Un comparatore aggiornato al 2 dicembre 2026 indica un'offerta diversa: fino a 150€ in voucher per contratti perpetui (50€ con 100€ di deposito, 100€ con 200€ di scambi). Gli importi cambiano in base al link e all'utente.",
-      "note": "Condizioni discordanti tra le fonti: un comparatore (28 agosto 2026) riporta gli scaglioni fino a 400€, un altro (2 dicembre 2026) fino a 150€ in voucher X-Perps. Il regolamento ufficiale dice che importi e soglie sono visibili solo in app.",
+      "aggiornata": "2026-12-25",
+      "novita": "L'offerta principale ora è fino a 150€ in voucher X-Perps (50€ con 100€ di deposito, 100€ con 200€ di scambi); gli scaglioni fino a 400€ erano di agosto 2026 e probabilmente non valgono più.",
+      "note": "Offerta da 150€ in voucher confermata da cryptoticker.io (verificato il 22 dicembre 2026) e da un altro comparatore (2 dicembre 2026). Gli scaglioni fino a 400€ compaiono solo su un comparatore di agosto 2026. Il regolamento ufficiale non pubblica importi.",
       "referral": null,
       "id": "okx-benvenuto",
-      "nome": "OKX: bonus di benvenuto a scaglioni",
+      "nome": "OKX: bonus di benvenuto fino a 150€ in voucher",
       "provider": "OKX",
       "categoria": "crypto",
-      "valore": "5€ (fino a 400€)",
+      "valore": "fino a 150€ in voucher X-Perps (importi in app)",
       "valoreStima": 5,
-      "sintesi": "Piccolo bonus da 5€ con un primo scambio minimo; gli importi più alti richiedono depositi e scambi da decine di migliaia di euro.",
+      "sintesi": "Secondo i comparatori più recenti l'offerta per i nuovi utenti è fino a 150€ in voucher per contratti perpetui (non denaro prelevabile): 50€ con 100€ di deposito e 100€ con 200€ di scambi. Gli importi esatti si vedono solo in app.",
       "facilita": 3,
       "tempo": "20 minuti",
-      "capitale": "Pochi euro per i 5€; da 1.000€ per gli scaglioni successivi",
+      "capitale": "100€ di deposito e 200€ di scambi",
       "rischio": "medio",
       "requisiti": [
-        "Registrarsi con un codice invito e completare la verifica dell'identità",
+        "Registrarsi con un link o codice promozionale e completare la verifica dell'identità",
         "Attivare il bonus in app prima del primo deposito",
-        "Per i 5€: fare scambi per almeno 1€ (secondo una fonte: entro 14 giorni)"
+        "Secondo un comparatore (22 dicembre 2026): depositare almeno 100€ per 50€ in voucher e fare almeno 200€ di scambi per altri 100€ in voucher"
       ],
       "termini": [
-        "Regolamento ufficiale (9 settembre 2026): importi, deposito e volume minimo sono indicati solo in app e possono variare da utente a utente",
-        "Scaglioni riportati da un comparatore: 15€ con 1.000€ di deposito e 20.000€ di scambi; 35€ con 20.000€/80.000€; 100€ con 30.000€/150.000€; 200€ con 50.000€/300.000€; 400€ con 80.000€/600.000€",
-        "Le ricompense restano bloccate fino a 45 giorni e lo sblocco richiede di mantenere un saldo minimo; accredito entro 48 ore",
-        "Gli scambi USDC/EUR non contano",
-        "Rischio di mercato sulle crypto acquistate",
-        "Un comparatore con link partner (verificato il 2 dicembre 2026) indica invece fino a 150€ in voucher X-Perps (per contratti perpetui con leva, non denaro prelevabile): 50€ con deposito di almeno 100€ e 100€ con almeno 200€ di scambi. Gli importi dipendono dal link di registrazione e dall'utente"
+        "Regolamento ufficiale (aggiornato al 9 settembre 2026): importi, deposito e volume minimo sono indicati solo in app e possono variare da utente a utente; il premio può essere in crypto o in voucher X-Perps",
+        "I voucher X-Perps servono solo per contratti perpetui con leva (molto rischiosi): non sono denaro prelevabile",
+        "Le ricompense restano bloccate fino a 45 giorni; non contano gli scambi USDC/EUR, USDT/USDC, USDC/USDG e le conversioni senza ricarico",
+        "Gli scaglioni fino a 400€ (con depositi e scambi da decine di migliaia di euro) risultano da un comparatore di agosto 2026 e probabilmente non sono più attivi",
+        "Rischio di mercato sulle crypto acquistate"
       ],
       "costi": "Nessun canone; commissioni di trading",
       "link": "https://www.okx.com/it",
       "fonte": "https://www.okx.com/help/new-user-bonus-program-terms-and-conditions-eea",
       "verifica": "bassa",
       "profittevole": false,
-      "profitto": "I 5€ costano poco, ma gli scaglioni successivi richiedono migliaia di euro di deposito e scambi: guadagno basso rispetto a quanto bisogna muovere.",
+      "profitto": "I voucher valgono solo per il trading con leva su contratti perpetui, ad alto rischio: non è un guadagno sicuro rispetto a deposito e scambi richiesti.",
       "italia": {
         "stato": "autorizzato",
         "testo": "Autorizzato MiCA a Malta (MFSA), opera in Italia."
@@ -1932,10 +1936,10 @@ window.PROMO_DATA = {
       "tempo": "10 minuti",
       "capitale": "piccola spesa (importo minimo indicato in app)",
       "rischio": "basso",
-      "scadenza": "2026-12-31",
+      "scadenza": "2027-06-30",
       "aggiunta": "2026-11-17",
-      "aggiornata": "2026-12-21",
-      "novita": "Il codice ALBA35 da 35€ è scaduto il 21 dicembre: ora vale il codice ufficiale CONTO20, che dà 20€ di benvenuto (programma Welcome valido fino al 31 dicembre 2026).",
+      "aggiornata": "2026-12-25",
+      "novita": "Il regolamento ufficiale del programma Welcome è stato prorogato fino al 30 giugno 2027 (prima 31 dicembre 2026). Il codice CONTO20 da 20€ resta valido.",
       "requisiti": [
         "Non essere mai stato registrato su Satispay",
         "Inserire il codice CONTO20 durante la registrazione (dopo non si può aggiungere) e completarla entro 2 giorni",
@@ -1945,7 +1949,7 @@ window.PROMO_DATA = {
         "Il bonus è credito da spendere nei negozi Satispay: non si trasferisce sul conto né si invia ad altri utenti",
         "Non contano ricariche telefoniche, bollettini, PagoPA, gift card, bollo auto, donazioni, invii ad amici, salvadanai e investimenti",
         "Il codice ALBA35 da 35€ valeva fino al 21 dicembre 2026 ed è terminato",
-        "Il programma Welcome ufficiale vale fino al 31 dicembre 2026: dopo, il codice può smettere di funzionare (Satispay può anche cambiarlo prima)",
+        "Il regolamento ufficiale del programma Welcome ora vale fino al 30 giugno 2027 (prima indicava il 31 dicembre 2026); Satispay può cambiare o fermare il codice prima, con preavviso",
         "Il sito ufficiale non indica la spesa minima per CONTO20 (con ALBA35 erano 5€): controlla in app prima di registrarti"
       ],
       "costi": "App e conto gratuiti nel piano base",
@@ -1953,7 +1957,7 @@ window.PROMO_DATA = {
       "link": "https://satispay.com/it-it/",
       "fonte": "https://satispay.com/it-it/",
       "verifica": "alta",
-      "note": "Il 21 dicembre 2026 la home ufficiale satispay.com/it-it mostra 'Accedi con il codice CONTO20 e ottieni 20€ di benvenuto', senza data di fine; regolamento del programma Welcome (valido fino al 31/12/2026): https://satispay.com/en-it/legal-hub/programs/welcome-bonus/ Nessun nuovo codice da 35€ trovato dopo ALBA35.",
+      "note": "Il 25 dicembre 2026 la home ufficiale satispay.com/it-it mostra ancora 'Accedi con il codice CONTO20 e ottieni 20€ di benvenuto', senza data di fine per il codice; il regolamento del programma Welcome (https://satispay.com/en-it/legal-hub/programs/welcome-bonus/) ora indica validità fino al 30/06/2027. Nessun nuovo codice da 35€ trovato dopo ALBA35.",
       "profittevole": true,
       "profitto": "Con una piccola spesa ricevi 20€ di credito da usare nei negozi che accettano Satispay.",
       "italia": null
@@ -2014,16 +2018,16 @@ window.PROMO_DATA = {
       "rischio": "alto",
       "scadenza": null,
       "aggiunta": "2026-11-16",
-      "aggiornata": "2026-12-24",
-      "novita": "Depositi stabili a circa 643 milioni di dollari: il calo in 30 giorni ora è solo circa -2% (era -12%). Rendimento a 30 giorni circa 4,9%.",
+      "aggiornata": "2026-12-25",
+      "novita": "Depositi a circa 641 milioni di dollari: nell'ultimo mese sono in crescita (circa +4,5% in 30 giorni, prima il dato era in calo). Rendimento stabile a circa 4,9%.",
       "requisiti": [
         "Wallet self-custody con USDC",
         "Collegare il wallet all'app Maple (app.maple.finance) e depositare"
       ],
       "termini": [
-        "Rendimento variabile: al 24 dicembre 2026 circa 4,9% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
+        "Rendimento variabile: al 25 dicembre 2026 circa 4,9% a 30 giorni (RWA.xyz); in passato anche oltre il 6%",
         "Rischio di credito: se i prestiti a istituzioni non vengono restituiti si può perdere capitale",
-        "Nel 2026 i depositi totali in syrupUSDC sono calati: circa 643 milioni di dollari al 24 dicembre, circa -2% in 30 giorni secondo RWA.xyz (il calo più forte è avvenuto nei mesi precedenti)",
+        "Nel 2026 i depositi totali in syrupUSDC sono calati, ma nell'ultimo mese sono risaliti: circa 641 milioni di dollari al 25 dicembre, circa +4,5% in 30 giorni secondo RWA.xyz",
         "A novembre 2026 il cofondatore e presidente Joe Flanagan ha lasciato Maple per divergenze sulla strategia; anche il COO lascia dal 27 novembre (Cointelegraph, post ufficiale Maple)",
         "Rischio smart contract, di ancoraggio della stablecoin e di cambio euro/dollaro",
         "Il prelievo può richiedere tempo se la liquidità è scarsa"
@@ -2033,7 +2037,7 @@ window.PROMO_DATA = {
       "link": "https://app.maple.finance/",
       "fonte": "https://app.rwa.xyz/assets/syrupUSDC",
       "verifica": "media",
-      "note": "Rendimento da aggregatore (RWA.xyz, 24 dicembre 2026): 30 giorni 4,94%, 1 anno 4,91%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
+      "note": "Rendimento da aggregatore (RWA.xyz, 25 dicembre 2026): 30 giorni 4,93%, 1 anno 4,92%. Cambi ai vertici riportati da Cointelegraph il 12 novembre 2026.",
       "profittevole": false,
       "profitto": "Rende in proporzione al capitale (su 1.000€ circa 45-60€ l'anno) con rischio di credito e tecnico.",
       "italia": {
@@ -3886,6 +3890,44 @@ window.PROMO_DATA = {
       "note": "Condizioni lette sulla pagina ufficiale il 24 dicembre 2026. La pagina non dice se l'offerta è riservata ai nuovi clienti né quali sono le banche partner.",
       "profittevole": false,
       "profitto": "È un tasso su capitale vincolato: su 10.000€ per 4 mesi sono circa 150€ lordi (circa 111€ netti), meno circa 20€ di PRIME+.",
+      "italia": null
+    },
+    {
+      "id": "vivibanca-viviconto-3-25",
+      "nome": "ViViBanca ViViconto: 3,25% sul saldo libero",
+      "provider": "ViViBanca",
+      "categoria": "liquidita",
+      "valore": "3,25% lordo sul saldo libero (secondo il sito ufficiale)",
+      "valoreStima": 0,
+      "sintesi": "Conto corrente a canone zero che, secondo il sito ufficiale, remunera il saldo libero al 3,25% lordo annuo senza vincoli; il deposito vincolato ViViconto Extra arriva fino al 4,30% lordo.",
+      "facilita": 4,
+      "tempo": "20 minuti",
+      "capitale": "Qualsiasi importo",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-12-25",
+      "aggiornata": "2026-12-25",
+      "novita": "",
+      "requisiti": [
+        "Essere maggiorenni e fiscalmente residenti in Italia",
+        "Aprire il conto online con documento, codice fiscale, cellulare ed email (riconoscimento con SPID, CIE o Self-ID)",
+        "Lasciare la liquidità sul conto (per i tassi più alti: vincolarla con ViViconto Extra da 6 a 60 mesi)"
+      ],
+      "termini": [
+        "Il sito ufficiale indica '3,25% di remunerazione libera sul conto' (lordo annuo), senza tetto né scadenza",
+        "Comparatori più vecchi indicano tassi molto diversi sul saldo libero (0,10%, 1,5% o 2%) e collegano il 3,25% al vincolo a 24 mesi: prima di aprire controlla il foglio informativo ViViconto nella sezione Trasparenza",
+        "Interessi calcolati ogni trimestre e pagati al 31 dicembre; ritenuta 26% e bollo di legge",
+        "ViViconto Extra (vincolato 6-60 mesi) fino al 4,30% lordo; ViViconto Plus (svincolabile) fino al 2,50% lordo",
+        "Depositi coperti dal Fondo Interbancario di Tutela dei Depositi fino a 100.000€"
+      ],
+      "costi": "Canone 0€; carta di debito, prelievi in Italia e bonifici SEPA gratuiti; bollo di legge",
+      "referral": null,
+      "link": "https://www.vivibanca.it/viviconto/conto-corrente-viviconto",
+      "fonte": "https://www.vivibanca.it/viviconto/conto-corrente-viviconto",
+      "verifica": "bassa",
+      "note": "Il 25 dicembre 2026 il sito ufficiale mostra il 3,25% libero sul conto; non è stato possibile leggere il foglio informativo (pagina Trasparenza dinamica) e i comparatori trovati (sostariffe, finanzadigitale) riportano dati diversi e più vecchi. Fonti discordanti: verifica il tasso nel foglio informativo prima di versare.",
+      "profittevole": false,
+      "profitto": "È un tasso sul capitale, non un bonus: su 10.000€ circa 240€ netti l'anno, se il 3,25% è confermato.",
       "italia": null
     }
   ],
