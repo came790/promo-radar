@@ -1,6 +1,18 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-25",
+  "aggiornato": "2026-12-26",
   "changelog": [
+    {
+      "data": "2026-12-26",
+      "voci": [
+        "Nuova: airdrop Variational (token VAR). Chi ha punti sull'app Omni deve firmare i termini dell'airdrop entro il 27 febbraio 2027, altrimenti perde l'assegnazione; importi non noti, verifica media (fonti di notizie concordi).",
+        "Ricontrollate tutte le 91 promo del catalogo: nessun importo, tasso, requisito o scadenza è cambiato.",
+        "Scade oggi: OKX Card cashback di Natale (+2% in USDG, fino alle 23:59).",
+        "In scadenza nei prossimi 10 giorni: Tinaba VALOREMESE (28 dicembre), Poste Buono Premium 4 anni (29 dicembre), Findomestic Conto Deposito 3% e Fideuram Direct PAC e Presenta un amico (30 dicembre); il 31 dicembre Revolut 20€, Tinaba ROSSOPROFILO, Banco BPM Conto You, SelfyConto (richiesta; attivazione entro l'8 gennaio), Fineco 100 ordini e porta titoli, IBL Porta un amico, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo e Bitpanda BYAPANDA26. Nessuna proroga trovata.",
+        "Già scadute, senza nuova edizione: ING 4% per 12 mesi, Fineco CashPark, BancoPosta PROMOCONTO, Bitpanda Calendario dell'Avvento, Webank 100€ Amazon, Fideuram Direct buoni Amazon, Findomestic 'L'amicizia ti premia', OKX Deposit Bonus, Kraken Black Friday, XTB azione Enel, BPER e Credem Link cashback. Restano nella sezione Scadute; nessuna rimossa oggi (XTB, BPER e Credem Link cashback verranno rimosse dal 31 dicembre, Kraken Black Friday dal 1° gennaio).",
+        "Da ricontrollare: MeglioBanca e buddybank Genius Pay (siti non raggiungibili oggi); Revolut Risparmio 3,5% (un comparatore indica fine al 31 dicembre); Banca Progetto (qualebanca dice solo nuovi clienti); ViViBanca (comparatori con tassi diversi).",
+        "Non inserite: Tinaba 'Investi e Risparmia' (solo clienti già selezionati dalla banca), illimity 4% (fusa in Banca Ifis, già presente come Rendimax), Aave App 6% (disponibilità in Italia non confermata), BBVA Passaparola e UniCredit passaparola (fonti discordanti o senza regolamento), SwissBorg (solo codici di affiliati, scade il 31 dicembre)."
+      ]
+    },
     {
       "data": "2026-12-25",
       "voci": [
@@ -281,18 +293,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
         "Non inserite: BPER DiPiù (vincolo su nuova liquidità, tasso discordante tra 3,40% e 3,60%), Credem Conto Deposito Più 4% (non confermato), airdrop Variational (exchange con leva non autorizzato MiCA), Extended (snapshot già chiuso).",
         "Siti non raggiungibili oggi (BBVA, Revolut, Tinaba, Banca Progetto, buddybank, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-12-06",
-      "voci": [
-        "Nuova: Bitpanda Calendario dell'Avvento 2026 (una sfida al giorno da circa 10€ fino al 24 dicembre, premi a estrazione e finale da 50.000€ in BTC; nessun premio garantito).",
-        "DeFi: Aave USDC in calo su Base (circa 2,9%) e Arbitrum (circa 3,3%), valore ora 2,9-3,3%; Morpho in leggero calo (range ora 1,9-3,7%).",
-        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute. Nessuna promo rimossa.",
-        "In scadenza nei prossimi 10 giorni: CA Auto Bank 3,75% e Tinaba deposito (9 dicembre), OKX Deposit Bonus (10 dicembre), BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct e BNL Smash (15 dicembre).",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid, xStocks, Sky sUSDS e Maple).",
-        "Da ricontrollare: un comparatore cita un nuovo cashback fino a 100€ su Conto BPER Light, ma non risulta sul sito ufficiale BPER; non inserito.",
-        "Siti non raggiungibili oggi (Revolut, Findomestic, buddybank, Banca Progetto, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
       ]
     }
   ],
@@ -3929,6 +3929,49 @@ window.PROMO_DATA = {
       "profittevole": false,
       "profitto": "È un tasso sul capitale, non un bonus: su 10.000€ circa 240€ netti l'anno, se il 3,25% è confermato.",
       "italia": null
+    },
+    {
+      "id": "airdrop-variational-var",
+      "nome": "Variational: airdrop del token VAR (iscrizione entro il 27 febbraio 2027)",
+      "provider": "Variational (app Omni)",
+      "categoria": "airdrop",
+      "valore": "Non stimabile",
+      "valoreStima": 0,
+      "sintesi": "Variational, piattaforma decentralizzata di contratti perpetui (app Omni su Arbitrum), ha annunciato un airdrop del token VAR per chi ha accumulato punti. Per non perdere l'assegnazione bisogna firmare i termini dell'airdrop nell'app entro il 27 febbraio 2027.",
+      "facilita": 2,
+      "tempo": "10 minuti per firmare (se hai già punti)",
+      "capitale": "Nessuno per chi ha già punti; per guadagnarne serve fare trading con derivati",
+      "rischio": "alto",
+      "scadenza": "2027-02-27",
+      "aggiunta": "2026-12-26",
+      "aggiornata": "2026-12-26",
+      "novita": "",
+      "requisiti": [
+        "Avere almeno 1 punto Variational/Omni (si ottengono facendo trading sulla piattaforma)",
+        "Collegare a omni.variational.io lo stesso wallet usato per fare trading",
+        "Leggere e firmare con il wallet i termini del 'VAR Airdrop Program' entro il 27 febbraio 2027 alle 00:00 UTC (01:00 ora italiana)"
+      ],
+      "termini": [
+        "Avere punti non garantisce un'assegnazione; importi per utente e conversione punti→VAR non sono stati comunicati",
+        "Chi firma entro una prima scadenza (non ancora annunciata) riceve i token al lancio, gli altri in una seconda distribuzione",
+        "La data del lancio del token non è ufficiale: era prevista nel quarto trimestre 2026 ed è già stata rinviata una volta",
+        "Secondo le notizie il 32% dell'offerta totale è riservato all'airdrop; un sito parla invece del 50% alla comunità",
+        "I termini possono richiedere la verifica dell'identità (KYC) e applicare restrizioni per paese",
+        "Il trading di contratti perpetui con leva può far perdere tutto il capitale: non conviene farlo solo per l'airdrop",
+        "Attenzione ai siti falsi: nessuna firma legittima chiede la frase segreta (seed phrase) del wallet"
+      ],
+      "costi": "Firma senza costi dichiarati; commissioni di trading e di rete per chi fa operazioni",
+      "referral": null,
+      "link": "https://omni.variational.io",
+      "fonte": "https://www.techflowpost.com/en-US/newsletter/147768/variational-var-airdrop-registration-sign-terms-by-feb-27-2027",
+      "verifica": "media",
+      "note": "Date dell'iscrizione (dal 1° dicembre 2026 al 27 febbraio 2027) e quota del 32% riportate in modo concorde da più siti di notizie crypto (TechFlow, CoinGabbar, CoinStats, Crypto Briefing); l'annuncio ufficiale non è stato letto direttamente. Italia non presente nella lista ufficiale dei paesi esclusi (docs.variational.io, aggiornata al 20 aprile 2026).",
+      "profittevole": false,
+      "profitto": "Airdrop non garantito e senza importo noto; per chi non ha punti richiede trading rischioso con derivati.",
+      "italia": {
+        "stato": "non-regolamentato",
+        "testo": "Protocollo DeFi senza autorizzazione MiCA e senza tutele per l'investitore; l'Italia non è nella lista ufficiale dei paesi esclusi."
+      }
     }
   ],
   "esclusi": [
