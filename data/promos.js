@@ -1,6 +1,20 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-27",
+  "aggiornato": "2026-12-28",
   "changelog": [
+    {
+      "data": "2026-12-28",
+      "voci": [
+        "Nuova: Credem Conto Deposito Più, 4% lordo a 6 mesi per i nuovi clienti con stipendio accreditato e almeno 5.000€ di nuova liquidità, solo in filiale (verifica media: la pagina ufficiale non è chiara se serve anche un investimento in fondi).",
+        "Fineco CashPark Svincolabile: secondo qualebanca.com è partita una nuova edizione al 2,25% lordo (era 2%) per le nuove adesioni fino al 15 febbraio 2027. Il sito Fineco non è raggiungibile, quindi resta da confermare in app.",
+        "Variational (airdrop VAR): data del lancio (20 gennaio 2027) e scadenza dell'iscrizione (27 febbraio 2027) ora confermate dai documenti ufficiali; verifica alzata ad alta.",
+        "Ricontrollate tutte le altre promo del catalogo (sito ufficiale o comparatori): nessun importo, tasso, requisito o scadenza è cambiato.",
+        "Scade oggi: Tinaba VALOREMESE (28 dicembre), nessuna proroga trovata. Scadute senza nuova edizione, ancora nella sezione Scadute: ING 4% per 12 mesi, BancoPosta PROMOCONTO, Bitpanda Calendario dell'Avvento, Webank 100€ Amazon, Fideuram Direct buoni Amazon, Findomestic 'L'amicizia ti premia', OKX Deposit Bonus, OKX Card cashback, Kraken Black Friday, XTB azione Enel, BPER e Credem Link cashback.",
+        "Nessuna promo rimossa oggi (nessuna è scaduta da più di 30 giorni). XTB, BPER e Credem Link cashback verranno rimosse dal 31 dicembre, Kraken Black Friday dal 1° gennaio.",
+        "In scadenza nei prossimi 10 giorni: Poste Buono Premium 4 anni (29 dicembre), Findomestic Conto Deposito 3% e Fideuram Direct PAC e Presenta un amico (30 dicembre); il 31 dicembre Revolut 20€, Tinaba ROSSOPROFILO, Banco BPM Conto You, SelfyConto (richiesta; attivazione entro l'8 gennaio), Fineco 100 ordini e porta titoli, IBL Porta un amico, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo, Bitpanda BYAPANDA26 e l'offerta Coinbase da 15€; Kraken concorso di Natale il 7 gennaio. Nessuna proroga né edizione 2027 trovata.",
+        "Da ricontrollare: Revolut Risparmio 3,5% (scadenza incerta, sito non raggiungibile); MeglioBanca e AideXa (siti non raggiungibili oggi); Bit2Me (un sito di codici indicava la fine il 25 dicembre, nessuna conferma ufficiale); Banca Progetto e ViViBanca (comparatori con dati diversi dal sito ufficiale).",
+        "Non inserite: Guber Banca D102 Social (tassi discordanti tra le fonti), Fideuram Direct deposito 3,75% a 3 mesi, Banca Sistema Deposito Flessibile 3% e BPER DiPiù 3,60% (scadono entro il 31 dicembre o legati all'acquisto di fondi), Bybit EU 'VIP Access' (solo pagina di un partner)."
+      ]
+    },
     {
       "data": "2026-12-27",
       "voci": [
@@ -278,19 +292,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, DeFi con rendimenti nei range indicati, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
         "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), illimity deposito 4% (fonti discordanti), Credem Conto Deposito Più (non confermato), BPER DiPiù 3,60% (vincolo su nuova liquidità), OKX USDT Deposit Bonus (nessuna fonte ufficiale, scade domani), N26 e isybank (importi non confermati).",
         "Siti non raggiungibili oggi (BBVA, Revolut, buddybank, Banca Progetto, ponss.it, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-12-08",
-      "voci": [
-        "Nuove: Mediobanca Premier Conto Deposito 4% lordo a 12 mesi su nuova liquidità (almeno 20.000€, vincoli entro il 31 dicembre 2026, confermato sul sito ufficiale) e Cherry Bank Cherry Vincolato 4,05% a 12 mesi (solo comparatori, verifica media).",
-        "DeFi: Morpho in salita (Ethereum circa 3,0%, Base fino a circa 4,4%), valore ora 3,0-4,4%. Aave USDC (3,2-3,3%), Sky sUSDS (3,8%) e Maple (circa 5,2%) invariati.",
-        "Bitpanda Calendario dell'Avvento: corretto l'elenco dei premi (non sono più abbinati ai singoli giorni). Banca Progetto: aggiunta nota sull'uscita dall'amministrazione straordinaria (9 aprile 2026); tasso 4% invariato.",
-        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel e Kraken Black Friday. Restano nella sezione Scadute. Nessuna promo rimossa.",
-        "In scadenza nei prossimi 10 giorni: CA Auto Bank 3,75% e Tinaba deposito (9 dicembre, nessuna nuova edizione annunciata), OKX Deposit Bonus (10 dicembre), BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct, BNL Smash e Findomestic 'L'amicizia ti premia' (15 dicembre).",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
-        "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), illimity Conto Premium 2% (canone 7€ al mese dal 2027), Tyche Bank (fonti discordanti), BPER DiPiù e cashback Conto Light (non confermati sul sito ufficiale), airdrop RISEx e BULK (nessuna fonte ufficiale, non autorizzati MiCA).",
-        "Siti non raggiungibili oggi (BBVA, Revolut, buddybank, Banca Progetto, Cherry Bank, facile.it): verifiche fatte con comparatori e documenti ufficiali."
       ]
     }
   ],
@@ -2273,38 +2274,39 @@ window.PROMO_DATA = {
     },
     {
       "id": "fineco-cashpark-2",
-      "nome": "Fineco CashPark Svincolabile: 2% per 12 mesi",
+      "nome": "Fineco CashPark Svincolabile: 2,25% per 12 mesi",
       "provider": "Fineco",
       "categoria": "liquidita",
-      "valore": "2% lordo per 12 mesi",
+      "valore": "2,25% lordo per 12 mesi",
       "valoreStima": 0,
-      "sintesi": "Deposito per chi è già cliente Fineco: 2% lordo per 12 mesi sulla nuova liquidità (minimo 1.000€), con possibilità di svincolare prima.",
+      "sintesi": "Deposito per chi è già cliente Fineco: 2,25% lordo per 12 mesi sulla nuova liquidità (minimo 1.000€), con possibilità di svincolare prima. Nuova edizione fino al 15 febbraio 2027 secondo un comparatore.",
       "facilita": 4,
       "tempo": "5 minuti (dall'app o dal sito Fineco)",
       "capitale": "Minimo 1.000€ di nuova liquidità, vincolata 12 mesi",
       "rischio": "basso",
-      "scadenza": "2026-12-22",
+      "scadenza": "2027-02-15",
       "aggiunta": "2026-11-21",
-      "aggiornata": "2026-11-21",
-      "novita": "",
+      "aggiornata": "2026-12-28",
+      "novita": "Nuova edizione secondo qualebanca.com: il tasso sale al 2,25% lordo (era 2%) per le nuove adesioni fino al 15 febbraio 2027, salvo proroghe. Lo svincolo con soldi disponibili il giorno dopo ora rende l'1,10% (era 1%). Non ancora confermato sul sito Fineco.",
       "requisiti": [
         "Essere correntisti Fineco con conto deposito già attivo",
-        "Portare sul conto Fineco almeno 1.000€ di nuova liquidità e vincolarla in CashPark Svincolabile entro il 22 dicembre 2026"
+        "Portare sul conto Fineco almeno 1.000€ di nuova liquidità (da altre banche o da titoli venduti) e vincolarla in CashPark Svincolabile entro il 15 febbraio 2027"
       ],
       "termini": [
-        "2% annuo lordo per 12 mesi solo sulla nuova liquidità",
-        "Svincolo anticipato possibile in qualsiasi momento: al 1% con soldi disponibili il giorno lavorativo dopo, oppure al 2% con soldi disponibili dopo 32 giorni",
+        "2,25% annuo lordo (circa 1,67% netto) per 12 mesi solo sulla nuova liquidità",
+        "Svincolo anticipato possibile in qualsiasi momento: all'1,10% con soldi disponibili il giorno lavorativo dopo, oppure al 2,25% con soldi disponibili dopo 32 giorni",
         "La banca può prorogare, modificare o interrompere l'iniziativa in qualsiasi momento",
-        "Sugli interessi si paga la ritenuta del 26%; sui depositi si paga l'imposta di bollo"
+        "Sugli interessi si paga la ritenuta del 26%; sui depositi si paga l'imposta di bollo (0,20% annuo)",
+        "Dato da un solo comparatore: controlla tasso e date nell'app Fineco prima di aderire"
       ],
       "costi": "Nessun costo per il deposito; costi del conto Fineco secondo il proprio piano.",
       "referral": null,
       "link": "https://it.finecobank.com/banking/conto-deposito-cashpark/",
-      "fonte": "https://it.finecobank.com/banking/conto-deposito-cashpark/",
+      "fonte": "https://www.qualebanca.com/guide/conti/promozioni-conto-deposito",
       "verifica": "media",
-      "note": "Il testo della pagina ufficiale indica 2%, un'immagine della stessa pagina mostra 2,25%: fa fede il testo. Valida dal 22 settembre 2026, con possibili proroghe. Il 15 dicembre 2026 la pagina ufficiale risponde 'non più disponibile' (errore 410): i comparatori (promarketer.it, qualebanca.com) confermano ancora il 2% fino al 22 dicembre, salvo proroghe. Prima di aderire controlla l'offerta nell'app Fineco. Il 20 dicembre 2026 la pagina ufficiale CashPark risulta rimossa (errore 410): controlla in app Fineco prima di aderire.",
+      "note": "Il 28 dicembre 2026 qualebanca.com indica CashPark Svincolabile al 2,25% lordo per le nuove adesioni con scadenza 15 febbraio 2027, salvo proroghe. La pagina ufficiale Fineco risponde ancora 'non più disponibile' (errore 410), quindi il dato non è confermato sul sito della banca: controlla in app. L'edizione precedente (2%) è finita il 22 dicembre 2026.",
       "profittevole": false,
-      "profitto": "È un tasso basso su capitale vincolato: con 10.000€ per 12 mesi sono circa 148€ netti, meno il bollo.",
+      "profitto": "È un tasso basso su capitale vincolato: con 10.000€ per 12 mesi sono circa 166€ netti, meno il bollo.",
       "italia": null
     },
     {
@@ -3942,8 +3944,8 @@ window.PROMO_DATA = {
       "rischio": "alto",
       "scadenza": "2027-02-27",
       "aggiunta": "2026-12-26",
-      "aggiornata": "2026-12-27",
-      "novita": "Annunciata la data del lancio: il token VAR nasce il 20 gennaio 2027 sulla rete Arc. Per ricevere i token già al lancio bisogna firmare i termini entro il 7 gennaio 2027 (01:00 ora italiana); chi firma dal 7 gennaio al 27 febbraio li riceve il 1° marzo.",
+      "aggiornata": "2026-12-28",
+      "novita": "Confermato dai documenti ufficiali di Variational: il token VAR viene distribuito sulla rete Arc il 20 gennaio 2027 e ci si iscrive all'airdrop entro il 27 febbraio 2027 (salvo date successive annunciate). Verifica alzata ad alta.",
       "requisiti": [
         "Avere almeno 1 punto Variational/Omni (si ottengono facendo trading sulla piattaforma)",
         "Collegare a omni.variational.io lo stesso wallet usato per fare trading",
@@ -3962,15 +3964,55 @@ window.PROMO_DATA = {
       "costi": "Firma senza costi dichiarati; commissioni di trading e di rete per chi fa operazioni",
       "referral": null,
       "link": "https://omni.variational.io",
-      "fonte": "https://www.kucoin.com/news/flash/variational-s-var-token-to-tge-on-arc-network-on-jan-20-2027-with-32-genesis-airdrop",
-      "verifica": "media",
-      "note": "Data del lancio, scadenze del 7 gennaio e del 27 febbraio, distribuzione del 1° marzo e ripartizione dei token riportate in modo concorde da più siti di notizie crypto (KuCoin News/BlockBeats del 25 dicembre 2026, Crypto Briefing, TechFlow, CoinGabbar); l'annuncio ufficiale non è stato letto direttamente. Italia non presente nella lista ufficiale dei paesi esclusi (docs.variational.io, aggiornata al 20 aprile 2026).",
+      "fonte": "https://docs.variational.io/token/airdrop-terms-and-conditions.md",
+      "verifica": "alta",
+      "note": "Data del lancio (20 gennaio 2027 su Arc), scadenza del 27 febbraio 2027 e ripartizione dei token (32% airdrop) confermate il 28 dicembre 2026 nei documenti ufficiali (docs.variational.io/token/usdvar.md e airdrop-terms-and-conditions.md). La scadenza del 7 gennaio per avere i token al lancio, la distribuzione del 1° marzo e la distruzione dei token non riscattati il 4 marzo vengono solo da siti di notizie (KuCoin News, CoinStats): non sono nei documenti ufficiali. Italia non presente nella lista ufficiale dei paesi esclusi.",
       "profittevole": false,
       "profitto": "Airdrop non garantito e senza importo noto; per chi non ha punti richiede trading rischioso con derivati.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi senza autorizzazione MiCA e senza tutele per l'investitore; l'Italia non è nella lista ufficiale dei paesi esclusi."
       }
+    },
+    {
+      "id": "credem-deposito-piu-4",
+      "nome": "Credem Conto Deposito Più: 4% a 6 mesi per nuovi clienti",
+      "provider": "Credem",
+      "categoria": "liquidita",
+      "valore": "4% lordo a 6 mesi (4,25% con investimento)",
+      "valoreStima": 0,
+      "sintesi": "Per chi diventa cliente Credem: vincolo di 6 mesi al 4% lordo su almeno 5.000€ di nuova liquidità, aprendo il conto corrente con accredito dello stipendio o della pensione. Si attiva solo in filiale.",
+      "facilita": 2,
+      "tempo": "Appuntamento in filiale + apertura conto e accredito stipendio",
+      "capitale": "Almeno 5.000€ di nuova liquidità vincolati 6 mesi",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-12-28",
+      "aggiornata": "2026-12-28",
+      "novita": "",
+      "requisiti": [
+        "Essere nuovo cliente Credem (mai stato cliente o senza rapporti da più di 18 mesi)",
+        "Aprire un conto corrente Credem con accredito dello stipendio o della pensione",
+        "Vincolare per 6 mesi almeno 5.000€ di nuova liquidità",
+        "Attivare il vincolo in filiale (non si può fare online)"
+      ],
+      "termini": [
+        "4% annuo lordo (circa 2,96% netto dopo la ritenuta del 26%), per 6 mesi",
+        "4,25% lordo se investi in più almeno il 30% della somma in fondi, SICAV, polizze o gestioni (con rischio di mercato e costi)",
+        "Nuova liquidità = soldi arrivati in Credem nei 60 giorni prima della richiesta con bonifico, contanti o assegni; le uscite oltre 5.000€ nello stesso periodo vengono tolte",
+        "Svincolo anticipato con penale di almeno 100€; la pagina non è chiara su quali interessi si ricevono in quel caso",
+        "La pagina non indica una data di fine dell'offerta",
+        "Ai già clienti Credem offre tassi più bassi (3% a 6 o 12 mesi, 3,50% con PAC)"
+      ],
+      "costi": "Costi del conto corrente secondo il foglio informativo (non indicati sulla pagina); imposta di bollo 0,20% annuo sul deposito",
+      "referral": null,
+      "link": "https://www.credem.it/content/credem/it/privati-e-famiglie/investimenti-e-previdenza/investimenti/conto-deposito-piu.html",
+      "fonte": "https://www.credem.it/content/credem/it/privati-e-famiglie/investimenti-e-previdenza/investimenti/conto-deposito-piu.html",
+      "verifica": "media",
+      "note": "Pagina ufficiale letta il 28 dicembre 2026: per i nuovi clienti chiede stipendio e nuova liquidità, ma in un altro punto lega il 4% anche a un investimento del 30% in prodotti gestiti. Un foglio informativo di settembre 2026 citato dai comparatori parla solo della versione con investimento. Chiedi in filiale se l'investimento è obbligatorio. Si può valutare insieme alla promo Credem Link (200€ Amazon, codice INVERNO).",
+      "profittevole": false,
+      "profitto": "È un tasso su capitale vincolato: con 5.000€ per 6 mesi sono circa 74€ netti, meno il bollo, e serve spostare lo stipendio.",
+      "italia": null
     }
   ],
   "esclusi": [
