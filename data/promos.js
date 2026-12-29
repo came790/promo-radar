@@ -1,6 +1,22 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-28",
+  "aggiornato": "2026-12-29",
   "changelog": [
+    {
+      "data": "2026-12-29",
+      "voci": [
+        "Nuova: Tinaba 'Valore per la Scuola' con il codice TINABASCUOLA: 30€ a chi paga dall'app almeno 60€ di mensa scolastica, più il 5% sulle spese successive aprendo un deposito vincolato (max 200€), adesioni fino al 15 gennaio 2027.",
+        "Tinaba VALOREMESE: terza proroga, ci si può iscrivere fino al 15 gennaio 2027 (prima era il 28 dicembre). Premi invariati.",
+        "Credem Conto Deposito Più: la pagina ufficiale presenta il 4% con stipendio e il 4,25% con investimento come due opzioni separate; aggiunti penale di svincolo e tasso per i già clienti.",
+        "Satispay: un sito di notizie segnala il codice WINTER35 da 35€ fino al 21 marzo 2027, non confermato sul sito ufficiale (che mostra sempre CONTO20 da 20€).",
+        "Variational (airdrop VAR): secondo siti di notizie il programma punti si chiude il 15 gennaio 2027; scadenza dell'iscrizione (27 febbraio) invariata.",
+        "Ricontrollate tutte le altre promo del catalogo (sito ufficiale o comparatori): nessun importo, tasso, requisito o scadenza è cambiato.",
+        "Scade oggi: Poste Buono Premium 4 anni al 4%, nessuna nuova serie trovata. Scadute senza nuova edizione, ancora nella sezione Scadute: ING 4% per 12 mesi, BancoPosta PROMOCONTO, Bitpanda Calendario dell'Avvento, Webank 100€ Amazon, Fideuram Direct buoni Amazon, Findomestic 'L'amicizia ti premia', OKX Deposit Bonus, OKX Card cashback, Kraken Black Friday, XTB azione Enel, BPER e Credem Link cashback.",
+        "Nessuna promo rimossa oggi (nessuna è scaduta da più di 30 giorni). XTB, BPER e Credem Link cashback verranno rimosse dal 31 dicembre, Kraken Black Friday dal 1° gennaio.",
+        "In scadenza nei prossimi 10 giorni: Findomestic Conto Deposito 3% e Fideuram Direct PAC e Presenta un amico (30 dicembre); il 31 dicembre Revolut 20€, Tinaba ROSSOPROFILO, Banco BPM Conto You, SelfyConto (richiesta; attivazione entro l'8 gennaio), Fineco 100 ordini e porta titoli, IBL Porta un amico, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo, Bitpanda BYAPANDA26 e l'offerta Coinbase da 15€; Kraken concorso di Natale il 7 gennaio. Nessuna proroga né edizione 2027 trovata.",
+        "Da ricontrollare: Revolut Risparmio 3,5% (scadenza incerta, sito non raggiungibile); MeglioBanca e AideXa (siti non raggiungibili oggi); Bit2Me (nessuna fonte ufficiale); Banca Progetto e ViViBanca (comparatori con dati diversi dal sito ufficiale); Fineco CashPark 2,25% (sito Fineco non raggiungibile).",
+        "Non inserite: Saxo Trading Bonus 50€ (credito sulle commissioni, importo e date solo da un articolo), ING 'Fino a 120€ di cashback' Ed. VI (solo per alcuni già clienti, adesioni chiuse il 30 novembre), Credem 'Presentaci un amico' e Mediolanum Time Deposit 4% (scadono il 31 dicembre), Crédit Agricole 'Invita un amico' (regolamento non trovato, cifre discordanti)."
+      ]
+    },
     {
       "data": "2026-12-28",
       "voci": [
@@ -278,21 +294,6 @@ window.PROMO_DATA = {
         "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'; dal 7 dicembre illimity è stata incorporata in Banca Ifis), illimity deposito (fonti discordanti), Credem Conto Deposito Più e Mediolanum Time Deposit (non confermati), Scalable Capital 2,60% (tasso variabile, non una promo), N26, isybank e Trading 212 (nessuna promo attiva confermata).",
         "Siti non raggiungibili oggi (BBVA, Revolut, buddybank, Banca Progetto, Cherry Bank, Coinbase, Bybit EU, facile.it): verifiche fatte con comparatori e documenti ufficiali."
       ]
-    },
-    {
-      "data": "2026-12-09",
-      "voci": [
-        "Nessuna nuova promo confermata oggi: le offerte di dicembre trovate sono già nel catalogo o non confermate su fonte ufficiale.",
-        "Cherry Bank Cherry Vincolato: tassi (4,00% a 6 mesi, 4,05% a 12 mesi, fino al 4,35% a 60 mesi) ora confermati sul foglio informativo ufficiale, verifica alzata ad alta; serve il conto corrente online Cherry Bank.",
-        "OKX Deposit Bonus: ultimo giorno domani 10 dicembre (secondo una fonte non ufficiale chiude alle 11:00). OKX bonus di benvenuto: un comparatore indica un'offerta diversa, fino a 150€ in voucher per contratti con leva; fonti discordanti.",
-        "Kraken Bitcoin Reward: precisato che bisogna registrarsi con il codice KRAKEN (o KRAKENPRO per Kraken Pro). Importi e date invariati.",
-        "Crédit Agricole: aggiunta una nota, fonti discordanti sulla durata del vincolo al 4% del conto deposito (4 o 6 mesi). Buoni Amazon invariati.",
-        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel e Kraken Black Friday. CA Auto Bank 3,75% e Tinaba conto deposito finiscono oggi, nessuna proroga annunciata. Restano nella sezione Scadute. Nessuna promo rimossa.",
-        "In scadenza nei prossimi 10 giorni: OKX Deposit Bonus (10 dicembre), BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct, BNL Smash e Findomestic 'L'amicizia ti premia' (15 dicembre), ING 4% per 12 mesi e ING Codice Amico (aperture entro il 20 dicembre), Satispay e BancoPosta (21 dicembre).",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, DeFi con rendimenti nei range indicati, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
-        "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), illimity deposito 4% (fonti discordanti), Credem Conto Deposito Più (non confermato), BPER DiPiù 3,60% (vincolo su nuova liquidità), OKX USDT Deposit Bonus (nessuna fonte ufficiale, scade domani), N26 e isybank (importi non confermati).",
-        "Siti non raggiungibili oggi (BBVA, Revolut, buddybank, Banca Progetto, ponss.it, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
     }
   ],
   "promo": [
@@ -368,8 +369,8 @@ window.PROMO_DATA = {
       ],
       "costi": "Canone 0€ con accredito stipendio o entrate da 1.000€/mese, altrimenti 2€/mese",
       "referral": {
-        "testo": "Si combina con il Codice Amico ING (vedi promo dedicata): 50€ a chi invita e 50€ all'invitato.",
-        "valore": "50€ ad amico"
+        "testo": "Si combina con il Codice Amico ING (vedi promo dedicata): 75€ a chi invita e 75€ all'invitato (Edizione VII, fino al 28 febbraio 2027).",
+        "valore": "75€ ad amico"
       },
       "link": "https://www.ing.it/conto-corrente-arancio/promo-4-per-12-MMC-ed-2.html",
       "fonte": "https://www.ing.it/conto-corrente-arancio/promo-4-per-12-MMC-ed-2.html",
@@ -558,12 +559,12 @@ window.PROMO_DATA = {
       "tempo": "15 minuti + cambio accredito stipendio e domiciliazioni",
       "capitale": "Stipendio da 800€ + somma in deposito vincolato 12 mesi",
       "rischio": "basso",
-      "scadenza": "2026-12-28",
+      "scadenza": "2027-01-15",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-17",
-      "novita": "Precisazioni dal regolamento: possono aderire anche i clienti già attivi; i 20€ iniziali non spettano a chi ha già stipendio e addebito diretto sul conto. Scadenza invariata (28 dicembre).",
+      "aggiornata": "2026-12-29",
+      "novita": "Prorogata di nuovo (terza volta): ci si può iscrivere con il codice VALOREMESE fino al 15 gennaio 2027 (prima era il 28 dicembre). Premi invariati.",
       "requisiti": [
-        "Registrarsi su Tinaba inserendo il codice VALOREMESE entro il 28 dicembre 2026",
+        "Registrarsi su Tinaba inserendo il codice VALOREMESE entro il 15 gennaio 2027",
         "Accreditare uno stipendio o pensione di almeno 800€ al mese (non valgono più accrediti piccoli sommati)",
         "Domiciliare almeno un addebito diretto (SDD) da almeno 20€",
         "Attivare un Conto Deposito vincolato a 12 mesi entro 60 giorni dall'adesione e tenerlo attivo"
@@ -578,13 +579,13 @@ window.PROMO_DATA = {
       ],
       "costi": "Piano Start 0€",
       "referral": {
-        "testo": "Programma 'Invita un amico' (regolamento ufficiale, fino al 28 dicembre 2026): 10€ a chi invita con piano Start (20€ con Premium) e 10€ all'amico, che deve ricaricare almeno 20€ entro 30 giorni.",
+        "testo": "Programma 'Invita un amico' (regolamento ufficiale, indicato fino al 28 dicembre 2026; nessuna proroga trovata): 10€ a chi invita con piano Start (20€ con Premium) e 10€ all'amico, che deve ricaricare almeno 20€ entro 30 giorni.",
         "valore": "10-20€ ad amico"
       },
       "link": "https://www.tinaba.bancaprofilo.it/",
       "fonte": "https://tinaba.bancaprofilo.it/promozioni-e-regolamenti-valore",
       "verifica": "alta",
-      "note": "Regolamento sulla pagina ufficiale Tinaba (riletto il 17 dicembre 2026): periodo dal 12 ottobre al 28 dicembre 2026, dopo una prima proroga al 31 ottobre e una seconda al 30 novembre. Alcuni comparatori indicano ancora il 30 novembre. Il valore stimato (80€) è un esempio con 100€ di bollette al mese.",
+      "note": "Regolamento sulla pagina ufficiale Tinaba (riletto il 29 dicembre 2026): periodo dal 12 ottobre 2026 al 15 gennaio 2027, dopo tre proroghe (31 ottobre, 30 novembre, 28 dicembre). Il programma 'Invita un amico' non è citato nella pagina e la sua proroga non è confermata. Il valore stimato (80€) è un esempio con 100€ di bollette al mese.",
       "profittevole": true,
       "profitto": "Nessuna spesa extra: 20€ subito e il 5% di bollette che paghi comunque (es. 100€/mese = 5€/mese). Devi però spostare stipendio e domiciliazioni e vincolare una somma per 12 mesi.",
       "italia": null
@@ -665,6 +666,46 @@ window.PROMO_DATA = {
       "note": "Regolamento 'Vipdistrict' letto sulla pagina ufficiale Tinaba 'promozioni e regolamenti' il 22 dicembre 2026 (iniziativa partita nel 2022, prorogata più volte, ora fino al 31 luglio 2027). Sulla stessa pagina c'è anche il codice TINABASDA da 10€ con le stesse regole: TINABAVIP21 vale di più.",
       "profittevole": true,
       "profitto": "Ricarichi 50€ che restano tuoi e ricevi 20€ senza stipendio né spese; il bonus però va speso nei canali indicati dall'app.",
+      "italia": null
+    },
+    {
+      "id": "tinaba-scuola-30",
+      "nome": "Tinaba Valore per la Scuola: 30€ sulla mensa scolastica (codice TINABASCUOLA)",
+      "provider": "Tinaba (Banca Profilo)",
+      "categoria": "conto",
+      "valore": "30€ + 5% sulle spese per la mensa (max 200€)",
+      "valoreStima": 30,
+      "sintesi": "Per i genitori: chi paga almeno 60€ di mensa scolastica (o retta che la comprende) dall'app Tinaba riceve 30€ di cashback; aprendo anche un deposito vincolato a 12 mesi ottiene il 5% sulle spese di mensa successive, fino a 200€ in tutto.",
+      "facilita": 3,
+      "tempo": "15 minuti + modulo in app e pagamento della mensa",
+      "capitale": "Nessuno per i 30€ (paghi la mensa che pagheresti comunque); deposito vincolato 12 mesi per il 5%",
+      "rischio": "basso",
+      "scadenza": "2027-01-15",
+      "aggiunta": "2026-12-29",
+      "aggiornata": "2026-12-29",
+      "novita": "",
+      "requisiti": [
+        "Essere già cliente Tinaba/Banca Profilo al 1° settembre 2026 oppure registrarsi all'app Tinaba con il codice invito TINABASCUOLA entro il 15 gennaio 2027",
+        "Aderire compilando il modulo nell'app Tinaba (dal 22 dicembre 2026 solo in app)",
+        "Pagare dall'app almeno 60€ per la mensa scolastica (o una retta che comprende la mensa) con addebito diretto SDD, PagoPA nell'app, carta prepagata collegata o bonifico dalla sezione Operazioni",
+        "Per il 5% in più: aprire un Conto Deposito vincolato a 12 mesi entro il 31 luglio 2027 e tenerlo attivo"
+      ],
+      "termini": [
+        "Cashback iniziale di 30€, pagato entro il 15 del mese dopo la spesa",
+        "5% solo sulle spese di mensa fatte dopo l'apertura del deposito vincolato, pagato ogni mese",
+        "Massimo 200€ a persona compresi i 30€ iniziali; spese valide dal 1° settembre 2026 al 31 luglio 2027",
+        "Plafond complessivo 20.000€: la promo può finire prima",
+        "Non vale per chi ha già aderito alla promo 'Welfare Scuola EARLY BIRD'; si somma alle altre promo Tinaba",
+        "Non valgono i pagamenti PagoPA fatti fuori dall'app né i bonifici a un IBAN diverso da quello indicato nel modulo; il conto deve restare attivo fino al pagamento"
+      ],
+      "costi": "Piano Start 0€",
+      "referral": null,
+      "link": "https://www.tinaba.bancaprofilo.it/",
+      "fonte": "https://tinaba.bancaprofilo.it/promozioni-e-regolamenti-valore",
+      "verifica": "alta",
+      "note": "Regolamento letto sulla pagina ufficiale Tinaba il 29 dicembre 2026: adesioni dal 1° settembre 2026 al 15 gennaio 2027, dopo quattro proroghe. Utile solo a chi ha figli che usano la mensa scolastica. Importo minimo e tasso del deposito vincolato non sono indicati nel regolamento.",
+      "profittevole": true,
+      "profitto": "Paghi dall'app una mensa che pagheresti comunque (almeno 60€) e ricevi 30€, cioè la metà di quella spesa; il 5% in più richiede invece di vincolare soldi per 12 mesi.",
       "italia": null
     },
     {
@@ -1937,8 +1978,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2027-06-30",
       "aggiunta": "2026-11-17",
-      "aggiornata": "2026-12-25",
-      "novita": "Il regolamento ufficiale del programma Welcome è stato prorogato fino al 30 giugno 2027 (prima 31 dicembre 2026). Il codice CONTO20 da 20€ resta valido.",
+      "aggiornata": "2026-12-29",
+      "novita": "Segnalato da un sito di notizie un nuovo codice WINTER35 da 35€ (spesa minima 5€, fino al 21 marzo 2027), non ancora confermato sul sito ufficiale, che mostra sempre CONTO20 da 20€.",
       "requisiti": [
         "Non essere mai stato registrato su Satispay",
         "Inserire il codice CONTO20 durante la registrazione (dopo non si può aggiungere) e completarla entro 2 giorni",
@@ -1948,6 +1989,7 @@ window.PROMO_DATA = {
         "Il bonus è credito da spendere nei negozi Satispay: non si trasferisce sul conto né si invia ad altri utenti",
         "Non contano ricariche telefoniche, bollettini, PagoPA, gift card, bollo auto, donazioni, invii ad amici, salvadanai e investimenti",
         "Il codice ALBA35 da 35€ valeva fino al 21 dicembre 2026 ed è terminato",
+        "Secondo un articolo di Tom's Hardware del 21 dicembre 2026 esiste anche il codice WINTER35 (35€ con budget impostato e almeno 5€ di spesa entro 30 giorni, valido fino al 21 marzo 2027): non compare sul sito ufficiale, che mostra solo CONTO20, quindi controlla in app prima di registrarti",
         "Il regolamento ufficiale del programma Welcome ora vale fino al 30 giugno 2027 (prima indicava il 31 dicembre 2026); Satispay può cambiare o fermare il codice prima, con preavviso",
         "Il sito ufficiale non indica la spesa minima per CONTO20 (con ALBA35 erano 5€): controlla in app prima di registrarti"
       ],
@@ -1956,7 +1998,7 @@ window.PROMO_DATA = {
       "link": "https://satispay.com/it-it/",
       "fonte": "https://satispay.com/it-it/",
       "verifica": "alta",
-      "note": "Il 25 dicembre 2026 la home ufficiale satispay.com/it-it mostra ancora 'Accedi con il codice CONTO20 e ottieni 20€ di benvenuto', senza data di fine per il codice; il regolamento del programma Welcome (https://satispay.com/en-it/legal-hub/programs/welcome-bonus/) ora indica validità fino al 30/06/2027. Nessun nuovo codice da 35€ trovato dopo ALBA35.",
+      "note": "Il 29 dicembre 2026 la home ufficiale satispay.com/it-it mostra ancora '20€ di benvenuto con il codice CONTO20', senza data di fine per il codice; il regolamento del programma Welcome (https://satispay.com/en-it/legal-hub/programs/welcome-bonus/) indica validità fino al 30/06/2027. Il codice WINTER35 da 35€ è riportato solo da Tom's Hardware (pagina non leggibile, letto solo l'estratto): non confermato.",
       "profittevole": true,
       "profitto": "Con una piccola spesa ricevi 20€ di credito da usare nei negozi che accettano Satispay.",
       "italia": null
@@ -3944,8 +3986,8 @@ window.PROMO_DATA = {
       "rischio": "alto",
       "scadenza": "2027-02-27",
       "aggiunta": "2026-12-26",
-      "aggiornata": "2026-12-28",
-      "novita": "Confermato dai documenti ufficiali di Variational: il token VAR viene distribuito sulla rete Arc il 20 gennaio 2027 e ci si iscrive all'airdrop entro il 27 febbraio 2027 (salvo date successive annunciate). Verifica alzata ad alta.",
+      "aggiornata": "2026-12-29",
+      "novita": "Secondo diversi siti di notizie il programma punti Variational termina il 15 gennaio 2027 (dato non presente nei documenti ufficiali). Termini dell'airdrop ricontrollati: scadenza del 27 febbraio invariata.",
       "requisiti": [
         "Avere almeno 1 punto Variational/Omni (si ottengono facendo trading sulla piattaforma)",
         "Collegare a omni.variational.io lo stesso wallet usato per fare trading",
@@ -3955,6 +3997,7 @@ window.PROMO_DATA = {
         "Avere punti non garantisce un importo noto: la conversione punti→VAR non è ufficiale (un sito stima circa 27,7 VAR per punto, dato non confermato)",
         "Lancio del token (TGE) annunciato per il 20 gennaio 2027 sulla rete Arc (di Circle), poi su altre reti; la data era già stata rinviata una volta dal quarto trimestre 2026",
         "Chi firma entro il 7 gennaio riceve i token al lancio; chi firma dal 7 gennaio al 27 febbraio li riceve il 1° marzo 2027; le assegnazioni di chi non firma vengono bruciate il 4 marzo 2027",
+        "Secondo siti di notizie (non nei documenti ufficiali) il programma punti si chiude il 15 gennaio 2027: dopo quella data non si accumulano più punti",
         "Offerta totale 1 miliardo di VAR: 32% all'airdrop, sbloccato tutto al lancio; team (20%) e investitori (30%) bloccati 12 mesi, riserva ecosistema 18%",
         "I termini possono richiedere la verifica dell'identità (KYC) e applicare restrizioni per paese",
         "Il prezzo del token al lancio non è noto e può scendere molto: il valore dell'airdrop non è stimabile",
@@ -3988,8 +4031,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-12-28",
-      "aggiornata": "2026-12-28",
-      "novita": "",
+      "aggiornata": "2026-12-29",
+      "novita": "Chiarito dalla pagina ufficiale: il 4% con stipendio e il 4,25% con investimento sono due opzioni separate. Aggiunti la penale di svincolo (0,033 per mille al giorno, minimo 100€) e il 4% a 6 mesi per i già clienti che investono il 30%.",
       "requisiti": [
         "Essere nuovo cliente Credem (mai stato cliente o senza rapporti da più di 18 mesi)",
         "Aprire un conto corrente Credem con accredito dello stipendio o della pensione",
@@ -4000,16 +4043,16 @@ window.PROMO_DATA = {
         "4% annuo lordo (circa 2,96% netto dopo la ritenuta del 26%), per 6 mesi",
         "4,25% lordo se investi in più almeno il 30% della somma in fondi, SICAV, polizze o gestioni (con rischio di mercato e costi)",
         "Nuova liquidità = soldi arrivati in Credem nei 60 giorni prima della richiesta con bonifico, contanti o assegni; le uscite oltre 5.000€ nello stesso periodo vengono tolte",
-        "Svincolo anticipato con penale di almeno 100€; la pagina non è chiara su quali interessi si ricevono in quel caso",
+        "Svincolo anticipato con penale pari allo 0,033 per mille del deposito per ogni giorno mancante, con un minimo di 100€",
         "La pagina non indica una data di fine dell'offerta",
-        "Ai già clienti Credem offre tassi più bassi (3% a 6 o 12 mesi, 3,50% con PAC)"
+        "Ai già clienti Credem offre tassi più bassi (3% a 6 mesi online, 3% a 12 mesi con stipendio, 3,50% a 12 mesi con PAC; 4% a 6 mesi solo investendo il 30% in prodotti gestiti)"
       ],
       "costi": "Costi del conto corrente secondo il foglio informativo (non indicati sulla pagina); imposta di bollo 0,20% annuo sul deposito",
       "referral": null,
       "link": "https://www.credem.it/content/credem/it/privati-e-famiglie/investimenti-e-previdenza/investimenti/conto-deposito-piu.html",
       "fonte": "https://www.credem.it/content/credem/it/privati-e-famiglie/investimenti-e-previdenza/investimenti/conto-deposito-piu.html",
       "verifica": "media",
-      "note": "Pagina ufficiale letta il 28 dicembre 2026: per i nuovi clienti chiede stipendio e nuova liquidità, ma in un altro punto lega il 4% anche a un investimento del 30% in prodotti gestiti. Un foglio informativo di settembre 2026 citato dai comparatori parla solo della versione con investimento. Chiedi in filiale se l'investimento è obbligatorio. Si può valutare insieme alla promo Credem Link (200€ Amazon, codice INVERNO).",
+      "note": "Pagina ufficiale riletta il 29 dicembre 2026: il 4% con stipendio e il 4,25% con investimento del 30% sono presentati come due opzioni separate, quindi l'investimento non sembra obbligatorio per il 4%. Un foglio informativo di settembre 2026 citato dai comparatori parla però solo della versione con investimento: chiedi conferma in filiale. Si può valutare insieme alla promo Credem Link (200€ Amazon, codice INVERNO).",
       "profittevole": false,
       "profitto": "È un tasso su capitale vincolato: con 5.000€ per 6 mesi sono circa 74€ netti, meno il bollo, e serve spostare lo stipendio.",
       "italia": null
