@@ -1,6 +1,21 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-29",
+  "aggiornato": "2026-12-30",
   "changelog": [
+    {
+      "data": "2026-12-30",
+      "voci": [
+        "Nuova: Poste Italiane Deposito Supersmart Plus al 3,50% lordo a scadenza sul Libretto Smart, per chi ha l'Opzione Risparmio Smart (aperta dal 15 novembre a chi ha Conto BancoPosta o Postepay Evolution da almeno 6 mesi). Verifica media: durata (181 giorni) e tetto (10.000€) solo da comparatori.",
+        "ioinBanca ioinpiù: la pagina ufficiale indica ora che il vincolo a 12 mesi al 2,50% è offerto alla nuova raccolta fino al 4 febbraio 2027, mentre la nota legale dice ancora 31 dicembre 2026. Tassi invariati, scadenza in catalogo lasciata al 31 dicembre.",
+        "Satispay: anche qualebanca.com riporta il codice WINTER35 da 35€ fino al 21 marzo 2027, ma il sito ufficiale mostra sempre e solo CONTO20 da 20€: resta da confermare in app.",
+        "Ricontrollate tutte le altre promo del catalogo (sito ufficiale o comparatori): nessun importo, tasso, requisito o scadenza è cambiato. Rendimenti DeFi (Sky, Aave, Morpho, Maple) dentro gli intervalli indicati.",
+        "Scadono oggi senza proroga né nuova edizione: Findomestic Conto Deposito 3% (dal 1° gennaio il tasso è 2,50% lordo fino al 30 giugno 2027), Fideuram Direct PAC con quote raddoppiate e Presenta un amico 4%. Nessuna nuova serie di Buoni Premium Poste dopo il 29 dicembre.",
+        "Scadute senza nuova edizione, ancora nella sezione Scadute: Poste Buono Premium 4 anni, ING 4% per 12 mesi, BancoPosta PROMOCONTO, Bitpanda Calendario dell'Avvento, Webank 100€ Amazon, Fideuram Direct buoni Amazon, Findomestic 'L'amicizia ti premia', OKX Deposit Bonus, OKX Card cashback, Kraken Black Friday, XTB azione Enel, BPER e Credem Link cashback.",
+        "Nessuna promo rimossa oggi (nessuna è scaduta da più di 30 giorni). XTB, BPER e Credem Link cashback verranno rimosse dal 31 dicembre, Kraken Black Friday dal 1° gennaio.",
+        "In scadenza nei prossimi 10 giorni: il 31 dicembre Revolut 20€, Tinaba ROSSOPROFILO, Banco BPM Conto You, SelfyConto (richiesta; attivazione entro l'8 gennaio), Fineco 100 ordini e porta titoli, IBL Porta un amico, MeglioBanca, Mediobanca Premier, ioinBanca, Freedom24, Bitvavo, Bitpanda BYAPANDA26 e l'offerta Coinbase da 15€; Kraken concorso di Natale il 7 gennaio. Nessuna proroga né edizione 2027 trovata.",
+        "Da ricontrollare: Revolut Risparmio 3,5% (scadenza incerta, sito non raggiungibile); MeglioBanca (sito non raggiungibile); Banca Progetto (qualebanca dice 4% solo per i nuovi clienti, il sito ufficiale per nuovi e già clienti); ViViBanca (dati discordanti; il sito segnala home banking e app temporaneamente sospesi); Trading 212 invita un amico (termini ufficiali non leggibili).",
+        "Non inserite: Gate Europe bonus di benvenuto fino a 150 USDC e premi sui depositi di fine anno (autorizzata MiCA a Malta, ma l'Italia non è confermata tra i Paesi serviti e la scadenza viene solo da un comparatore), SwissBorg e Bitstack invita un amico (importi incerti o minimi), ING 'Porta lo stipendio' (solo un post di forum)."
+      ]
+    },
     {
       "data": "2026-12-29",
       "voci": [
@@ -279,20 +294,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
         "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), Fideuram Cash Deposit 4% con Direct Advisory (richiede consulenza a pagamento), illimity Conto Premium 2% (meno di 2 mesi di promo), BPER 'Porta un amico' 30€ in voucher sport e Santander IoPosso (non confermate), Bitvavo 25€ (solo link affiliati).",
         "Siti non raggiungibili oggi (BBVA, Revolut, Banca Progetto, Cherry Bank, Coinbase, Bitvavo, Bybit EU, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-12-10",
-      "voci": [
-        "Nuova: Tyche Bank ContoTe vincolato al 4% lordo a 6, 12, 18 e 24 mesi (minimo 10.000€, non svincolabile), confermato sul foglio informativo ufficiale del 17 novembre 2026.",
-        "DeFi: Morpho in salita, ora circa 3,4-4,5% (Ethereum circa 4,2-4,3%, Base fino a circa 4,5%). Aave USDC (3,0-3,3%), Sky sUSDS (3,8%) e Maple (circa 5,1%) invariati.",
-        "ING Codice Amico: corretti i termini dal regolamento ufficiale (ammessi gli ex clienti che non hanno chiuso un conto ING dal 1° novembre 2023; anche chi invita deve spendere 150€ con carta ING). Importi invariati.",
-        "Crédit Agricole: il sito ufficiale conferma canone gratis per 9 mesi e deposito al 4% per 6 mesi, tolti i dubbi dalle note. Revolut 20€: chiuso il concorso collegato con buoni Amazon (iscrizioni fino al 9 dicembre), bonus invariato. Bitpanda Calendario dell'Avvento: precisati premi ed esclusioni.",
-        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday, CA Auto Bank 3,75% e Tinaba conto deposito (9 dicembre). OKX Deposit Bonus finisce oggi senza nuove campagne annunciate. Restano nella sezione Scadute. Nessuna promo rimossa.",
-        "In scadenza nei prossimi 10 giorni: BBVA 4%+4% e Webank 100€ Amazon (11 dicembre), Fideuram Direct, BNL Smash e Findomestic 'L'amicizia ti premia' (15 dicembre), ING 4% per 12 mesi e ING Codice Amico (aperture entro il 20 dicembre), Satispay e BancoPosta (21 dicembre).",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
-        "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'; dal 7 dicembre illimity è stata incorporata in Banca Ifis), illimity deposito (fonti discordanti), Credem Conto Deposito Più e Mediolanum Time Deposit (non confermati), Scalable Capital 2,60% (tasso variabile, non una promo), N26, isybank e Trading 212 (nessuna promo attiva confermata).",
-        "Siti non raggiungibili oggi (BBVA, Revolut, buddybank, Banca Progetto, Cherry Bank, Coinbase, Bybit EU, facile.it): verifiche fatte con comparatori e documenti ufficiali."
       ]
     }
   ],
@@ -1998,7 +1999,7 @@ window.PROMO_DATA = {
       "link": "https://satispay.com/it-it/",
       "fonte": "https://satispay.com/it-it/",
       "verifica": "alta",
-      "note": "Il 29 dicembre 2026 la home ufficiale satispay.com/it-it mostra ancora '20€ di benvenuto con il codice CONTO20', senza data di fine per il codice; il regolamento del programma Welcome (https://satispay.com/en-it/legal-hub/programs/welcome-bonus/) indica validità fino al 30/06/2027. Il codice WINTER35 da 35€ è riportato solo da Tom's Hardware (pagina non leggibile, letto solo l'estratto): non confermato.",
+      "note": "Il 29 dicembre 2026 la home ufficiale satispay.com/it-it mostra ancora '20€ di benvenuto con il codice CONTO20', senza data di fine per il codice; il regolamento del programma Welcome (https://satispay.com/en-it/legal-hub/programs/welcome-bonus/) indica validità fino al 30/06/2027. Il codice WINTER35 da 35€ è riportato solo da Tom's Hardware (pagina non leggibile, letto solo l'estratto): non confermato. Il 30 dicembre 2026 anche qualebanca.com (verifica del 23 dicembre) riporta WINTER35 da 35€ (solo da app, spesa minima 5€ entro 30 giorni, registrazione entro il 21/03/2027), ma il sito ufficiale non lo cita ancora.",
       "profittevole": true,
       "profitto": "Con una piccola spesa ricevi 20€ di credito da usare nei negozi che accettano Satispay.",
       "italia": null
@@ -3154,8 +3155,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": "2026-12-31",
       "aggiunta": "2026-12-04",
-      "aggiornata": "2026-12-22",
-      "novita": "Tassi in calo: il vincolo a 6 mesi scende dal 4% al 3% lordo e quello a 12 mesi dal 4,50% al 2,50%.",
+      "aggiornata": "2026-12-30",
+      "novita": "Sulla pagina ufficiale compare ora una seconda data: il vincolo a 12 mesi al 2,50% sarebbe offerto alla nuova raccolta fino al 4 febbraio 2027 (la nota legale dice ancora 31 dicembre 2026). Tassi invariati.",
       "requisiti": [
         "Essere nuovo cliente, oppure già cliente consumatore residente in Italia che porta soldi nuovi da un'altra banca (accreditati nei 30 giorni prima del versamento sul deposito)",
         "Aprire il conto deposito ioinpiù online (SPID o CIE) entro il 31 dicembre 2026",
@@ -3166,6 +3167,7 @@ window.PROMO_DATA = {
         "Interessi pagati alla scadenza, con il 26% di tasse",
         "Lo svincolo anticipato è previsto solo dal 13° mese (con penale del 50% degli interessi): sul vincolo a 6 mesi i soldi restano bloccati",
         "Offerta valida fino a esaurimento del plafond disponibile",
+        "Date discordanti sulla pagina ufficiale: la nota legale dice 'valida fino al 31/12/2026', ma un riquadro accanto al vincolo a 12 mesi (2,50%) indica 'offerta riservata alla nuova raccolta fino al 04/02/2027': il 12 mesi potrebbe restare aperto anche a gennaio, chiedi conferma prima di versare",
         "Depositi protetti dal Fondo Interbancario fino a 100.000€"
       ],
       "costi": "Nessuna spesa di apertura, gestione o chiusura; imposta di bollo 0,20% annuo sul capitale.",
@@ -3173,7 +3175,7 @@ window.PROMO_DATA = {
       "link": "https://www.ioinbanca.it/conto-deposito",
       "fonte": "https://www.ioinbanca.it/conto-deposito",
       "verifica": "alta",
-      "note": "Tassi letti sulla pagina ufficiale il 22 dicembre 2026 (pagina aggiornata il 21 dicembre): il 4% e il 4,50% non compaiono più. La stessa pagina in un punto parla di tassi 'dal 2,00% fino al 2,50%', in contrasto con la tabella (6 mesi al 3%): controlla il tasso in fase di apertura. Foglio informativo non letto. È una banca diversa da MeglioBanca (Banca Popolare del Frusinate), già in catalogo.",
+      "note": "Tassi letti sulla pagina ufficiale il 22 dicembre 2026 e riletti il 30 dicembre 2026: il 4% e il 4,50% non compaiono più. La stessa pagina in un punto parla di tassi 'dal 2,00% fino al 2,50%', in contrasto con la tabella (6 mesi al 3%): controlla il tasso in fase di apertura. Foglio informativo non letto. È una banca diversa da MeglioBanca (Banca Popolare del Frusinate), già in catalogo.",
       "profittevole": false,
       "profitto": "È un tasso su capitale vincolato e ormai nella media: 10.000€ rendono circa 111€ netti in 6 mesi o circa 185€ netti in 12 mesi (prima del bollo).",
       "italia": null
@@ -4055,6 +4057,46 @@ window.PROMO_DATA = {
       "note": "Pagina ufficiale riletta il 29 dicembre 2026: il 4% con stipendio e il 4,25% con investimento del 30% sono presentati come due opzioni separate, quindi l'investimento non sembra obbligatorio per il 4%. Un foglio informativo di settembre 2026 citato dai comparatori parla però solo della versione con investimento: chiedi conferma in filiale. Si può valutare insieme alla promo Credem Link (200€ Amazon, codice INVERNO).",
       "profittevole": false,
       "profitto": "È un tasso su capitale vincolato: con 5.000€ per 6 mesi sono circa 74€ netti, meno il bollo, e serve spostare lo stipendio.",
+      "italia": null
+    },
+    {
+      "id": "poste-supersmart-plus-3-5",
+      "nome": "Poste Italiane: Deposito Supersmart Plus al 3,50% sul Libretto Smart",
+      "provider": "Poste Italiane / Cassa Depositi e Prestiti",
+      "categoria": "liquidita",
+      "valore": "3,50% lordo a scadenza (181 giorni secondo i comparatori)",
+      "valoreStima": 0,
+      "sintesi": "Sul Libretto Smart di Poste puoi accantonare somme nel Deposito Supersmart Plus, che rende il 3,50% lordo pagato alla scadenza. È riservato a chi ha attivato l'Opzione Risparmio Smart, aperta dal 15 novembre 2026 a tutti i titolari di Conto BancoPosta o Postepay Evolution da almeno 6 mesi.",
+      "facilita": 3,
+      "tempo": "15 minuti in app o in ufficio postale (se hai già conto BancoPosta e Libretto Smart)",
+      "capitale": "Da 500€ (multipli di 50€) fino a 10.000€ per libretto secondo i comparatori, bloccati fino alla scadenza",
+      "rischio": "basso",
+      "scadenza": null,
+      "aggiunta": "2026-12-30",
+      "aggiornata": "2026-12-30",
+      "novita": "",
+      "requisiti": [
+        "Essere maggiorenni e avere un Libretto Smart monointestato",
+        "Avere un Conto BancoPosta, un BancoPosta a Opzione monointestato o una Postepay Evolution aperti da almeno 6 mesi, con la stessa intestazione del libretto",
+        "Attivare l'Opzione Risparmio Smart: deve essere attiva al momento di ogni accantonamento nel Supersmart Plus",
+        "Accantonare la somma nel Deposito Supersmart Plus dall'app, dal sito poste.it o in ufficio postale"
+      ],
+      "termini": [
+        "Tasso 3,50% annuo lordo pagato alla scadenza dell'accantonamento (avviso ufficiale Poste/CDP del 13 novembre 2026)",
+        "Durata di 181 giorni, importo minimo 500€ e massimo 10.000€ per libretto: dati riportati da comparatori (Selectra, Altroconsumo), non presenti nell'avviso ufficiale; a inizio 2026 alcune fonti indicavano un tetto di 50.000€, quindi controlla in app",
+        "Le offerte Supersmart possono essere sospese o cambiate da CDP in qualsiasi momento (il Plus a 181 giorni è già stato sospeso il 15 settembre 2026 e riaperto il 29 settembre)",
+        "Interessi tassati al 26% (come per i conti); sul libretto si paga l'imposta di bollo prevista dalla legge: controlla il foglio informativo",
+        "Garanzia dello Stato italiano tramite Cassa Depositi e Prestiti",
+        "Lo stesso avviso indica anche Supersmart Young (18-35 anni) e Pensione (pensione INPS accreditata) al 3,25%, Rinnova al 2,50% e Open al 2,25%, tutti a scadenza"
+      ],
+      "costi": "Libretto Smart senza canone (imposta di bollo di legge); serve un Conto BancoPosta o una Postepay Evolution, con i loro costi",
+      "referral": null,
+      "link": "https://www.poste.it/opzione-risparmio-smart",
+      "fonte": "https://www.media.poste.it/5e293b2e-bf9a-4e39-9d18-b21080bee593/web/avviso-condizioni-libretti",
+      "verifica": "media",
+      "note": "Tasso e requisiti letti il 30 dicembre 2026 sull'avviso ufficiale Poste del 13 novembre 2026; durata (181 giorni) e importi minimo/massimo vengono da comparatori (Selectra, Altroconsumo di ottobre 2026) e il sito poste.it non era raggiungibile. Non è una promo a tempo ma un'offerta che CDP può modificare.",
+      "profittevole": false,
+      "profitto": "È un tasso su capitale bloccato: 10.000€ per 181 giorni rendono circa 174€ lordi, circa 128€ netti dopo il 26%.",
       "italia": null
     }
   ],
