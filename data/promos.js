@@ -1,6 +1,23 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-30",
+  "aggiornato": "2026-12-31",
   "changelog": [
+    {
+      "data": "2026-12-31",
+      "voci": [
+        "Prorogata: Banco BPM Conto You con 100€ in buoni Amazon, ora per chi richiede il conto entro il 31 marzo 2027 (carta entro il 15 aprile, spese da 1.000€ entro il 16 giugno 2027), secondo il nuovo regolamento ufficiale del 23 dicembre.",
+        "Prorogata secondo i comparatori (qualebroker e qualebanca): Fineco 100 ordini gratis con codice OM100QB, registrazione entro il 31 dicembre 2027. Non confermato sul sito Fineco, verifica media.",
+        "Nuova: Kraken Pro, 10$ in Bitcoin con il codice BONUS10 per i nuovi account aperti dal 1° gennaio al 31 marzo 2027 che depositano e scambiano almeno 10$ entro 14 giorni (massimo 5.000 premi).",
+        "Bybit EU: terminata il 23 dicembre l'offerta di benvenuto della Bybit Card; i regali di benvenuto fino a 30 USDC non valgono per chi si registra con un codice invito.",
+        "ViViBanca: il sito ufficiale avvisa che home banking e app sono temporaneamente sospesi per un guasto informatico. Tasso invariato.",
+        "Rimosse perché scadute da più di 30 giorni: XTB azione Enel, BPER cashback 100€ e Credem Link cashback (tutte finite il 30 novembre). Kraken Black Friday verrà rimossa dal 1° gennaio.",
+        "Ricontrollate tutte le altre promo del catalogo (sito ufficiale o comparatori): nessun importo, tasso, requisito o scadenza è cambiato. Rendimenti DeFi (Sky, Aave, Morpho, Maple) dentro gli intervalli indicati.",
+        "Scadono oggi senza proroga né nuova edizione trovata: Revolut 20€, Tinaba ROSSOPROFILO, SelfyConto (richiesta; contratto e carta entro l'8 gennaio), Fineco porta titoli, IBL Porta un amico, MeglioBanca (sito non raggiungibile), Mediobanca Premier 4%, ioinBanca (un banner ufficiale indica il 4 febbraio 2027 per il 12 mesi), Freedom24, Bitvavo, Bitpanda BYAPANDA26 e l'offerta Coinbase da 15€.",
+        "Scadute ieri senza nuova edizione: Findomestic Conto Deposito 3% (dal 1° gennaio 2,50%), Fideuram Direct PAC con quote raddoppiate e Presenta un amico 4% (chi ha aperto entro il 30 dicembre può chiedere il Cash Deposit fino al 31 gennaio). Le altre scadute restano nella sezione Scadute.",
+        "In scadenza nei prossimi 10 giorni: Kraken concorso di Natale e prima scadenza di firma dell'airdrop Variational (7 gennaio).",
+        "Da ricontrollare: Revolut (pagine ufficiali di nuove offerte da 20€ per il 2027 individuate ma non leggibili); Satispay WINTER35 da 35€ (confermato da più comparatori, non ancora sul sito ufficiale); Revolut Risparmio 3,5% (scadenza incerta); Crédit Agricole (comparatori con dettagli diversi sul deposito al 4%).",
+        "Non inserite: BBVA Passaparola 10€ (sito ufficiale non leggibile; cumulabilità con il 4,25% non chiara), Mediolanum Codice Presentatore (gift card da 10€ con 1.500€ da versare, solo comparatore), Solution Bank Conto Yes (fonti discordanti sui tassi), Gate (Italia non confermata tra i Paesi serviti)."
+      ]
+    },
     {
       "data": "2026-12-30",
       "voci": [
@@ -277,23 +294,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, DeFi e airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
         "Non inserite: Scalable Capital 4,50% a 4 mesi (solo con abbonamento PRIME+ a pagamento), Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), Credem Conto Deposito Più (fonti discordanti), N26 invita un amico (importo non indicato per l'Italia), airdrop Jumper e altri non confermati.",
         "Siti non raggiungibili oggi (BBVA, Revolut, Coinbase, Banca Progetto, Cherry Bank, Bybit EU, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-12-11",
-      "voci": [
-        "Nuove: Fideuram Direct PAC in ETF con quote raddoppiate (fino a 300€ sui primi 3 versamenti, entro il 30 dicembre) e Fideuram Direct 'Presenta un amico' (Cash Deposit al 4% lordo per 6 mesi fino a 20.000€, a te e all'amico), confermate sul sito ufficiale.",
-        "CA Auto Bank: nuova edizione del Conto Remunerato al 4% lordo fino al 25 febbraio 2027 con il codice XMAS2026 (prima 3,75% fino al 9 dicembre).",
-        "Tinaba conto deposito: promo prorogata al 12 gennaio 2027, tassi invariati.",
-        "Findomestic Conto Deposito: dopo il 3% il tasso sarà del 2,50% lordo fino al 30 giugno 2027. Findomestic 'L'amicizia ti premia': confermata sul regolamento ufficiale, verifica alzata ad alta.",
-        "DeFi: Morpho in calo su Ethereum (circa 2,8-2,9%), ora circa 2,8-4,6%. Aave USDC (circa 3,1-3,3%), Sky sUSDS (3,8%) e Maple (circa 5%) invariati.",
-        "OKX Deposit Bonus: confermata la chiusura del 10 dicembre, nessuna nuova edizione. Kraken invita un amico: la pagina ufficiale indica 15 giorni per i requisiti, il regolamento 30 (aggiunto nelle note).",
-        "Ultimo giorno oggi: BBVA 4%+4% e Webank 100€ Amazon, nessuna proroga trovata.",
-        "Scadute, nessuna nuova edizione trovata: BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday e OKX Deposit Bonus. Restano nella sezione Scadute. Nessuna promo rimossa.",
-        "In scadenza nei prossimi 10 giorni: Fideuram Direct buoni Amazon, BNL Smash, Findomestic 'L'amicizia ti premia' e vincoli del Conto Deposito CA Auto Bank (15 dicembre), ING 4% per 12 mesi e ING Codice Amico (20 dicembre), Satispay e BancoPosta (21 dicembre).",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
-        "Non inserite: Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), Fideuram Cash Deposit 4% con Direct Advisory (richiede consulenza a pagamento), illimity Conto Premium 2% (meno di 2 mesi di promo), BPER 'Porta un amico' 30€ in voucher sport e Santander IoPosso (non confermate), Bitvavo 25€ (solo link affiliati).",
-        "Siti non raggiungibili oggi (BBVA, Revolut, Banca Progetto, Cherry Bank, Coinbase, Bitvavo, Bybit EU, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
       ]
     }
   ],
@@ -716,33 +716,33 @@ window.PROMO_DATA = {
       "categoria": "conto",
       "valore": "100€ Amazon",
       "valoreStima": 100,
-      "sintesi": "Buono Amazon da 100€ aprendo Conto You entro il 31 dicembre 2026, richiedendo la carta di debito Mastercard e spendendo 1.000€ in due mesi.",
+      "sintesi": "Buono Amazon da 100€ aprendo Conto You entro il 31 marzo 2027, richiedendo la carta di debito Mastercard entro il 15 aprile 2027 e spendendo 1.000€ in due mesi.",
       "facilita": 3,
       "tempo": "20 minuti + 2 mesi di spese",
       "capitale": "1.000€ di spesa con carta",
       "rischio": "basso",
-      "scadenza": "2026-12-31",
+      "scadenza": "2027-03-31",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-05",
-      "novita": "Prorogato il canone gratuito: Conto You a canone zero per chi lo apre online entro il 3 febbraio 2027. Il buono Amazon da 100€ resta valido per aperture entro il 31 dicembre 2026.",
+      "aggiornata": "2026-12-31",
+      "novita": "Prorogata: il buono Amazon da 100€ vale ora per chi richiede Conto You entro il 31 marzo 2027 (prima 31 dicembre 2026); carta da richiedere entro il 15 aprile e spese entro il 16 giugno 2027.",
       "requisiti": [
-        "Aprire Conto You (online o in filiale) entro il 31 dicembre 2026",
-        "Richiedere la carta Numia Debito Internazionale Mastercard (secondo il regolamento entro il 15 gennaio 2027)",
-        "Spendere almeno 500€ con la carta su circuito Mastercard nei 30 giorni dalla richiesta e altri 500€ nei 30 giorni successivi, entro il 16 marzo 2027"
+        "Richiedere Conto You (online o in filiale) entro il 31 marzo 2027",
+        "Richiedere la carta Numia Debito Internazionale Mastercard entro il 15 aprile 2027",
+        "Spendere almeno 500€ con la carta su circuito Mastercard nei 30 giorni dalla richiesta e altri 500€ nei 30 giorni successivi, comunque entro il 16 giugno 2027"
       ],
       "termini": [
         "Premio in buono Amazon",
         "Solo nuovi clienti",
         "Non valgono prelievi di contante né spese su circuiti diversi da Mastercard",
-        "La pagina collega regolamenti di più edizioni (estate e autunno 2026): controlla quello dell'edizione in corso",
-        "Escluso chi ha chiuso un conto con Banco BPM nel 2026 (regolamento)"
+        "Vale il regolamento di proroga 'Proroga_3WAVE' pubblicato a dicembre 2026 (operazione dal 4 novembre 2026 al 16 giugno 2027)",
+        "Escluso chi ha chiuso i rapporti con Banco BPM nell'anno solare in corso (regolamento)"
       ],
       "costi": "Canone 0€ per chi apre online entro il 3 febbraio 2027. Carta Numia Debito Internazionale senza costi di emissione e canone se richiesta entro i termini indicati sul sito (regolamento: 28 febbraio 2027; pagina: 30 aprile 2027).",
       "referral": null,
       "link": "https://www.bancobpm.it/privati/conti/conti-correnti/conto-you/",
-      "fonte": "https://www.bancobpm.it/privati/conti/conti-correnti/conto-you/",
+      "fonte": "https://www.bancobpm.it/media/2026/12/Proroga_3WAVE_REGOLAMENTO_op_MCYOU_27.pdf",
       "verifica": "alta",
-      "note": "Il buono vale per i conti aperti entro il 31 dicembre 2026 (regolamento: 'dal 04/11/2026 al 31/12/2026 online o in filiale'). Canone gratuito per aperture online entro il 3 febbraio 2027. Richiedi subito la carta dopo l'apertura.",
+      "note": "Regolamento di proroga del 23 dicembre 2026: conto da richiedere dal 4 novembre 2026 al 31 marzo 2027, carta entro il 15 aprile 2027, spese entro il 16 giugno 2027. Il banner ufficiale conferma 'Richiedi Conto You entro il 31/03/2027'. Il canone zero online vale per aperture entro il 3 febbraio 2027 (in filiale la pagina indica canone gratuito fino al 30 giugno 2027). Richiedi subito la carta dopo l'apertura.",
       "profittevole": false,
       "profitto": "Devi spendere 1.000€ per ricevere 100€ in buoni Amazon (10%).",
       "italia": null
@@ -839,18 +839,18 @@ window.PROMO_DATA = {
       "tempo": "20 minuti",
       "capitale": "Nessun minimo",
       "rischio": "basso",
-      "scadenza": "2026-12-31",
+      "scadenza": "2027-12-31",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-19",
-      "novita": "Precisato dai comparatori: gli ordini gratis vanno usati entro 30 giorni dall'apertura e valgono solo su azioni, ETF e obbligazioni italiane e azioni USA e tedesche.",
+      "aggiornata": "2026-12-31",
+      "novita": "Prorogata secondo i comparatori: il codice OM100QB vale ora per chi completa la registrazione entro il 31 dicembre 2027 (prima 31 dicembre 2026). Nessuna conferma sul sito Fineco.",
       "requisiti": [
-        "Aprire il conto Fineco entro il 31 dicembre 2026 inserendo il codice OM100QB",
+        "Aprire il conto Fineco entro il 31 dicembre 2027 inserendo il codice OM100QB (al primo passaggio dell'apertura)",
         "Usare i 100 ordini gratuiti entro 30 giorni dall'apertura del conto"
       ],
       "termini": [
         "Non è un bonus in denaro: vale quanto le commissioni che risparmi",
         "Valgono azioni, ETF e obbligazioni italiane, azioni USA e tedesche; esclusi fondi, PAC, derivati, certificati e CFD",
-        "Il codice è legato al sito comparatore che lo pubblica (altri comparatori usano codici diversi, stessa scadenza)",
+        "Il codice è legato al sito comparatore che lo pubblica (altri comparatori usano codici diversi, con scadenze che possono essere diverse)",
         "Solo nuovi clienti"
       ],
       "costi": "Canone 0€ (Fineco One)",
@@ -858,7 +858,7 @@ window.PROMO_DATA = {
       "link": "https://finecobank.com/",
       "fonte": "https://www.qualebroker.com/blog/novita/promozione-fineco",
       "verifica": "media",
-      "note": "",
+      "note": "La nuova scadenza del 31 dicembre 2027 viene da qualebroker.com (pagina della promo) e qualebanca.com (verifica del 23 dicembre 2026), non dal sito ufficiale Fineco: Fineco può chiudere o cambiare la promo prima.",
       "profittevole": false,
       "profitto": "Nessun denaro: risparmi commissioni solo se fai trading.",
       "italia": null
@@ -1438,9 +1438,9 @@ window.PROMO_DATA = {
     {
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-17",
-      "novita": "Confermato che la promo 'Move Your Funds' è finita il 31 luglio 2026; gli altri importi sono invariati (fonti ancora discordanti).",
-      "note": "Dati da un comparatore aggiornato al 20 ottobre 2026, non confermati su fonte ufficiale: verifica le condizioni in app.",
+      "aggiornata": "2026-12-31",
+      "novita": "Terminata il 23 dicembre 2026 l'offerta di benvenuto della Bybit Card (10€ + cashback 10%). Precisato che i regali di benvenuto non valgono per chi si registra con un codice o link invito.",
+      "note": "Regali di benvenuto (30 USDC) e fine dell'offerta Bybit Card confermati da annunci ufficiali letti solo negli estratti di ricerca (sito bybit.eu non raggiungibile il 31 dicembre 2026); il bonus sul saldo fino a 100 USDC viene solo da un comparatore del 20 ottobre 2026. Verifica le condizioni in app.",
       "referral": {
         "testo": "Con la Bybit Card: 20 USDC a chi invita e 10 USDC all'amico che richiede la carta e completa le condizioni.",
         "valore": "20 USDC ad amico"
@@ -1457,16 +1457,17 @@ window.PROMO_DATA = {
       "capitale": "Da 100€ di deposito",
       "rischio": "medio",
       "requisiti": [
-        "Registrarsi su Bybit EU (residenti SEE, Malta esclusa) e completare la verifica dell'identità",
+        "Registrarsi su Bybit EU (residenti SEE, Malta esclusa) senza codice o link invito e completare la verifica dell'identità",
         "Entro 15 giorni: depositare almeno 100€ (5 USDC di sconto commissioni), scambiare almeno 500€ (altri 5 USDC) e 20.000€ (20 USDC)",
         "Per il bonus sul saldo: tenere USDC sul conto nei primi 14 giorni (100 USDC di saldo medio danno 12 USDC, 500 danno 30, 1.000 danno 50, 5.000 danno 100)"
       ],
       "termini": [
         "Regali di benvenuto per account creati dal 16 settembre 2026",
+        "Secondo l'annuncio ufficiale chi si registra con un codice o link invito è escluso dai regali di benvenuto, validi 'fino a nuovo avviso'",
         "I primi 10 USDC sono sconti sulle commissioni spot, non denaro prelevabile",
         "Secondo la fonte gli USDC del bonus sul saldo non sono bloccati e si possono prelevare",
         "La promo 'Move Your Funds' (VIP 1 per 30 giorni) è terminata il 31 luglio 2026",
-        "Bybit Card: 10€ con ricarica di almeno 100 entro 30 giorni, più cashback del 10% fino a 110€",
+        "L'offerta di benvenuto della Bybit Card (10€ + cashback 10%) è terminata il 23 dicembre 2026 (carte create dal 20 agosto al 23 dicembre)",
         "Rischio di cambio euro/dollaro sugli USDC"
       ],
       "costi": "Nessun canone; commissioni di trading",
@@ -1736,43 +1737,6 @@ window.PROMO_DATA = {
       }
     },
     {
-      "id": "bper-cashback-100",
-      "nome": "BPER Conto Online: fino a 100€ di cashback",
-      "provider": "BPER Banca",
-      "categoria": "conto",
-      "valore": "20€/mese per 5 mesi",
-      "valoreStima": 100,
-      "sintesi": "Cashback di 20€ al mese per 5 mesi a chi apre il Conto Online piano Pro o Ultra e spende almeno 500€ al mese con la carta.",
-      "facilita": 2,
-      "tempo": "20 minuti + 5 mesi di spese",
-      "capitale": "500€ di spese al mese per 5 mesi",
-      "rischio": "basso",
-      "scadenza": "2026-11-30",
-      "aggiunta": "2026-10-11",
-      "aggiornata": "2026-11-17",
-      "novita": "Aggiunti i canoni dal sito ufficiale: Pro 2€ al mese per 3 mesi poi 7,30€, Ultra 5€ al mese per 3 mesi poi 10,30€.",
-      "requisiti": [
-        "Aprire il Conto Online BPER, piano Pro o Ultra, tra il 1° ottobre e il 30 novembre 2026",
-        "Richiedere la carta di debito Plus Mastercard",
-        "Spendere almeno 500€ al mese con la carta: ogni mese valido dà 20€, per un massimo di 5 mesi"
-      ],
-      "termini": [
-        "Solo nuovi clienti: chi non è intestatario o cointestatario di un conto corrente BPER",
-        "Per i 100€ completi servono 2.500€ di acquisti con carta in 5 mesi",
-        "Alcuni comparatori indicano il piano Light: fa fede il sito BPER, che cita i piani Pro e Ultra",
-        "Controlla sul regolamento le condizioni di permanenza"
-      ],
-      "costi": "Pro: 2€/mese per 3 mesi poi 7,30€; Ultra: 5€/mese per 3 mesi poi 10,30€ (offerta canoni fino al 31 gennaio 2027). Canone ridotto se hai meno di 35 anni, accrediti lo stipendio o ricevi un bonifico mensile da almeno 1.000€.",
-      "referral": null,
-      "link": "https://www.bper.it/privati/conti-libretti/conti-bper",
-      "fonte": "https://www.bper.it/privati/promozioni-prodotti-bancari",
-      "verifica": "alta",
-      "note": "Canoni confermati sul sito ufficiale; regolamento 2026 della promo non reperito: vincoli di permanenza da confermare.",
-      "profittevole": false,
-      "profitto": "Devi spendere 500€ al mese per ricevere 20€ (4%): 2.500€ di spese per 100€.",
-      "italia": null
-    },
-    {
       "id": "credem-link-200-amazon",
       "nome": "Credem Link: 200€ in buoni Amazon (codice INVERNO)",
       "provider": "Credem",
@@ -2002,48 +1966,6 @@ window.PROMO_DATA = {
       "note": "Il 29 dicembre 2026 la home ufficiale satispay.com/it-it mostra ancora '20€ di benvenuto con il codice CONTO20', senza data di fine per il codice; il regolamento del programma Welcome (https://satispay.com/en-it/legal-hub/programs/welcome-bonus/) indica validità fino al 30/06/2027. Il codice WINTER35 da 35€ è riportato solo da Tom's Hardware (pagina non leggibile, letto solo l'estratto): non confermato. Il 30 dicembre 2026 anche qualebanca.com (verifica del 23 dicembre) riporta WINTER35 da 35€ (solo da app, spesa minima 5€ entro 30 giorni, registrazione entro il 21/03/2027), ma il sito ufficiale non lo cita ancora.",
       "profittevole": true,
       "profitto": "Con una piccola spesa ricevi 20€ di credito da usare nei negozi che accettano Satispay.",
-      "italia": null
-    },
-    {
-      "id": "xtb-azione-enel",
-      "nome": "XTB: 1 azione Enel in regalo",
-      "provider": "XTB",
-      "categoria": "conto",
-      "valore": "1 azione Enel",
-      "valoreStima": 10,
-      "sintesi": "Apri un conto di investimento XTB con un codice partner, deposita almeno 30$ (circa 30€) e ricevi un'azione Enel gratis. Il deposito resta tuo.",
-      "facilita": 4,
-      "tempo": "20 minuti",
-      "capitale": "30€ di deposito (restano tuoi)",
-      "rischio": "basso",
-      "scadenza": "2026-11-30",
-      "aggiunta": "2026-11-16",
-      "aggiornata": "2026-11-27",
-      "novita": "Corretti i termini secondo il regolamento riportato da Rankia: deposito entro 7 giorni dall'apertura, solo i primi 1.000 partecipanti, esclusi gli ex clienti degli ultimi 12 mesi. Scade il 30 novembre, nessuna proroga annunciata.",
-      "requisiti": [
-        "Essere maggiorenni, residenti in Italia e al primo conto XTB",
-        "Registrarsi con un codice partner (es. PROMARKETER) e accettare i termini della promo nel banner dell'app al primo accesso",
-        "Depositare almeno 30$ (consigliato 30€ su conto in euro) entro 7 giorni (168 ore) dall'apertura del conto"
-      ],
-      "termini": [
-        "Non servono acquisti né volumi di trading",
-        "Il valore dell'azione segue la Borsa (circa 9,9€ a metà novembre) e può scendere",
-        "Promo valida dal 1° ottobre al 30 novembre 2026 alle 23:59, solo per i primi 1.000 partecipanti (Rankia)",
-        "Esclusi chi ha avuto un conto XTB negli ultimi 12 mesi o ha già ricevuto un bonus di benvenuto; serve la residenza fiscale nell'UE",
-        "Azione accreditata entro 3 giorni lavorativi dal deposito",
-        "Il codice va inserito in registrazione, dopo non si può aggiungere; i termini dettagliati vengono da Rankia e potrebbero differire leggermente per il codice PROMARKETER"
-      ],
-      "costi": "Conto 0€; zero commissioni su azioni ed ETF fino a 100.000€ al mese",
-      "referral": {
-        "testo": "Codice partner indicato dal comparatore: PROMARKETER.",
-        "valore": "1 azione Enel"
-      },
-      "link": "https://www.xtb.com/it",
-      "fonte": "https://www.promarketer.it/?p=20781",
-      "verifica": "media",
-      "note": "Non confermata sul sito ufficiale XTB (la pagina promozioni mostra solo zero commissioni): dati da due comparatori (promarketer, rankia). Scaduta il 30 novembre 2026; a dicembre nessuna nuova edizione trovata.",
-      "profittevole": true,
-      "profitto": "Depositi 30€ che restano tuoi e ricevi un'azione Enel gratis, senza spese.",
       "italia": null
     },
     {
@@ -2620,44 +2542,6 @@ window.PROMO_DATA = {
       "note": "Tasso, tetto e scadenza confermati sul sito ufficiale e sul foglio informativo del 13 novembre 2026. Con SPID o videoselfie serve un versamento iniziale minimo di 50€.",
       "profittevole": false,
       "profitto": "È un tasso sulla liquidità: 10.000€ per 6 mesi rendono circa 150€ netti, il guadagno dipende dal capitale.",
-      "italia": null
-    },
-    {
-      "id": "credem-link-cashback-100",
-      "nome": "Credem Link: 4% di cashback fino a 100€",
-      "provider": "Credem",
-      "categoria": "conto",
-      "valore": "4% di cashback (max 20€/mese, 100€ in tutto)",
-      "valoreStima": 100,
-      "sintesi": "Aprendo Credem Link online con la carta Credemcard Mastercard entro il 30 novembre, ricevi il 4% delle spese con carta da dicembre ad aprile, fino a 100€.",
-      "facilita": 3,
-      "tempo": "20 minuti + iscrizione al portale",
-      "capitale": "Spese con carta: 2.500€ in 5 mesi per avere tutti i 100€",
-      "rischio": "basso",
-      "scadenza": "2026-11-30",
-      "aggiunta": "2026-11-28",
-      "aggiornata": "2026-11-28",
-      "novita": "",
-      "requisiti": [
-        "Essere nuovo cliente maggiorenne residente in Italia, senza conti Credem attivi o chiusi negli ultimi 18 mesi",
-        "Richiedere online Credem Link e la Credemcard Internazionale Mastercard dal 6 al 30 novembre 2026",
-        "Registrarsi su www.priceless.com/credem-cashback entro il 18 dicembre 2026 inserendo il numero della carta"
-      ],
-      "termini": [
-        "4% sulle spese con la carta dal 1° dicembre 2026 al 30 aprile 2027, nei negozi e online",
-        "Massimo 20€ al mese e 100€ in totale, accreditati sul conto il mese dopo",
-        "Esclusi prelievi, bonifici e trasferimenti di denaro, ricariche, cambio valuta, gioco d'azzardo",
-        "Il cashback si perde se chiudi il conto prima dell'accredito",
-        "Il regolamento non dice se si somma al buono Amazon PROMOLINK (vedi 'Credem Link: 200€ Amazon')"
-      ],
-      "costi": "Conto a canone zero per i nuovi clienti secondo le fonti; verifica il foglio informativo",
-      "referral": null,
-      "link": "https://www.credem.it/content/credem/it/privati-e-famiglie/conti-servizi-e-carte/conti/conto-corrente-online/promozione-cashback.html",
-      "fonte": "https://www.credem.it/content/dam/credem/documenti/Trasparenza/operazioni-a-premio/cashback-credem.pdf",
-      "verifica": "alta",
-      "note": "Condizioni lette sul sito ufficiale Credem e nel regolamento il 28 novembre 2026. Facile.it riporta date e tetti diversi (fino al 31 maggio 2027, 210€): sono superati.",
-      "profittevole": false,
-      "profitto": "Per avere i 100€ bisogna spendere 2.500€ con la carta in 5 mesi: è un 4% sulle spese, non un premio alto.",
       "italia": null
     },
     {
@@ -3950,8 +3834,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-12-25",
-      "aggiornata": "2026-12-25",
-      "novita": "",
+      "aggiornata": "2026-12-31",
+      "novita": "Il sito ufficiale avvisa che home banking, app e corporate banking sono temporaneamente sospesi per un guasto del fornitore informatico. Tasso invariato.",
       "requisiti": [
         "Essere maggiorenni e fiscalmente residenti in Italia",
         "Aprire il conto online con documento, codice fiscale, cellulare ed email (riconoscimento con SPID, CIE o Self-ID)",
@@ -3969,7 +3853,7 @@ window.PROMO_DATA = {
       "link": "https://www.vivibanca.it/viviconto/conto-corrente-viviconto",
       "fonte": "https://www.vivibanca.it/viviconto/conto-corrente-viviconto",
       "verifica": "bassa",
-      "note": "Il 25 dicembre 2026 il sito ufficiale mostra il 3,25% libero sul conto; non è stato possibile leggere il foglio informativo (pagina Trasparenza dinamica) e i comparatori trovati (sostariffe, finanzadigitale) riportano dati diversi e più vecchi. Fonti discordanti: verifica il tasso nel foglio informativo prima di versare.",
+      "note": "Il 25 dicembre 2026 il sito ufficiale mostra il 3,25% libero sul conto; non è stato possibile leggere il foglio informativo (pagina Trasparenza dinamica) e i comparatori trovati (sostariffe, finanzadigitale) riportano dati diversi e più vecchi. Fonti discordanti: verifica il tasso nel foglio informativo prima di versare. Il 31 dicembre 2026 il sito ufficiale avvisa che home banking, app e corporate banking sono temporaneamente sospesi per un guasto del fornitore informatico (assistenza 800 183 438): meglio aspettare che il servizio torni normale prima di aprire o versare.",
       "profittevole": false,
       "profitto": "È un tasso sul capitale, non un bonus: su 10.000€ circa 240€ netti l'anno, se il 3,25% è confermato.",
       "italia": null
@@ -4098,6 +3982,47 @@ window.PROMO_DATA = {
       "profittevole": false,
       "profitto": "È un tasso su capitale bloccato: 10.000€ per 181 giorni rendono circa 174€ lordi, circa 128€ netti dopo il 26%.",
       "italia": null
+    },
+    {
+      "id": "kraken-pro-bonus10",
+      "nome": "Kraken Pro: 10$ in Bitcoin con il codice BONUS10",
+      "provider": "Kraken",
+      "categoria": "crypto",
+      "valore": "10$ in BTC",
+      "valoreStima": 9,
+      "sintesi": "Dal 1° gennaio al 31 marzo 2027 chi apre un nuovo account Kraken Pro con il codice BONUS10, deposita almeno 10$ e fa uno scambio spot da almeno 10$ entro 14 giorni riceve 10$ in Bitcoin.",
+      "facilita": 4,
+      "tempo": "20 minuti",
+      "capitale": "Deposito di almeno 10$ (circa 9€) e uno scambio da 10$",
+      "rischio": "medio",
+      "scadenza": "2027-03-31",
+      "aggiunta": "2026-12-31",
+      "aggiornata": "2026-12-31",
+      "novita": "",
+      "requisiti": [
+        "Aprire un nuovo account Kraken Pro tra il 1° gennaio e il 31 marzo 2027 con il codice BONUS10 (o il link della promo); non aver mai fatto scambi su Kraken",
+        "Entro 14 giorni dall'apertura: depositare almeno 10$ in valuta (euro) e fare uno scambio spot di almeno 10$ dal modulo d'ordine di Kraken Pro",
+        "Completare la verifica dell'identità livello Intermediate entro 30 giorni"
+      ],
+      "termini": [
+        "Premio fisso di 10$ in BTC, accreditato entro 14 giorni dalla verifica; non prelevabile per 7 giorni",
+        "Non contano gli scambi in coppie con uno stablecoin né quelli fatti su altri prodotti Kraken (app Kraken normale)",
+        "Massimo 5.000 premi (50.000$ in tutto), in ordine di arrivo: può finire prima del 31 marzo",
+        "Un solo premio per persona e per famiglia; probabilmente non si somma ad altri codici Kraken (KRAKENPRO, invito amico)",
+        "Rischio di mercato sulle crypto acquistate"
+      ],
+      "costi": "Nessun canone; commissioni di trading su Kraken Pro",
+      "referral": null,
+      "link": "https://pro.kraken.com/",
+      "fonte": "https://www.kraken.com/legal/kraken-pro-signup-bonus-terms",
+      "verifica": "alta",
+      "note": "Regolamento ufficiale 'Kraken Pro Sign-Up Bonus' valido dal 1° gennaio 2027 (00:00 UTC) al 31 marzo 2027 (23:59 UTC) per i residenti SEE: l'Italia non è citata per nome ma rientra nel SEE. Esclusi Regno Unito, Canada, Australia e Svizzera.",
+      "profittevole": true,
+      "profitto": "Con un deposito e uno scambio da circa 10€ ricevi 10$ in Bitcoin: il premio è pari alla spesa.",
+      "italia": {
+        "stato": "autorizzato",
+        "testo": "Autorizzato MiCA in Irlanda (Central Bank of Ireland), opera in Italia; promo aperta ai residenti SEE."
+      }
     }
   ],
   "esclusi": [
