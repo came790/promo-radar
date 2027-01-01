@@ -1,6 +1,25 @@
 window.PROMO_DATA = {
-  "aggiornato": "2026-12-31",
+  "aggiornato": "2027-01-01",
   "changelog": [
+    {
+      "data": "2027-01-01",
+      "voci": [
+        "Nuova edizione: Fideuram Direct PAC in ETF con quote raddoppiate (fino a 300€), dal 31 dicembre 2026 al 31 marzo 2027; il Cash Deposit abbinato sale al 4% lordo a 6 mesi.",
+        "Nuova edizione: Fideuram Direct Presenta un amico (Ed. 5/26), Cash Deposit al 4% lordo per 6 mesi su 5.000-20.000€ per chi apre entro il 31 marzo 2027.",
+        "Nuova edizione: OKX Europe Deposit Bonus, 2% sui depositi di crypto (massimo 850€ in USDC) dall'11 dicembre 2026 all'11 gennaio 2027, pagato in 7 rate.",
+        "Prorogata: Revolut 20€ con un pagamento con carta (anche 0,01€), ora fino al 31 dicembre 2027 secondo i nuovi termini per i link di partner (pagina letta solo tramite estratti di ricerca, verifica media).",
+        "Cambiata: bunq, tasso base sceso all'1,26% lordo (era 1,61%); tasso bonus invariato al 3,16%.",
+        "Cambiate: Bitpanda 'Dillo a un amico' e Coinbase aggiornate perché il codice BYAPANDA26 e l'offerta alternativa Coinbase da 15€ sono finiti il 31 dicembre.",
+        "SelfyConto: la promo per nuovi clienti è finita il 31 dicembre (l'8 gennaio era solo il termine per chi aveva già fatto richiesta); ora è tra le Scadute.",
+        "ViViBanca: home banking e app sospesi fino al 4 gennaio 2027 secondo il sito ufficiale. Tasso 3,25% invariato.",
+        "Rimossa perché scaduta da più di 30 giorni: Kraken Black Friday (finita il 1° dicembre).",
+        "Scadute il 31 dicembre senza nuova edizione trovata (restano tra le Scadute): Tinaba ROSSOPROFILO, IBL Porta un amico, MeglioBanca Turbo Cash (sito non raggiungibile), Mediobanca Premier 4% (ora listino normale, 2,50% a 12 mesi), Freedom24, Bitvavo, Bitpanda BYAPANDA26, Fineco porta titoli. ING 4% per 12 mesi e Buono Premium Poste non sono ripartiti.",
+        "In scadenza nei prossimi 10 giorni: Kraken concorso di Natale e prima scadenza dell'airdrop Variational (7 gennaio), Findomestic 150€ Amazon (11 gennaio), OKX Deposit Bonus (11 gennaio).",
+        "Confermate senza variazioni tutte le altre promo del catalogo (sito ufficiale o comparatori); rendimenti DeFi (Sky, Aave, Morpho, Maple) dentro gli intervalli indicati.",
+        "Da ricontrollare: Satispay WINTER35 (solo comparatori), Revolut Risparmio 3,5% (scadenza incerta), ioinBanca (date discordanti sul sito), Widiba e buddy Genius Pay (siti non leggibili oggi), costo della membership Tinaba Premium (49,99€/anno solo secondo un comparatore).",
+        "Non inserite: UniCredit passaparola e ING cashback stipendio (solo forum, nessun regolamento), OKX conversione USDT→USDC (Italia esclusa), Gate (Italia non confermata), illimity Premium 2% (canone 7€/mese)."
+      ]
+    },
     {
       "data": "2026-12-31",
       "voci": [
@@ -281,20 +300,6 @@ window.PROMO_DATA = {
         "Non inserite: Banca Ifis Rendimax 4% (risulta chiusa l'11 dicembre), Guber Banca (campagna chiusa), Crédit Agricole invita un amico (solo fonti non ufficiali e discordanti), nuovi airdrop senza date ufficiali (Variational, Extended).",
         "Siti non raggiungibili oggi (Fineco, BBVA, Revolut, Coinbase, Banca Progetto, buddybank, Tinaba, Bybit EU, ponss.it): le schede restano invariate in base ai controlli precedenti e ai comparatori."
       ]
-    },
-    {
-      "data": "2026-12-12",
-      "voci": [
-        "Nuove: Widiba 4% lordo sui vincoli a 6 mesi per i nuovi clienti (apertura entro il 13 gennaio 2027), ING 4% su Conto Arancio per 12 mesi per chi ha già il conto corrente ING (adesione entro il 31 gennaio 2027) e il concorso Kraken da 500.000€ in Bitcoin (fino al 7 gennaio 2027, è un'estrazione). Tutte confermate su fonte ufficiale.",
-        "BBVA: nuova edizione al 4,25% di interessi e 4,25% di cashback per 6 mesi, apertura entro il 27 gennaio 2027 (cashback ora su massimo 140€ al mese). Confermata solo da comparatori (sito BBVA non raggiungibile): verifica media.",
-        "Tinaba conto deposito: nuovo Foglio Informativo di dicembre, per il +0,5% con lo stipendio il primo accredito va fatto entro il 12 marzo 2027. Tassi invariati.",
-        "Bitpanda invito amico: corretto il testo, il codice BYAPANDA26 (scheda a parte) è attivo fino al 31 dicembre.",
-        "Scaduta ieri, nessuna nuova edizione: Webank 100€ Amazon. Restano nella sezione Scadute anche BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday e OKX Deposit Bonus. Nessuna promo rimossa.",
-        "In scadenza nei prossimi 10 giorni: Fideuram Direct buoni Amazon, BNL Smash, Findomestic 'L'amicizia ti premia' e vincoli del Conto Deposito CA Auto Bank (15 dicembre), ING 4% per 12 mesi e ING Codice Amico (20 dicembre), Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre).",
-        "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, DeFi e airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
-        "Non inserite: Scalable Capital 4,50% a 4 mesi (solo con abbonamento PRIME+ a pagamento), Banca Ifis Rendimax 4% (tassi ancora 'in attesa di approvazione'), Credem Conto Deposito Più (fonti discordanti), N26 invita un amico (importo non indicato per l'Italia), airdrop Jumper e altri non confermati.",
-        "Siti non raggiungibili oggi (BBVA, Revolut, Coinbase, Banca Progetto, Cherry Bank, Bybit EU, Freedom24, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
     }
   ],
   "promo": [
@@ -430,24 +435,25 @@ window.PROMO_DATA = {
       "categoria": "conto",
       "valore": "20€",
       "valoreStima": 20,
-      "sintesi": "20€ sul conto aprendo da un link promozionale e facendo almeno un pagamento con carta (anche 0,01€) entro il 31 dicembre 2026. Conto gratuito con IBAN italiano.",
+      "sintesi": "20€ sul conto aprendo da un link promozionale (influencer/partner) e facendo almeno un pagamento con carta (anche 0,01€) entro il 31 dicembre 2027. Conto gratuito con IBAN italiano.",
       "facilita": 5,
       "tempo": "10 minuti",
       "capitale": "Un pagamento con carta (anche minimo)",
       "rischio": "basso",
-      "scadenza": "2026-12-31",
+      "scadenza": "2027-12-31",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-10",
-      "novita": "Chiuso il concorso collegato (3 buoni Amazon da 800€, iscrizioni fino al 9 dicembre). Il bonus di 20€ resta invariato fino al 31 dicembre 2026.",
+      "aggiornata": "2027-01-01",
+      "novita": "Prorogata: il bonus di 20€ con un pagamento minimo con carta vale ora fino al 31 dicembre 2027 (nuovi termini Revolut per i link di influencer e partner).",
       "requisiti": [
         "Aprire il conto dal link della promozione (non dall'app store diretto)",
         "Completare la verifica dell'identità",
-        "Fare almeno un pagamento con la carta Revolut, anche di 0,01€, entro il 31 dicembre 2026"
+        "Fare almeno un pagamento con la carta Revolut, anche di 0,01€, entro il 31 dicembre 2027 (deve essere un acquisto vero: no ricariche, bonifici, portafogli digitali, gift card, scommesse)"
       ],
       "termini": [
-        "Solo nuovi clienti maggiorenni in Italia",
-        "Altre pagine Revolut chiedono ancora 20€ di spesa entro 30 giorni: valgono le condizioni del link da cui ti registri",
-        "In più: 3,5% annuo lordo per 4 mesi sui primi 15.000€ nel conto deposito libero per i nuovi clienti"
+        "Solo nuovi clienti maggiorenni residenti in Italia che non hanno mai avuto un conto Revolut",
+        "Bonus accreditato entro 3 giorni dal completamento dei passaggi",
+        "Altre pagine Revolut hanno condizioni diverse (es. Como 1907: spesa di 1€ entro il 30 giugno 2027; partner ISIC: solo 10€): valgono le condizioni del link da cui ti registri",
+        "In più: 3,5% annuo lordo per 4 mesi sui primi 15.000€ nel conto deposito libero per i nuovi clienti (da ricontrollare in app)"
       ],
       "costi": "Piano Standard gratuito; la carta fisica può avere costi di spedizione",
       "referral": {
@@ -455,9 +461,9 @@ window.PROMO_DATA = {
         "valore": "fino a 50€ ad amico"
       },
       "link": "https://www.revolut.com/it-IT/",
-      "fonte": "https://www.aranzulla.it/promo-revolut-black-friday-buoni-amazon-da-800-euro-e-bonus-da-20-euro-1984263.html",
+      "fonte": "https://www.revolut.com/en-IT/legal/WelcomeBonus-Influencer-27/",
       "verifica": "media",
-      "note": "Condizioni da articolo sponsorizzato in collaborazione con Revolut; pagina ufficiale della promo non raggiungibile oggi. A metà novembre 2026 il Tribunale di Milano ha messo la filiale italiana di Revolut Bank in amministrazione giudiziaria per un anno (controlli antiriciclaggio insufficienti): conti, carte e app funzionano normalmente e i depositi restano garantiti fino a 100.000€.",
+      "note": "Proroga letta nei termini ufficiali Revolut 'Affiliate Influencer Welcome Bonus 2027' (periodo 27 novembre 2026 - 31 dicembre 2027) tramite estratti di ricerca: la pagina non si apre ai controlli automatici, quindi leggi i termini del tuo link prima di registrarti. A metà novembre 2026 il Tribunale di Milano ha messo la filiale italiana di Revolut Bank in amministrazione giudiziaria per un anno (controlli antiriciclaggio insufficienti): conti, carte e app funzionano normalmente e i depositi restano garantiti fino a 100.000€.",
       "profittevole": true,
       "profitto": "Basta un pagamento minimo con carta per ricevere 20€.",
       "italia": null
@@ -799,10 +805,10 @@ window.PROMO_DATA = {
       "tempo": "20 minuti + 50€ di spesa con carta",
       "capitale": "50€ di spesa per il buono base; 200€ richiedono polizza da 150€/anno o 1.800€ investiti",
       "rischio": "basso",
-      "scadenza": "2027-01-08",
+      "scadenza": "2026-12-31",
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-20",
-      "novita": "Precisato: la richiesta di apertura va fatta entro il 31 dicembre 2026; contratto e carta vanno completati entro l'8 gennaio 2027.",
+      "aggiornata": "2027-01-01",
+      "novita": "La promo per i nuovi clienti è terminata il 31 dicembre 2026: l'8 gennaio 2027 era solo il termine per completare contratto e carta per chi aveva già fatto richiesta.",
       "requisiti": [
         "Essere nuovo cliente e chiedere l'apertura di SelfyConto su bancamediolanum.it entro il 31 dicembre 2026, completando contratto e carta di debito entro l'8 gennaio 2027",
         "50€: emettere la Mediolanum Card e spendere almeno 50€ entro il 30 aprile 2027",
@@ -956,15 +962,15 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-16",
-      "novita": "Tasso bonus salito al 3,16% lordo (era 3,11%); tasso base invariato all'1,61%.",
+      "aggiornata": "2027-01-01",
+      "novita": "Tasso base sceso all'1,26% lordo (era 1,61%); tasso bonus invariato al 3,16%.",
       "requisiti": [
         "Aprire un conto bunq dall'app",
         "Spostare la liquidità nel conto di risparmio"
       ],
       "termini": [
         "Il 3,16% vale su tutti i risparmi fino al primo ricalcolo della soglia (1° gennaio o 1° luglio); dopo, solo sulla parte sopra la soglia personale",
-        "La soglia è il saldo di risparmio più alto degli ultimi 6 mesi: sotto la soglia rendi solo il tasso base (1,61%)",
+        "La soglia è il saldo di risparmio più alto degli ultimi 6 mesi: sotto la soglia rendi solo il tasso base (1,26%)",
         "Gli interessi si applicano solo ai risparmi fino a 100.000€",
         "Tasso variabile; depositi garantiti dal fondo olandese fino a 100.000€",
         "bunq è una banca olandese: non fa da sostituto d'imposta, interessi e conto vanno dichiarati (quadri RM e RW)",
@@ -975,7 +981,7 @@ window.PROMO_DATA = {
       "link": "https://www.bunq.com/it-it",
       "fonte": "https://www.bunq.com/it-it/savings",
       "verifica": "alta",
-      "note": "Tassi confermati sulla pagina ufficiale bunq il 16 dicembre 2026. La nota legale della stessa pagina indica il tasso base 1,61% sui primi 10.000€ e 1,51% oltre: la pagina non è del tutto coerente, controlla in app.",
+      "note": "Tassi confermati sulla pagina ufficiale bunq il 1° gennaio 2027: tasso bonus 3,16% e tasso base 1,26% (la pagina non indica più fasce diverse sopra i 10.000€). Tassi variabili: controlla in app.",
       "profittevole": false,
       "profitto": "Su 1.000€ sono circa 23€ netti l'anno, il tasso pieno vale solo sui nuovi risparmi e devi dichiarare il conto estero.",
       "italia": null
@@ -994,8 +1000,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-25",
-      "novita": "Un comparatore aggiornato al 22 dicembre indica anche 15€ in BTC dopo il primo scambio, fino al 31 dicembre 2026; dalle pagine Coinbase la ruota in Europa dà per lo più 3-10€.",
+      "aggiornata": "2027-01-01",
+      "novita": "L'offerta alternativa di 15€ in BTC segnalata da un comparatore è scaduta il 31 dicembre 2026; resta solo la ruota premi, non confermata per l'Italia.",
       "requisiti": [
         "Registrarsi da un link promozionale Coinbase (non da un invito: secondo il centro assistenza Coinbase chi si iscrive con un invito non può girare la ruota)",
         "Completare la verifica dell'identità (documento + selfie)",
@@ -1007,7 +1013,7 @@ window.PROMO_DATA = {
         "Il bonus arriva in Bitcoin entro 24 ore: il valore oscilla",
         "Solo nuovi clienti",
         "Le plusvalenze crypto sono tassate e vanno dichiarate",
-        "Un comparatore (cryptoticker.io, verificato il 22 dicembre 2026) indica un'offerta diversa: 15€ in BTC dopo il primo scambio, senza codice, valida fino al 31 dicembre 2026 e non cumulabile con l'invito (non confermata su fonte ufficiale)"
+        "Un comparatore (cryptoticker.io) segnalava un'offerta alternativa di 15€ in BTC dopo il primo scambio valida fino al 31 dicembre 2026: è scaduta e non risultano rinnovi"
       ],
       "costi": "Nessun canone; commissioni su acquisto e vendita",
       "referral": {
@@ -1610,9 +1616,9 @@ window.PROMO_DATA = {
     {
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-11-17",
-      "novita": "Confermato sulla pagina ufficiale Dillo a un amico; in più, al traguardo dei 1.000€ di acquisti si aggiungono altri 10€.",
-      "note": "Condizioni lette sulla pagina ufficiale Tell-a-Friend il 17 novembre 2026; nessun codice promo ufficiale attivo.",
+      "aggiornata": "2027-01-01",
+      "novita": "Il codice BYAPANDA26 per i trasferimenti di crypto è scaduto il 31 dicembre 2026; il programma 'Dillo a un amico' resta invariato.",
+      "note": "Condizioni rilette sulla pagina ufficiale Tell-a-Friend il 1° gennaio 2027: invariate (5€ a 500€, +10€ a 1.000€, massimo 100€ a testa). Il grafico della pagina mostra premi da 15€ a 100€ per scaglione, non del tutto coerente col testo: controlla in app. Nessun codice promo ufficiale attivo.",
       "referral": {
         "testo": "Programma 'Dillo a un amico': fino a 100€ per amico, a scaglioni in base a quanto l'amico acquista in totale (da 500€ a 10.000€).",
         "valore": "fino a 100€ ad amico"
@@ -1623,7 +1629,7 @@ window.PROMO_DATA = {
       "categoria": "crypto",
       "valore": "da 5€ a 100€ (in base agli acquisti)",
       "valoreStima": 5,
-      "sintesi": "Il premio di benvenuto classico passa dal programma 'Dillo a un amico' e parte da 5€ acquistando 500€ di crypto (per chi trasferisce crypto da un altro exchange c'è anche il codice BYAPANDA26, scheda a parte).",
+      "sintesi": "Il premio di benvenuto classico passa dal programma 'Dillo a un amico' e parte da 5€ acquistando 500€ di crypto. Il codice BYAPANDA26 per chi trasferiva crypto è terminato il 31 dicembre 2026.",
       "facilita": 4,
       "tempo": "15 minuti, bonus dopo l'acquisto",
       "capitale": "500€ di acquisto crypto",
@@ -1634,7 +1640,7 @@ window.PROMO_DATA = {
         "Acquistare almeno 500€ in totale (il premio sale fino a 100€ con 10.000€ di acquisti)"
       ],
       "termini": [
-        "Dal 25 novembre al 31 dicembre 2026 è attivo anche il codice BYAPANDA26 (3% sul primo trasferimento di crypto, scheda separata); HELLOBITPANDA non risulta da fonti ufficiali",
+        "Il codice BYAPANDA26 (3% sul primo trasferimento di crypto) era valido fino al 31 dicembre 2026 ed è terminato; a inizio gennaio 2027 non risultano nuovi codici promo ufficiali. HELLOBITPANDA non risulta da fonti ufficiali",
         "Scaglioni (500, 1.000, 2.000, 5.000 e 10.000€ di acquisti): 5€ a testa con 500€, altri 10€ a 1.000€, fino a 100€ a testa con 10.000€; contano solo acquisti di crypto o indici crypto",
         "Solo nuovi clienti: chi ha già avuto un account è escluso",
         "Le crypto acquistate sono tue e puoi rivenderle, ma paghi lo spread e il prezzo può scendere",
@@ -2124,42 +2130,43 @@ window.PROMO_DATA = {
       "nome": "OKX Europe: 2% sui depositi di crypto (Deposit Bonus)",
       "provider": "OKX",
       "categoria": "crypto",
-      "valore": "2% del deposito netto (max 850€ in USDC)",
+      "valore": "2% del deposito (max 850€ in USDC)",
       "valoreStima": 0,
-      "sintesi": "Iscriviti alla campagna e deposita crypto sul conto OKX: ricevi il 2% del deposito netto in USDC, pagato in 7 rate fino all'11 marzo 2027 se lasci il saldo sul conto.",
+      "sintesi": "Nuova edizione del Deposit Bonus: iscriviti alla campagna e deposita crypto su OKX entro l'11 gennaio 2027. Ricevi il 2% del deposito in USDC, pagato in 7 rate a partire dal 18 gennaio, se lasci il saldo sul conto.",
       "facilita": 3,
-      "tempo": "30 minuti + saldo da tenere fino a marzo 2027",
-      "capitale": "Da 10€ in crypto (premio pieno con 42.500€)",
+      "tempo": "30 minuti + saldo da tenere per circa 3 mesi (fino ad aprile 2027)",
+      "capitale": "Crypto da depositare; premio pieno (850€) con 42.500€",
       "rischio": "medio",
-      "scadenza": "2026-12-10",
+      "scadenza": "2027-01-11",
       "aggiunta": "2026-11-19",
-      "aggiornata": "2026-12-09",
-      "novita": "Ultimo giorno domani 10 dicembre: secondo un articolo sponsorizzato la campagna chiude alle 11:00 ora italiana e il deposito deve essere già accreditato entro quell'ora.",
+      "aggiornata": "2027-01-01",
+      "novita": "Nuova edizione: dall'11 dicembre 2026 all'11 gennaio 2027 di nuovo 2% sui depositi di crypto on-chain (massimo 850€ in USDC), pagato in 7 rate dal 18 gennaio 2027.",
       "requisiti": [
-        "Verifica identità avanzata (KYC) su OKX Europe",
-        "Iscriversi alla campagna dalla pagina ufficiale PRIMA di depositare",
-        "Depositare crypto tramite blockchain (on-chain) tra il 10 novembre e il 10 dicembre 2026",
-        "Tenere il deposito netto sul conto principale fino all'ultimo pagamento dell'11 marzo 2027"
+        "Verifica dell'identità avanzata (KYC) su OKX Europe, conto principale",
+        "Vedere la pagina della campagna nell'app o sul sito: OKX la mostra solo ad alcuni account, anche se l'Italia è tra i Paesi indicati",
+        "Cliccare 'Opt-in' PRIMA di depositare: il pulsante deve diventare 'Deposit now'",
+        "Depositare crypto tramite blockchain (on-chain) dall'esterno tra l'11 dicembre 2026 e l'11 gennaio 2027 alle 23:59 (ora italiana)",
+        "Tenere il saldo almeno pari al deposito conteggiato fino a ogni data di pagamento"
       ],
       "termini": [
-        "Premio fisso del 2% (pubblicizzato come '8% APR' perché calcolato su circa 3 mesi), massimo 850€ in USDC",
-        "La campagna finisce il 10 dicembre 2026: il regolamento rimanda l'orario esatto alla pagina della campagna; secondo un articolo sponsorizzato (coinacademy.fr) la chiusura è alle 11:00 ora italiana e conta il momento in cui il deposito viene accreditato, non quando lo invii",
-        "Non valgono euro, bonifici SEPA, carte, Apple/Google Pay e trasferimenti interni",
-        "Pagato in 7 rate dal 17 dicembre 2026 all'11 marzo 2027: se prelevi, le rate successive si riducono",
-        "Chi partecipa ad altre campagne Deposit Bonus o di affiliati può essere escluso",
+        "Premio fisso del 2% sul deposito (pubblicizzato come '8% APR' perché calcolato su circa 3 mesi), massimo 850€ in USDC; i depositi oltre 42.500€ non danno altro premio",
+        "Non valgono euro, bonifici SEPA, carte, Apple/Google Pay né le crypto già presenti sul conto prima dell'opt-in",
+        "Pagato in 7 rate in USDC circa ogni due settimane dal 18 gennaio 2027: se il saldo scende sotto il deposito conteggiato perdi la rata, a meno di reintegrare la differenza prima della data di pagamento",
+        "Esclusi se partecipi ad altre campagne Deposit Bonus o di affiliati, salvo diverso permesso di OKX",
+        "Le crypto devono arrivare sul conto prima della fine: meglio inviarle con 2-3 giorni di anticipo",
         "Se depositi crypto volatili rischi il loro prezzo; con stablecoin resta il rischio di cambio euro/dollaro"
       ],
       "costi": "Commissioni di rete per il deposito; nessun costo OKX per partecipare",
       "referral": null,
-      "link": "https://my.okx.com/campaigns/deposit-bonus-november-8-percent-apr",
-      "fonte": "https://my.okx.com/campaigns/deposit-bonus-november-8-percent-apr",
+      "link": "https://www.okx.com/en-eu/help/europe-deposit-bonus-8-apr-december-2026-campaign-terms-and-conditions",
+      "fonte": "https://www.okx.com/en-eu/help/europe-deposit-bonus-8-apr-december-2026-campaign-terms-and-conditions",
       "verifica": "alta",
-      "note": "Campagna terminata il 10 dicembre 2026 (la pagina ufficiale dice 'Campaign has ended', controllato l'11 dicembre): chi ha partecipato riceve 7 rate dal 17 dicembre 2026 all'11 marzo 2027 e deve tenere il deposito fino all'ultima. Nessuna nuova edizione annunciata.",
+      "note": "Regolamento ufficiale OKX 'Europe Deposit Bonus 8% APR December 2026 Campaign' (periodo 11 dicembre 2026 - 11 gennaio 2027). È la nuova edizione della campagna di novembre, finita il 10 dicembre. Essere residenti in Italia non basta: la campagna deve comparire nel proprio account. Secondo casptracker.eu il saldo va tenuto fino a circa il 12 aprile 2027 (data non letta nel regolamento).",
       "profittevole": false,
-      "profitto": "È un rendimento sul capitale lasciato sull'exchange per circa 4 mesi: su 1.000€ sono 20€, con rischio piattaforma e di prezzo.",
+      "profitto": "È un rendimento sul capitale lasciato sull'exchange per circa 3 mesi: su 1.000€ sono 20€, con rischio piattaforma e di prezzo.",
       "italia": {
         "stato": "autorizzato",
-        "testo": "OKX opera in Europa con autorizzazione MiCA; l'Italia è indicata tra i Paesi ammessi alla campagna."
+        "testo": "OKX opera in Europa con autorizzazione MiCA; l'Italia è nominata tra i Paesi della campagna, ma solo per gli account a cui OKX la mostra."
       }
     },
     {
@@ -2273,49 +2280,6 @@ window.PROMO_DATA = {
       "profittevole": false,
       "profitto": "È un tasso basso su capitale vincolato: con 10.000€ per 12 mesi sono circa 166€ netti, meno il bollo.",
       "italia": null
-    },
-    {
-      "id": "kraken-black-friday-100",
-      "nome": "Kraken Black Friday: fino a 100$ in BTC",
-      "provider": "Kraken",
-      "categoria": "crypto",
-      "valore": "da 10$ a 100$ in BTC (a traguardi)",
-      "valoreStima": 10,
-      "sintesi": "Bonus in BTC per chi si iscrive all'offerta nell'app Kraken, deposita almeno 1.000$ in euro e fa acquisti/vendite: 10$ al primo traguardo, fino a 100$ con 10.000$ di scambi.",
-      "facilita": 2,
-      "tempo": "20 minuti + operazioni",
-      "capitale": "Deposito di almeno 1.000$ (in euro) e scambi da 1.000$ a 10.000$",
-      "rischio": "medio",
-      "scadenza": "2026-12-01",
-      "aggiunta": "2026-11-23",
-      "aggiornata": "2026-11-23",
-      "novita": "",
-      "requisiti": [
-        "Iscriversi all'offerta dalla schermata 'Offerte' dell'app Kraken entro il 1° dicembre 2026 alle 14:00 UTC (le 15:00 in Italia)",
-        "Avere la verifica d'identità almeno di livello 'Intermediate'",
-        "Traguardo 1 (10$): depositare almeno 1.000$ in valuta (es. euro) e fare almeno 1.000$ di scambi con Acquisto/Vendita/Conversione istantanea",
-        "Traguardi successivi (si sommano): +15$ a 2.500$ di scambi, +25$ a 5.000$, +50$ a 10.000$"
-      ],
-      "termini": [
-        "Valgono solo depositi e scambi fatti dopo l'iscrizione all'offerta, nel periodo 12 novembre - 1° dicembre 2026",
-        "Non contano: depositi in crypto, saldi già presenti, trasferimenti tra conti Kraken, scambi euro-stablecoin o tra stablecoin, Kraken Pro, margine, futures, azioni/xStocks e bundle",
-        "Premi in BTC entro 14 giorni dal traguardo; non prelevabili fino al 31 dicembre 2026 (si possono però scambiare su Kraken)",
-        "Non è solo per nuovi clienti, ma l'offerta deve comparire nella tua app",
-        "Il regolamento cita lo Spazio Economico Europeo (SEE): l'Italia non è nominata ma ne fa parte",
-        "Rischio di mercato sulle crypto e costi di acquisto/vendita (spread e commissioni)"
-      ],
-      "costi": "Nessun costo di adesione; commissioni e spread sugli acquisti/vendite istantanee",
-      "referral": null,
-      "link": "https://www.kraken.com/it",
-      "fonte": "https://www.kraken.com/legal/black-friday-incentive-terms-11-26",
-      "verifica": "alta",
-      "note": "Il primo traguardo da 10$ richiede 1.000$ di scambi: con commissioni e spread il guadagno netto può essere molto basso.",
-      "profittevole": false,
-      "profitto": "Per 10$ servono 1.000$ di scambi e per 100$ ne servono 10.000$: commissioni e rischio di mercato mangiano gran parte del bonus.",
-      "italia": {
-        "stato": "autorizzato",
-        "testo": "Kraken è autorizzato MiCA in Irlanda (Central Bank of Ireland) e opera in Italia; l'offerta vale per i residenti nel SEE."
-      }
     },
     {
       "id": "tinaba-deposito-4",
@@ -3137,7 +3101,7 @@ window.PROMO_DATA = {
       "referral": null,
       "link": "https://www.raisin.com/it-it/sprint/",
       "fonte": "https://www.raisin.com/it-it/sprint/",
-      "note": "La pagina ufficiale non dice quale banca partner offre il prodotto (codice DBK499): potrebbe essere Deutsche Bank AG, ma è solo una deduzione. Controlla la scheda prima di versare.",
+      "note": "La scheda ufficiale Raisin indica Raisin Sprint come prodotto di Raisin Bank (Germania), con garanzia dei depositi tedesca fino a 100.000€. Condizioni riconfermate sulla pagina ufficiale il 1° gennaio 2027.",
       "profitto": "È un tasso sul capitale e dura solo 3 mesi: su 10.000€ circa 77€ lordi."
     },
     {
@@ -3381,17 +3345,17 @@ window.PROMO_DATA = {
       "categoria": "conto",
       "valore": "fino a 300€ in quote di ETF",
       "valoreStima": 300,
-      "sintesi": "Attivando il tuo primo PAC in ETF (DirectPlanETF) entro il 30 dicembre, la banca raddoppia le quote comprate con i primi 3 versamenti periodici: fino a 100€ a versamento, 300€ in tutto.",
+      "sintesi": "Attivando il tuo primo PAC in ETF (DirectPlanETF) entro il 31 marzo 2027, la banca raddoppia le quote comprate con i primi 3 versamenti periodici: fino a 100€ a versamento, 300€ in tutto.",
       "facilita": 3,
       "tempo": "30 minuti per aprire il conto + 3 mesi di versamenti",
       "capitale": "300€ (100€ per 3 versamenti) investiti in ETF",
       "rischio": "medio",
-      "scadenza": "2026-12-30",
+      "scadenza": "2027-03-31",
       "aggiunta": "2026-12-11",
-      "aggiornata": "2026-12-11",
-      "novita": "",
+      "aggiornata": "2027-01-01",
+      "novita": "Nuova edizione: il raddoppio delle quote del primo PAC in ETF è di nuovo attivo dal 31 dicembre 2026 al 31 marzo 2027. Il Cash Deposit abbinato sale al 4% lordo a 6 mesi (prima 3,75%).",
       "requisiti": [
-        "Sottoscrivere un nuovo DirectPlanETF tra le 7:00 del 1° ottobre e le 19:00 del 30 dicembre 2026",
+        "Sottoscrivere un nuovo DirectPlanETF tra le 7:00 del 31 dicembre 2026 e le 19:00 del 31 marzo 2027",
         "Essere primo intestatario di un conto corrente in euro Fideuram Direct con contratto My Key (chi non è cliente può aprire il Conto Direct Start)",
         "Esclusi Conto di Base, Conto Direct Trader e Conto Scudo Banca Diretta"
       ],
@@ -3399,15 +3363,15 @@ window.PROMO_DATA = {
         "Il raddoppio vale sui primi 3 ordini periodici del primo PAC in ETF: quote raddoppiate fino a 100€ per ordine, massimo 300€",
         "Nessuna commissione di compravendita fino al 3 gennaio 2028",
         "Le quote sono ETF: il loro valore sale e scende (rischio di mercato); sui guadagni si paga il 26% e sui titoli il bollo dello 0,2% annuo",
-        "Il regolamento completo non è pubblicato sulla pagina: non è chiaro se si somma ai buoni Amazon di 'Entra in Fideuram Direct'",
-        "Sulla stessa pagina: Fideuram Cash Deposit a 6 mesi al 3,75% lordo (da 5.000€ a 200.000€), da chiedere al numero 800.991.188 entro il 30 dicembre 2026; se lo chiudi prima perdi metà degli interessi"
+        "Il regolamento completo non è pubblicato sulla pagina: la pagina non indica una scadenza separata per il raddoppio, vale il periodo dell'iniziativa 'Più valore al tuo PAC in ETF'",
+        "Sulla stessa pagina: chi aderisce a DirectPlanETF può chiedere un Fideuram Cash Deposit a 6 mesi al 4% lordo (da 5.000€ a 200.000€) chiamando l'800.991.188 entro le 19:00 del 31 marzo 2027; se lo chiudi prima perdi metà degli interessi"
       ],
       "costi": "Canone Conto Direct Start 5€/mese, azzerato per chi richiede il conto online entro il 31 dicembre 2026 (foglio informativo); carta di debito 1€/mese; imposta di bollo come per legge",
       "referral": null,
       "link": "https://www.fideuramdirect.it/it/landing/pac-in-etf-con-raddoppio-quote.html",
       "fonte": "https://www.fideuramdirect.it/it/landing/pac-in-etf-con-raddoppio-quote.html",
       "verifica": "alta",
-      "note": "Condizioni lette sulla pagina ufficiale l'11 dicembre 2026. Controlla l'importo minimo per ordine del PAC e il canone nel foglio informativo prima di aprire.",
+      "note": "Nuova edizione letta sulla pagina ufficiale il 1° gennaio 2027 (il PDF del regolamento non era raggiungibile). Controlla l'importo minimo per ordine del PAC e il canone nel foglio informativo prima di aprire.",
       "profittevole": true,
       "profitto": "Investi 300€ e ricevi fino a 300€ in più in quote di ETF: il premio pareggia la spesa, ma il valore delle quote può scendere.",
       "italia": null
@@ -3419,25 +3383,27 @@ window.PROMO_DATA = {
       "categoria": "liquidita",
       "valore": "4% lordo per 6 mesi (fino a 20.000€)",
       "valoreStima": 0,
-      "sintesi": "Se apri il Conto Direct Start con il codice di un amico già cliente entro il 30 dicembre, tu e lui potete attivare un Cash Deposit al 4% lordo per 6 mesi su una somma da 5.000€ a 20.000€.",
+      "sintesi": "Se apri il Conto Direct Start con il codice di un amico già cliente entro il 31 marzo 2027, tu e lui potete attivare un Cash Deposit al 4% lordo per 6 mesi su una somma da 5.000€ a 20.000€.",
       "facilita": 3,
       "tempo": "30 minuti per aprire il conto",
       "capitale": "Da 5.000€ a 20.000€ vincolati per 6 mesi",
       "rischio": "basso",
-      "scadenza": "2026-12-30",
+      "scadenza": "2027-03-31",
       "aggiunta": "2026-12-11",
-      "aggiornata": "2026-12-11",
-      "novita": "",
+      "aggiornata": "2027-01-01",
+      "novita": "Nuova edizione: il codice amico Fideuram Direct è di nuovo valido dal 31 dicembre 2026 al 31 marzo 2027, sempre con Cash Deposit al 4% per 6 mesi (5.000-20.000€); il Cash Deposit va chiesto entro il 30 aprile 2027.",
       "requisiti": [
         "Maggiorenne residente in Italia, mai stato cliente Fideuram Intesa Sanpaolo Private Banking",
-        "Aprire e attivare il primo Conto Direct Start con il codice univoco di un amico già cliente tra il 1° ottobre e il 30 dicembre 2026, operando a distanza (non tramite Private Banker)",
-        "Dopo l'e-mail di conferma, richiedere il Cash Deposit dall'area clienti entro le 19:00 del 31 gennaio 2027"
+        "Aprire e attivare il primo Conto Direct Start con il codice univoco di un amico già cliente tra il 31 dicembre 2026 e il 31 marzo 2027, operando a distanza (non tramite Private Banker)",
+        "Dopo l'e-mail di conferma, richiedere il Cash Deposit entro le 19:00 del 30 aprile 2027"
       ],
       "termini": [
         "Cash Deposit al 4% annuo lordo per 6 mesi su un unico versamento da 5.000€ a 20.000€: al massimo 400€ di interessi lordi (circa 296€ netti)",
+        "Chi invita riceve lo stesso Cash Deposit per ogni amico, fino a 5 amici",
+        "Le e-mail di conferma arrivano entro 5 giorni lavorativi dalla fine di ogni periodo di rilevazione (gennaio-marzo 2027)",
         "Interessi tassati al 26%; imposta di bollo a carico del cliente",
         "Le condizioni di svincolo anticipato non sono nella pagina: sono nel foglio informativo del Fideuram Cash Deposit",
-        "Il regolamento in PDF della promo (Ed. 4/26) non era raggiungibile: dettagli letti dalla pagina ufficiale"
+        "Il regolamento in PDF della promo (Ed. 5/26) non era raggiungibile: dettagli letti dalla pagina ufficiale"
       ],
       "costi": "Canone Conto Direct Start 5€/mese, azzerato per chi richiede il conto online entro il 31 dicembre 2026 (foglio informativo); carta di debito 1€/mese; imposta di bollo come per legge",
       "referral": {
@@ -3447,7 +3413,7 @@ window.PROMO_DATA = {
       "link": "https://www.fideuramdirect.it/it/landing/promo-mgm.html",
       "fonte": "https://www.fideuramdirect.it/it/landing/promo-mgm.html",
       "verifica": "alta",
-      "note": "Condizioni lette sulla pagina ufficiale l'11 dicembre 2026.",
+      "note": "Nuova edizione (Ed. 5/26) letta sulla pagina ufficiale il 1° gennaio 2027.",
       "profittevole": false,
       "profitto": "È un tasso su capitale vincolato: con 20.000€ per 6 mesi sono circa 296€ netti, meno bollo.",
       "italia": null
@@ -3834,8 +3800,8 @@ window.PROMO_DATA = {
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-12-25",
-      "aggiornata": "2026-12-31",
-      "novita": "Il sito ufficiale avvisa che home banking, app e corporate banking sono temporaneamente sospesi per un guasto del fornitore informatico. Tasso invariato.",
+      "aggiornata": "2027-01-01",
+      "novita": "Il sito ufficiale ora indica che home banking, app e corporate banking restano sospesi fino al 4 gennaio 2027 per lavori del fornitore informatico (assistenza via email viviconto@vivibanca.it). Tasso del 3,25% invariato.",
       "requisiti": [
         "Essere maggiorenni e fiscalmente residenti in Italia",
         "Aprire il conto online con documento, codice fiscale, cellulare ed email (riconoscimento con SPID, CIE o Self-ID)",
@@ -3853,7 +3819,7 @@ window.PROMO_DATA = {
       "link": "https://www.vivibanca.it/viviconto/conto-corrente-viviconto",
       "fonte": "https://www.vivibanca.it/viviconto/conto-corrente-viviconto",
       "verifica": "bassa",
-      "note": "Il 25 dicembre 2026 il sito ufficiale mostra il 3,25% libero sul conto; non è stato possibile leggere il foglio informativo (pagina Trasparenza dinamica) e i comparatori trovati (sostariffe, finanzadigitale) riportano dati diversi e più vecchi. Fonti discordanti: verifica il tasso nel foglio informativo prima di versare. Il 31 dicembre 2026 il sito ufficiale avvisa che home banking, app e corporate banking sono temporaneamente sospesi per un guasto del fornitore informatico (assistenza 800 183 438): meglio aspettare che il servizio torni normale prima di aprire o versare.",
+      "note": "Il 25 dicembre 2026 il sito ufficiale mostra il 3,25% libero sul conto; non è stato possibile leggere il foglio informativo (pagina Trasparenza dinamica) e i comparatori trovati (sostariffe, finanzadigitale) riportano dati diversi e più vecchi. Fonti discordanti: verifica il tasso nel foglio informativo prima di versare. Il 1° gennaio 2027 il sito ufficiale conferma il 3,25% libero sul conto e avvisa che home banking, app e corporate banking restano sospesi fino al 4 gennaio 2027 per lavori del fornitore informatico (assistenza via email viviconto@vivibanca.it): meglio aspettare che il servizio torni normale prima di aprire o versare.",
       "profittevole": false,
       "profitto": "È un tasso sul capitale, non un bonus: su 10.000€ circa 240€ netti l'anno, se il 3,25% è confermato.",
       "italia": null
