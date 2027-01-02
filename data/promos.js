@@ -1,6 +1,22 @@
 window.PROMO_DATA = {
-  "aggiornato": "2027-01-01",
+  "aggiornato": "2027-01-02",
   "changelog": [
+    {
+      "data": "2027-01-02",
+      "voci": [
+        "Nuova: Scalable Capital, 2,85% lordo variabile sulla liquidità libera senza limiti (bonus dell'1,10% garantito almeno fino al 4 febbraio 2027).",
+        "Nuova: Freedom24, bonus fino al 5% (3% subito + 2% dopo 12 mesi) per chi trasferisce titoli da un altro broker entro il 30 aprile 2027 (solo comparatore, verifica media).",
+        "Cambiata: Aave USDC, tasso su Ethereum salito a circa 4,9% nei primi giorni di gennaio (probabilmente temporaneo); intervallo ora 3,5-5%.",
+        "Cambiata: Morpho, vault Steakhouse su Base sceso a circa 3,3%, su Ethereum salito a circa 3,7%; intervallo ora 3-4,5%.",
+        "Banca Progetto 4%: fonti discordanti su chi ne ha diritto (secondo sfadvisor.it solo chi non era già titolare di Conto Progetto al 30 novembre 2026); verifica abbassata a bassa.",
+        "Bit2Me: sostituita la fonte (la pagina di promarketer.it non parla più di Bit2Me); promo invariata.",
+        "Nessuna nuova edizione trovata per le promo finite il 31 dicembre (SelfyConto, Tinaba ROSSOPROFILO, IBL Porta un amico, MeglioBanca, Mediobanca Premier 4%, Freedom24 welcome, Bitvavo, Bitpanda BYAPANDA26, Fineco porta titoli, ING 4%, Buono Premium Poste): restano tra le Scadute.",
+        "In scadenza nei prossimi 10 giorni: Kraken concorso di Natale (7 gennaio), Findomestic 150€ Amazon e OKX Deposit Bonus (11 gennaio), Crédit Agricole fino a 800€ e Tinaba deposito 4% (12 gennaio).",
+        "Confermate senza variazioni tutte le altre promo del catalogo; Sky (3,80%) e Maple (circa 4,8%) dentro gli intervalli indicati.",
+        "Da ricontrollare (siti non raggiungibili oggi): MeglioBanca, Widiba, Cherry Bank, Banca Sistema, date del regolamento Tinaba Scuola; ioinBanca mostra ancora due scadenze diverse.",
+        "Non inserite: Gate Europe (Italia non confermata sulla pagina ufficiale), Guber Banca 4% (tassi discordanti tra le fonti), UniCredit passaparola (solo forum), Mediolanum codice presentatore (premio di circa 10€ con 1.500€ da versare)."
+      ]
+    },
     {
       "data": "2027-01-01",
       "voci": [
@@ -289,16 +305,6 @@ window.PROMO_DATA = {
         "Confermate senza variazioni: tutte le altre promo del catalogo (conti, conti deposito, exchange, airdrop MetaMask, Grass, Base, Hyperliquid e xStocks).",
         "Non inserite: Scalable Capital 4,50% a 4 mesi (serve l'abbonamento PRIME+ a pagamento), Banca Ifis Rendimax (non confermata), Bitvavo 25€ (solo link affiliati), airdrop Teneo (fonti non ufficiali), sfida di trading Kraken di dicembre (posti limitati, validità per l'Italia non confermata), Finom (solo aziende).",
         "Siti non raggiungibili oggi (BBVA, Banca Progetto, Revolut, Tinaba, Fineco, ponss.it, facile.it): verifiche fatte con comparatori e documenti ufficiali."
-      ]
-    },
-    {
-      "data": "2026-12-13",
-      "voci": [
-        "Nessuna variazione: tutte le 83 promo ricontrollate oggi, nessun cambio di importi, tassi, requisiti o scadenze. Nessuna promo nuova aggiunta e nessuna rimossa.",
-        "Restano nella sezione Scadute (da meno di 30 giorni, nessuna nuova edizione trovata): BPER cashback, Credem Link cashback 4%, XTB azione Enel, Kraken Black Friday, OKX Deposit Bonus e Webank 100€ Amazon.",
-        "In scadenza nei prossimi 10 giorni: Fideuram Direct buoni Amazon, BNL Smash, Findomestic 'L'amicizia ti premia' e vincoli del Conto Deposito CA Auto Bank (15 dicembre), ING 4% per 12 mesi e ING Codice Amico (20 dicembre), Satispay e BancoPosta (21 dicembre), Fineco CashPark (22 dicembre).",
-        "Non inserite: Banca Ifis Rendimax 4% (risulta chiusa l'11 dicembre), Guber Banca (campagna chiusa), Crédit Agricole invita un amico (solo fonti non ufficiali e discordanti), nuovi airdrop senza date ufficiali (Variational, Extended).",
-        "Siti non raggiungibili oggi (Fineco, BBVA, Revolut, Coinbase, Banca Progetto, buddybank, Tinaba, Bybit EU, ponss.it): le schede restano invariate in base ai controlli precedenti e ai comparatori."
       ]
     }
   ],
@@ -1325,7 +1331,7 @@ window.PROMO_DATA = {
       "nome": "Aave: prestito di USDC",
       "provider": "Aave",
       "categoria": "defi",
-      "valore": "circa 3-3,6% annuo variabile",
+      "valore": "circa 3,5-5% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Depositi USDC nel più grande protocollo di lending e ricevi interessi variabili, prelevabili quando vuoi.",
       "facilita": 3,
@@ -1334,8 +1340,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-23",
-      "novita": "Tasso su Ethereum risalito a circa 3,6% (era circa 3,2%); su Base circa 3,5%, su Arbitrum circa 3,1%.",
+      "aggiornata": "2027-01-02",
+      "novita": "Tasso su Ethereum salito a circa 4,9% (era circa 3,6%), probabilmente temporaneo; Base circa 3,6%, Arbitrum circa 3,6% (era 3,1%).",
       "requisiti": [
         "Wallet con USDC su una rete supportata (Base, Arbitrum, Ethereum)",
         "Collegare il wallet all'app Aave e fare Supply"
@@ -1350,9 +1356,9 @@ window.PROMO_DATA = {
       "link": "https://app.aave.com/",
       "fonte": "https://defillama.com/yields/pool/aa70268e-4b52-42bf-a116-608b370f9501",
       "verifica": "media",
-      "note": "Tassi rilevati il 23 dicembre 2026 tramite DefiLlama: Ethereum circa 3,6% (media 30 giorni circa 3,2%), Base circa 3,5%, Arbitrum circa 3,1%. Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
+      "note": "Tassi rilevati il 2 gennaio 2027 tramite DefiLlama: su Ethereum il tasso è salito a circa 4,9% nei primi giorni di gennaio (dal 24 al 31 dicembre era circa 3,5-3,6%; media 30 giorni circa 3,4%), mentre i depositi sono scesi da circa 364 a 224 milioni di dollari: il picco potrebbe durare poco. Base circa 3,6%, Arbitrum circa 3,6%. Il tasso cambia ogni giorno: controlla il valore in tempo reale.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-36€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 35-50€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -1363,7 +1369,7 @@ window.PROMO_DATA = {
       "nome": "Morpho: vault USDC curati",
       "provider": "Morpho",
       "categoria": "defi",
-      "valore": "circa 3-5% annuo variabile",
+      "valore": "circa 3-4,5% annuo variabile",
       "valoreStima": 0,
       "sintesi": "Vault gestiti da curatori professionali. Rendimenti simili ad Aave, con un rischio in più legato alle scelte del curatore.",
       "facilita": 3,
@@ -1372,8 +1378,8 @@ window.PROMO_DATA = {
       "rischio": "medio",
       "scadenza": null,
       "aggiunta": "2026-10-06",
-      "aggiornata": "2026-12-25",
-      "novita": "Su Base i vault USDC Steakhouse e Gauntlet sono scesi a circa 4,3% (erano circa 4,8%); su Ethereum stabili a circa 3,1%.",
+      "aggiornata": "2027-01-02",
+      "novita": "Su Base il vault Steakhouse è sceso a circa 3,3% (Gauntlet circa 4,5%); su Ethereum salito a circa 3,7% (era circa 3,1%). Intervallo aggiornato a 3-4,5%.",
       "requisiti": [
         "Wallet con USDC (Base o Ethereum)",
         "Scegliere un vault USDC di un curatore noto con molta liquidità",
@@ -1389,9 +1395,9 @@ window.PROMO_DATA = {
       "link": "https://app.morpho.org/",
       "fonte": "https://app.morpho.org/base/earn",
       "verifica": "media",
-      "note": "Tassi rilevati il 25 dicembre 2026 sui dati DefiLlama: su Ethereum i vault USDC Steakhouse e Gauntlet circa 3,1% (media 30 giorni circa 3,1%); su Base circa 4,3% (media 30 giorni circa 4,5%). Vault con rendimenti molto più alti accettano garanzie più rischiose.",
+      "note": "Tassi rilevati il 2 gennaio 2027 su Aavescan: su Base il vault USDC Steakhouse circa 3,3% e Gauntlet circa 4,5%; su Ethereum Steakhouse USDC circa 3,7% (tra 3,6% e 4,65% negli ultimi 5 giorni). Fonte diversa dai dati DefiLlama usati in precedenza, quindi i confronti sono indicativi. Vault con rendimenti molto più alti accettano garanzie più rischiose.",
       "profittevole": false,
-      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-50€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
+      "profitto": "Rende in proporzione al capitale: su 1.000€ circa 30-45€ l'anno ai tassi attuali, con rischio tecnico e di cambio euro/dollaro.",
       "italia": {
         "stato": "non-regolamentato",
         "testo": "Protocollo DeFi non custodial, accessibile dall'Italia con un wallet. Nessuna autorità lo vigila e non esistono garanzie sui depositi."
@@ -2661,7 +2667,7 @@ window.PROMO_DATA = {
         "valore": "variabile"
       },
       "link": "https://bit2me.com/it",
-      "fonte": "https://www.promarketer.it/investimenti/crypto/bonus/bit2me-bonus/",
+      "fonte": "https://www.vitepromo.com/en/finance-crypto/code-promo-bit2me",
       "verifica": "media",
       "note": "Importo e acquisto minimo da due comparatori concordi (promarketer.it aggiornato al 26 novembre 2026, vitepromo.com al 23 novembre 2026); il regolamento ufficiale degli inviti (legal.bit2me.com) non indica l'importo.",
       "profittevole": true,
@@ -2797,22 +2803,22 @@ window.PROMO_DATA = {
       "categoria": "liquidita",
       "valore": "4% lordo dal 1° dicembre 2026 al 30 giugno 2027",
       "valoreStima": 0,
-      "sintesi": "Conto deposito libero: tasso promozionale del 4% lordo dal 1° dicembre 2026 al 30 giugno 2027 per nuovi e già clienti, senza durata fissa ma con 32 giorni di preavviso per riavere i soldi.",
+      "sintesi": "Conto deposito libero: tasso promozionale del 4% lordo fino al 30 giugno 2027, senza durata fissa ma con 32 giorni di preavviso per riavere i soldi. Fonti discordanti su chi era già cliente.",
       "facilita": 3,
       "tempo": "20 minuti (apertura online)",
       "capitale": "Da 1€ fino a 1.000.000€",
       "rischio": "basso",
       "scadenza": null,
       "aggiunta": "2026-12-01",
-      "aggiornata": "2026-12-08",
-      "novita": "Condizioni invariate. Aggiunta una nota: la banca è uscita dall'amministrazione straordinaria il 9 aprile 2026 (fonte Banca d'Italia); i depositi restano garantiti fino a 100.000€.",
+      "aggiornata": "2027-01-02",
+      "novita": "Fonti discordanti: secondo sfadvisor.it il 4% vale solo per chi non era già titolare di Conto Progetto al 30 novembre 2026, mentre il sito ufficiale a dicembre parlava anche dei già clienti. Verifica abbassata.",
       "requisiti": [
         "Aprire Conto Progetto online (serve un conto d'appoggio con IBAN italiano) oppure averlo già",
         "Versare la somma da far rendere (da 1€ a 1.000.000€)"
       ],
       "termini": [
         "4% annuo lordo (2,96% netto) dal 1° dicembre 2026 al 30 giugno 2027; poi tasso base 1%",
-        "Il sito ufficiale dice che il 4% vale per i nuovi clienti e per quelli già in essere",
+        "Fonti discordanti su chi ne ha diritto: il sito ufficiale (letto il 3 dicembre 2026) diceva nuovi e già clienti; sfadvisor.it (aggiornato il 15 dicembre 2026) dice solo nuovi clienti che aprono dal 1° dicembre 2026 e non erano già titolari di Conto Progetto al 30 novembre 2026. Chiedi conferma alla banca prima di versare",
         "Le somme tornano disponibili 32 giorni dopo la richiesta di svincolo, senza penali; gli interessi maturano anche in quei giorni",
         "Sugli interessi si paga la ritenuta del 26%; bollo 0,20% annuo",
         "Nessuna data limite per aprire il conto indicata sul sito"
@@ -2821,8 +2827,8 @@ window.PROMO_DATA = {
       "referral": null,
       "link": "https://www.bancaprogetto.it/it/privati/risparmio/conto-progetto",
       "fonte": "https://www.bancaprogetto.it/it/privati/risparmio/conto-progetto",
-      "verifica": "alta",
-      "note": "Condizioni lette sul sito ufficiale il 3 dicembre 2026 (confermate da qualebanca.com l'8 dicembre). Il sito indica un netto del 3,76%, ma con la ritenuta del 26% il netto corretto è 2,96%. La banca è stata commissariata dalla Banca d'Italia a marzo 2025 e ricapitalizzata con l'aiuto di grandi banche e del FITD; l'amministrazione straordinaria si è chiusa il 9 aprile 2026 (alcune classifiche la escludono ancora). Banca aderente al Fondo Interbancario di Tutela dei Depositi (garanzia fino a 100.000€). Controlla il foglio informativo prima di aprire.",
+      "verifica": "bassa",
+      "note": "Condizioni lette sul sito ufficiale il 3 dicembre 2026 (confermate da qualebanca.com l'8 dicembre). Il 2 gennaio 2027 il sito ufficiale non era raggiungibile (errore 403) e sfadvisor.it riporta il 4% solo per i nuovi clienti. Il sito indica un netto del 3,76%, ma con la ritenuta del 26% il netto corretto è 2,96%. La banca è stata commissariata dalla Banca d'Italia a marzo 2025 e ricapitalizzata con l'aiuto di grandi banche e del FITD; l'amministrazione straordinaria si è chiusa il 9 aprile 2026 (alcune classifiche la escludono ancora). Banca aderente al Fondo Interbancario di Tutela dei Depositi (garanzia fino a 100.000€). Controlla il foglio informativo prima di aprire.",
       "profittevole": false,
       "profitto": "È un tasso sul capitale: con 10.000€ per 7 mesi sono circa 170€ netti, con 32 giorni di preavviso per i prelievi.",
       "italia": null
@@ -3989,6 +3995,82 @@ window.PROMO_DATA = {
         "stato": "autorizzato",
         "testo": "Autorizzato MiCA in Irlanda (Central Bank of Ireland), opera in Italia; promo aperta ai residenti SEE."
       }
+    },
+    {
+      "id": "scalable-conto-interessi-2-85",
+      "nome": "Scalable Capital: 2,85% sulla liquidità libera (con bonus)",
+      "provider": "Scalable Capital",
+      "categoria": "liquidita",
+      "valore": "2,85% lordo variabile, senza limiti di importo",
+      "valoreStima": 0,
+      "sintesi": "Sulla liquidità lasciata libera nel conto Scalable Capital ricevi il 2,85% lordo variabile, senza minimo e senza tetto, grazie a un bonus dell'1,10% garantito almeno fino al 4 febbraio 2027.",
+      "facilita": 4,
+      "tempo": "20 minuti + riconoscimento online",
+      "capitale": "Nessun minimo, nessun massimo",
+      "rischio": "basso",
+      "scadenza": "2027-02-04",
+      "aggiunta": "2027-01-02",
+      "aggiornata": "2027-01-02",
+      "novita": "",
+      "requisiti": [
+        "Aprire un conto Scalable Capital",
+        "Lasciare la liquidità sul conto (non serve vincolarla né attivare PRIME+)"
+      ],
+      "termini": [
+        "Tasso composto dal tasso BCE sui depositi meno 1% più un bonus dell'1,10%: se la BCE cambia i tassi cambia anche il rendimento",
+        "La pagina ufficiale dice che il bonus vale almeno fino al 4 febbraio 2027, ma in una nota dice 'fino alla prossima riunione BCE': dopo può essere rinnovato o cambiato",
+        "Interessi calcolati ogni giorno e pagati ogni mese; soldi disponibili sempre",
+        "Tutela dei depositi fino a 100.000€ (fino a 5 x 100.000€ con PRIME+)",
+        "Sugli interessi si paga la ritenuta del 26%; controlla il foglio informativo per l'imposta di bollo"
+      ],
+      "costi": "Conto senza canone; PRIME+ facoltativo (4,99€ al mese) serve solo per la tutela più ampia",
+      "referral": null,
+      "link": "https://it.scalable.capital/interessi",
+      "fonte": "https://it.scalable.capital/interessi",
+      "verifica": "alta",
+      "note": "Condizioni lette sulla pagina ufficiale il 2 gennaio 2027. Il tasso BCE sui depositi è al 2,75% dal 17 dicembre 2026: 2,75% - 1% + 1,10% = 2,85%. La pagina non dice se il bonus è riservato ai nuovi clienti.",
+      "profittevole": false,
+      "profitto": "È un tasso sulla liquidità: su 10.000€ in un anno circa 285€ lordi (circa 211€ netti), se il bonus venisse rinnovato.",
+      "italia": null
+    },
+    {
+      "id": "freedom24-trasferimento-titoli-5",
+      "nome": "Freedom24: bonus fino al 5% trasferendo i titoli da un altro broker",
+      "provider": "Freedom24 (Freedom Finance Europe Ltd)",
+      "categoria": "conto",
+      "valore": "fino al 5% del valore dei titoli trasferiti (3% + 2%)",
+      "valoreStima": 0,
+      "sintesi": "Chi trasferisce a Freedom24 titoli da un altro broker entro il 30 aprile 2027 riceve in contanti il 3% del loro valore entro 3 giorni lavorativi e un altro 2% dopo 12 mesi, se non li porta via.",
+      "facilita": 2,
+      "tempo": "Qualche settimana per il trasferimento dei titoli",
+      "capitale": "Almeno 1.000€ per ogni titolo (ISIN) trasferito",
+      "rischio": "medio",
+      "scadenza": "2027-04-30",
+      "aggiunta": "2027-01-02",
+      "aggiornata": "2027-01-02",
+      "novita": "",
+      "requisiti": [
+        "Essere persona fisica, nuovo cliente o già registrato a Freedom24",
+        "Accettare i termini della promo nell'area clienti prima di chiedere il trasferimento",
+        "Trasferire titoli presenti nella lista di quelli ammessi, almeno 1.000€ per ogni ISIN, tra il 2 novembre 2026 e il 30 aprile 2027"
+      ],
+      "termini": [
+        "3% pagato entro 3 giorni lavorativi dal completamento del trasferimento; 2% dopo 12 mesi sui titoli rimasti",
+        "Valore calcolato al prezzo di chiusura del giorno di arrivo dei titoli",
+        "Se prelevi titoli o il ricavato della vendita entro 12 mesi, Freedom24 si riprende la parte di bonus corrispondente; vendere lasciando i soldi sul conto non riduce il bonus",
+        "Esclusi derivati, prodotti strutturati, titoli OTC e titoli comprati a margine",
+        "Freedom24 è un broker estero in regime dichiarativo: tasse sul bonus e sui guadagni e quadro RW sono a carico tuo",
+        "Nessuna commissione Freedom24 sui trasferimenti in entrata; il broker di partenza può farti pagare l'uscita dei titoli"
+      ],
+      "costi": "Trasferimento in entrata gratuito; possibili costi di uscita dal vecchio broker; commissioni di trading e tasse a carico del cliente",
+      "referral": null,
+      "link": "https://freedom24.com",
+      "fonte": "https://www.qualebroker.com/blog/novita/freedom24-bonus-trasferimento-titoli",
+      "verifica": "media",
+      "note": "Condizioni lette su qualebroker.com (aggiornato l'11 dicembre 2026); il regolamento ufficiale (documento 'Terms_of_the_Portfolio_Transfer_Bonus_Promotion_02112026_30042027' sul sito Freedom24) non era leggibile (errore 403), ma il nome del file conferma le date. Freedom24 è un broker con sede a Cipro autorizzato da CySEC e operante in Italia con passaporto UE.",
+      "profittevole": false,
+      "profitto": "Serve già avere un portafoglio titoli da spostare e tenerlo lì almeno 12 mesi: utile solo per chi voleva comunque cambiare broker.",
+      "italia": null
     }
   ],
   "esclusi": [
